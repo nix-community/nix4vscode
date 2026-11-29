@@ -3800,6 +3800,7 @@
 {"v":"0.0.1","e":"^1.80.0","h":"15z48a5ivql0dy3yncchv7mcm1dyn37xv9jashp9ab8k78jjck46"}
 ],
 "gablooge.punk-records":[
+{"v":"0.2.0","e":"^1.95.0","h":"14gw2azqsngvr0g35jaz8zg9bb5g7wvzqrm0gcmd69x2kdi29gfd"},
 {"v":"0.1.0","e":"^1.95.0","h":"0pah34xgyybr4cqsbkmj8913p975hxnfm1crzw1ldk362a0dbrx9"}
 ],
 "gabrielbarker.colorcode":[
@@ -6688,6 +6689,9 @@
 {"v":"0.1.1","e":"^1.85.0","h":"1r4szypmi9675hb3kgi8mpind8cnkxbr2ykmiycbg49ddpy17jyj"},
 {"v":"0.1.0","e":"^1.85.0","h":"1sf9n9y7ixys5mfq6w6p1ynwz3fdglqmr501mjrc2hqbjjz0w55y"}
 ],
+"micstn.semantic-canvas":[
+{"v":"0.2.1","e":"^1.95.0","h":"1am22wf5w61ijy54rdlavlr30fyfb72lgwlhmmzwjfsamwj88qmw"}
+],
 "mike-tamis.morph-extension":[
 {"v":"0.0.1","e":"^1.28.0","h":"0zkab9s7dbi5q1n8h84dqkhaysxsxy1qfb9b3jp2f3g8dgj5dgds"}
 ],
@@ -7663,6 +7667,7 @@
 {"v":"0.1.0","e":"^1.120.0","h":"17v63mjs31f058l3jsd3jlvqz0flalfwzbpzv8km9wv78sn9ngsh"}
 ],
 "patchloom.patchloom":[
+{"v":"0.11.0","e":"^1.90.0","h":"1gs34yqxgyb5gcsiwhzbhjh7ivhjwj68diklh3nwhbc8f4mbkw20"},
 {"v":"0.10.0","e":"^1.90.0","h":"1jxdyz8bva76326rbszsc4i5s1n8hckb6bfmi0579fz49lrhgcn8"},
 {"v":"0.9.2","e":"^1.90.0","h":"01b2827lsdp2zb7q3pf4sjfrjh6zqm8p6asx4vwhb7qkjlmh3x2i"},
 {"v":"0.9.1","e":"^1.90.0","h":"1bw36n5nw7wlxj9l7yi8zz1bsmimzanca0cl322dsqci2jgzgf3l"},
@@ -7868,6 +7873,8 @@
 {"v":"0.0.1","e":"^1.62.0","h":"0k50n67pjkzkswnl53dacrhrsx0lrx0d0xjkq18d8rh9cmn6ggzd"}
 ],
 "pipelex.pipelex":[
+{"v":"0.24.0","e":"^1.90.0","h":"0nk68ynnbiqcmvzyji4nx5zbw5hlwbjgi8wrpv47qlr15x68pq6j"},
+{"v":"0.23.0","e":"^1.90.0","h":"1vnb82d6sg7d8fblkbja698ia9pjgah35jl4hwml0q2cdkxca5sl"},
 {"v":"0.22.2","e":"^1.90.0","h":"0aka9bxznywi33h0jj0i3y8jljvkm973x45bdj4p2diy35g8yqv4"},
 {"v":"0.22.1","e":"^1.90.0","h":"0icnf1jj5vg0bmk0h5w3lb9898pvsk6z5l97vmqg0fwzw7y3brpw"},
 {"v":"0.22.0","e":"^1.90.0","h":"1jryzs19vhnbxj3jlf12qsjb3mkmsr6b3xdsdy6pxh699km1d2d6"},
@@ -8617,6 +8624,12 @@
 {"v":"0.1.0","e":"^1.85.0","h":"01y34mb6nxa8b9h5lm8gf63lkxqq2yj9a3rl559jgzlp6ghc0hra"}
 ],
 "rust-lang.rust-analyzer":[
+{"v":"0.4.3136","e":"^1.144.0","h":"166jgnn0vd2i0jwfs6bnnkfwc14dj7rmav4g0lk36l2jsp9cyhki","r":true},
+{"v":"0.4.3136","e":"^1.144.0","p":"darwin-arm64","h":"1giwq43l4jgfk58ilsdkyxj17cqhzsbac3g5dj963dga7kkjsymh","r":true},
+{"v":"0.4.3136","e":"^1.144.0","p":"darwin-x64","h":"0j11q8sbfr81gzml6jfiap6g306vbrnx12ip3mg4afc7cisy6477","r":true},
+{"v":"0.4.3136","e":"^1.144.0","p":"linux-arm64","h":"1xq1v9srrr7cjf1f1sy9ii6wi7073wn9isxf4zpcc25ync6cyklm","r":true},
+{"v":"0.4.3136","e":"^1.144.0","p":"linux-armhf","h":"197zhxwbj3cz0c0pmsyjarixmwcv045ipjn9i4zfa1z0r8zpphbs","r":true},
+{"v":"0.4.3136","e":"^1.144.0","p":"linux-x64","h":"1a68ai1x3kzwifqvki46z2rznpxbc6xd0jw4g4zdq82frqi90zyh","r":true},
 {"v":"0.4.3135","e":"^1.144.0","h":"1rjvs1bi8ix2kr0i5lzbj6rcbx1dxkzl3mg7n9dvjp6vx90gv9xp","r":true},
 {"v":"0.4.3135","e":"^1.144.0","p":"darwin-arm64","h":"17qwbi76cq60w8xrr7bqxf2k7pydflm246l38iy9pb2kz3hifxcv","r":true},
 {"v":"0.4.3135","e":"^1.144.0","p":"darwin-x64","h":"022lm0lw4zvg9lclffwmpmqixwxcx8fy12wlg2a9ppr45i6ny88r","r":true},
@@ -19761,6 +19774,9 @@
 {"v":"0.0.7","e":"^1.108.1","h":"0dwca1gawdphmavgxgdwmy90j60b79jcwkwsbsbaf9q4d6djlx4x"},
 {"v":"0.0.5","e":"^1.108.1","h":"1rlr10h8956c06id6jw257h2sg3f8dff3gx3bjh5yms67wghbvna"},
 {"v":"0.0.1","e":"^1.108.1","h":"0wndvr3h17y9ahqhg6f4x7j82g9bny1wi01qpms10dch8l60zrj3"}
+],
+"vacaroiudavid.pcbforge":[
+{"v":"0.3.0","e":"^1.89.0","h":"1i847ddl5pmm1bmfz3fpp76s3kv3ddaxnawj3c434ldlgwp730al"}
 ],
 "vaisakh96.pythonic-snippets":[
 {"v":"1.0.0","e":"^1.35.0","h":"1i0f7lp3bs8sw3fwfbdgz0vlvjp0gkldvhz66a0v4zdrgpppw170"}

@@ -1709,6 +1709,9 @@
 "codecolorthemes.attempt":[
 {"v":"0.0.1","e":"^1.93.0","h":"1pxrq9k1mzr4kymwlv6jqw7dmzrr2hqaxdyw649538kn9cramx5g"}
 ],
+"codeguard-dev.codeguard-ai-guard":[
+{"v":"0.0.1","e":"^1.146.0","h":"0bll1qfrg4wkdn1ksid2lcnqg7xzb1y64c8irrvwc6pb7w8373cy"}
+],
 "coderesumeextension.coderesumeextensiondeemo":[
 {"v":"1.1.7","e":"^1.66.0","h":"0x6444krjghgb44l2sp3c3yz4lmcdsizh45hcpm1c2wlyf7w6dna"},
 {"v":"1.1.6","e":"^1.66.0","h":"1kqqxz204aqzv3mbwdy14i1wl4lkaj0hvl8bqc67r6ixi3pasjkq"},
@@ -3336,6 +3339,8 @@
 {"v":"0.0.1","e":"^1.77.0","h":"00r1qlmsrgbyn3zkkr04ycwlclqzd3fq57f592c36ksmj13ishj4"}
 ],
 "groovysecurity.whiteout-ai-governance":[
+{"v":"1.31.0","e":"^1.93.0","h":"02rdsa2lr7r7nfwbfm1rfn4mw21pv3jcgnbgcgv2qapsm8pjy50z"},
+{"v":"1.30.0","e":"^1.93.0","h":"1d2sflyv7052h1vs0h6hk114q37mgfph087hckj03hzxlngzflpb"},
 {"v":"1.29.7","e":"^1.93.0","h":"07j4pchl35qvj42n93fyl3izrsaxvamlnvxjvs1y1lhhwiz2sdm5"},
 {"v":"1.29.6","e":"^1.93.0","h":"1xdw80017vnji31vnaa4l7njrrvli2v45k8pw2c8vynywk2a53cx"},
 {"v":"1.29.5","e":"^1.93.0","h":"0j1d03hxw8y0y0r730935fzpiz3h7bp006y7i4gbx4l0jx1kwyq4"},
@@ -3629,6 +3634,7 @@
 {"v":"0.0.1","e":"^1.79.0","h":"1imv34x7w4dkdw2s649l7q6rkwm4bjcxq0mcifwy3kip60q3k4hs"}
 ],
 "harjjotsinghh.helicon":[
+{"v":"0.23.7","e":"^1.101.0","h":"1jwy2grgpmj6fzgiqhpkwniihxzpww5ljcyw9ldrzd0sh5xf9ddh"},
 {"v":"0.23.6","e":"^1.101.0","h":"1qq3blhrfgwxvwqc6l05ds5y7wb2g5hx6z3frjdmm7cnnfmmrfbj"},
 {"v":"0.23.5","e":"^1.101.0","h":"0b21bqm5dpyajzwg8n3fi14i7h6mcz57b41kp51il66ghka8vkff"},
 {"v":"0.23.4","e":"^1.101.0","h":"0b79bwhdjs8ms69yxn23sq286ffxy8gzg8m0b43gxf6pd9i73g3n"},
@@ -3733,6 +3739,9 @@
 "hokolee.git-packer":[
 {"v":"1.0.1","e":"^1.74.0","h":"1x6yzz83a1mlbalsxwzns6l0rqhc8k9jzd1adbc4wxsgyj3xrk69"},
 {"v":"1.0.0","e":"^1.74.0","h":"01w7j97hhm585m53wdfsa5xfcb115mrdggfb2s8gxgf5sg2kc10f"}
+],
+"hongyuproject.esp32-wireless-serial-debug":[
+{"v":"0.0.1","e":"^1.100.0","p":"linux-x64","h":"0g04shc1bl61x4b0zmxhjn9kq1bvhwdam4nqnb6bwvgn2c0qg3cw"}
 ],
 "hookyqr.beautify":[
 {"v":"1.5.0","e":"^1.22.0","h":"1c0kfavdwgwham92xrh0gnyxkrl9qlkpv39l1yhrldn8vd10fj5i"},
@@ -8875,6 +8884,12 @@
 {"v":"1.0.1","e":"^1.85.0","h":"1pb6m1qf7d9jskngfshqfgkaj6c68mbgh6rw25bk9l46j5hsa0qh"},
 {"v":"1.0.0","e":"^1.85.0","h":"086k55pcigmi99cwnc5q5a6l7p2ccn86sz3kr5kapsikiil73xfr"}
 ],
+"santhoshkumar020.sanremes":[
+{"v":"0.3.2","e":"^1.85.0","h":"14vxk364pjldzccadj40jn7kri42bggvgkgykl06igh9z09kyjg2"},
+{"v":"0.3.1","e":"^1.85.0","h":"049y8qh4fj4jfkcnw219gmnzrf60gn8ckfh6adzlnnzqz9247mg2"},
+{"v":"0.3.0","e":"^1.85.0","h":"0qihm65ysgn1pqfvv16qgb161bjipyw2d3gicl5mq338j81z5czl"},
+{"v":"0.2.0","e":"^1.85.0","h":"1c6swrkbc1ygbjf31qgqdyc68878zi0l7q766l4wp03d292r6sqb"}
+],
 "santhoshmg.santension":[
 {"v":"0.0.1","e":"^1.84.0","h":"18011jqihm68i9clygki52snfapxhrmy4hqc3b7d1ig4p6csl15n"}
 ],
@@ -9927,6 +9942,8 @@
 {"v":"0.1.0","e":"^1.75.0","h":"197b7kjihd78nvf4y8hja1n6v0d249sqxdkc4ng900adfp65n517"}
 ],
 "thingboot.thingboot-tools-studio":[
+{"v":"1.2.8","e":"^1.85.0","h":"0wcrf1jys4rqsm1577igw7167svx6fmq3r55jlgs4g5wisk61nbg"},
+{"v":"1.2.6","e":"^1.85.0","h":"0afasy3vw9kv6xqfqsbkcmn6qg20hsgh08qbvdgg4i8l8k8gp24q"},
 {"v":"1.1.1","e":"^1.85.0","h":"11sgkbysplr9h3ilxmliw57fdg2m7cq8jhl7rl9s2rbk0q6yhid7"},
 {"v":"1.1.0","e":"^1.85.0","h":"0m9qxq4x0fjxhpry6lpkabrh6k3s07jq4pzsr4bcmg2nqvnhvwqq"},
 {"v":"1.0.16","e":"^1.85.0","h":"00ja74xdm472g8fwj6fcz1wb5i3x94z6hsrfkdflfjgrcf66m1wj"},
