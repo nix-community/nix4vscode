@@ -485,6 +485,9 @@
 "firstbabyreborn-ai.dockerfile-golang-binary":[
 {"v":"1.0.0","e":"^1.75.0","h":"1q60swsg6nhgs93ksaw48pajp53pwrs4kra5m1pv2whbbhdflgvr"}
 ],
+"firstbabyreborn-ai.mysql-opt-composite-index":[
+{"v":"1.0.0","e":"^1.75.0","h":"0lphvh9canj976jgigqbr13z28cgi1i7y6izxla0ajfbznwbm57k"}
+],
 "firstbabyreborn-ai.secret-shield-aws-keys-scan":[
 {"v":"1.0.0","e":"^1.75.0","h":"0bdncbhpiphf9n3rr2wfxz3ih4pivlzr6fsry1gqxdvkcs2xw5qj"}
 ],
@@ -654,6 +657,7 @@
 {"v":"0.1.0","e":"^1.85.0","h":"0pc0l4qr5rbhf2qnlnmvxcg4svl03pkz0bqdjbpqy1kd00rzjamb"}
 ],
 "jlchmura.lpc":[
+{"v":"1.1.60","e":"^1.75.0","h":"19ki1402dvw761mjsgamhwqx5952dqkkggdz4j2rv50kxsi4z55j"},
 {"v":"1.1.59","e":"^1.75.0","h":"0j6xlirmgwg1q8cmpp0rhykr6vcm872ppiwx7kn87587r54rxzbf"}
 ],
 "jochen.iconfont-preview":[
@@ -1757,10 +1761,16 @@
 {"v":"0.1.2","e":"^1.90.0","h":"125ndwymswphb100dnghkjrrvh62sqzbxvnppvhbik26rxq8mnfy"},
 {"v":"0.1.0","e":"^1.90.0","h":"07nhz0va669l27bwkgw397bmrdp8sjdvr9q7mq6lszgf9dzzr3y5"}
 ],
+"zovo.zovo-cargo-audit-viewer":[
+{"v":"0.1.0","e":"^1.75.0","h":"1m2xy3rz2dbafwvkwvwwwk4311q0zjfbgab17c8mq0d8x678a3n5"}
+],
 "zovo.zovo-minidump-viewer":[
 {"v":"0.1.4","e":"^1.75.0","h":"0clip6avbc8ibv689fmaga1kxdh9d08vfbs1c63s4amjk8h88v7q"},
 {"v":"0.1.3","e":"^1.75.0","h":"0vbm493icg4b29aqh8jdhl8iczxvy94adsqxaa3sqzid0fgkflff"},
 {"v":"0.1.2","e":"^1.75.0","h":"11zxwrj6mfxkw4l7cgfkdg8nbn73x4b2hry5li2iaaz01lxchryc"}
+],
+"zovo.zovo-pitest-mutation-viewer":[
+{"v":"0.1.0","e":"^1.75.0","h":"0645c761k2997pvmwzpl6blnb3b6k29yh8i4b49lz903dfd10ph5"}
 ],
 "zrk222.factoryline-vscode":[
 {"v":"1.3.3","e":"^1.85.0","h":"0g0y7p7wss6s0950864yikafib2far6f618274i52al66vcdyh2f"},
