@@ -1395,6 +1395,7 @@
 {"v":"0.1.1","e":"^1.85.0","h":"1wkd17zhapcil0ihyhasm4nm1jyba1dancqj6c7bfpknikbj8jdv"}
 ],
 "orchidfiles.pm2":[
+{"v":"1.3.1","e":"^1.85.0","h":"18q72gqhp54y9qlqp1jfxy1rmqjp1fswwzzziis7sblh6g6vpg3c"},
 {"v":"1.3.0","e":"^1.85.0","h":"0z965w4k139b1100jsxapyi27blj3126g8kwjirva7livkdgaygv"},
 {"v":"1.2.0","e":"^1.85.0","h":"04p6b88xp21d4gmdqaclikxw08lhq5fq3l4ra55apgni8pfgsjxl"},
 {"v":"1.1.0","e":"^1.85.0","h":"15fcbmnbj9hca0n3rbz1qx1mj7q6bk4pfr8663pgahr4m5xaiv7z"},
@@ -2325,6 +2326,9 @@
 {"v":"0.1.1","e":"^1.23.0","h":"1ygk0525ysys7sj0g7dcf46k72v2gkaf9la18qkf9hbq3w6yrj7g"},
 {"v":"0.1.0","e":"^1.23.0","h":"14hmxhqlp6agy68dgbfr0hgi864kbhq174dz4jkahzbdq4n72bb7"}
 ],
+"zovo.zovo-chrome-trace-viewer":[
+{"v":"0.1.0","e":"^1.75.0","h":"0h275z4nsj21dsldfcl5nbk6kkzvlmzhrxp2z0qa2m8iic92gmvc"}
+],
 "zovo.zovo-duckdb-viewer":[
 {"v":"0.1.0","e":"^1.75.0","h":"1lap5k056wn74120ng0zx4zxw8abq7d4wrcgrr1as3k7ja5a6nah"}
 ],
@@ -2336,5 +2340,12 @@
 ],
 "zovo.zovo-jstat-gc-viewer":[
 {"v":"0.1.0","e":"^1.75.0","h":"1gr5j2bh0hhc9msif8basx0s094hdy3mmnfn924vnvqkmk6n5p4a"}
+],
+"zovo.zovo-python-tracemalloc-viewer":[
+{"v":"0.1.0","e":"^1.75.0","h":"0mmlrkcdlq71qlmj5jqw6g74xprpndgk09p9ri9imh9jqb056p0j"}
+],
+"zovo.zovo-vercel-netlify-config-viewer":[
+{"v":"0.1.1","e":"^1.75.0","h":"1ck4slv15fs51ab90dak3brd2bbdhhh5nif6l5fzs9xvg47gm5l8"},
+{"v":"0.1.0","e":"^1.75.0","h":"0ydxjz431y1a6vdsnp5d2xwhpbd0f2k5nydrrgyyh97dfx153y12"}
 ]
 }

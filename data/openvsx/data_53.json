@@ -1308,7 +1308,9 @@
 {"v":"1.2.0","e":"^1.98.0","h":"023b59hfqbi2671zzvgc6qkb3a69ys3ad2n5np4bg7lxlpsjbd6l"}
 ],
 "souravmsh.heartbeat":[
+{"v":"1.3.1","e":"^1.80.0","h":"1mw8w7gmv6a3fpdicaf5mzs4bhzyv4sxbllj643i4fj6pff6gi0n"},
 {"v":"1.3.0","e":"^1.80.0","h":"18fdvdykcfzvx5lgq1xkvwl9zpvkzr5ra9xjaxbigj3syyjqvgf5"},
+{"v":"1.2.5","e":"^1.80.0","h":"0dr854gnx90flwl269i6m15cf778sy38317aakzpx1mgkj0l2n1i"},
 {"v":"1.2.0","e":"^1.80.0","h":"0csf5pnhanbbbqlk4541k0xbll0h6h1zx9y6k7csgp613k8r02ys"}
 ],
 "splunk.observability-studio":[
@@ -1526,5 +1528,9 @@
 ],
 "zovo.zovo-otel-jaeger-trace-viewer":[
 {"v":"0.1.0","e":"^1.75.0","h":"0wvvm62f5n00g36jd27w51890vib32x8iqqxzb9rq57kliy9svhv"}
+],
+"zovo.zovo-turborepo-nx-config-viewer":[
+{"v":"0.1.1","e":"^1.75.0","h":"17dmqdh6k5slxvqz7ipbvfjdfrrnyhhvxy6cnhfbf73nlqq11h49"},
+{"v":"0.1.0","e":"^1.75.0","h":"0ijpv9av45p0882ls361mbz0h2frk1a6ldpy2dbpq8a3zj8s65b3"}
 ]
 }
