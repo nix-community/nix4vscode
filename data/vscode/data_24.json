@@ -294,6 +294,9 @@
 {"v":"0.0.2","e":"0.10.x","h":"0fnhxzgihigk9kvm2qrpywl8ks78jagvanwmn62h0p1r14pm3r1n"},
 {"v":"0.0.1","e":">=0.9.0-pre.1","h":"1hzmlc4pfkgz4xyp4mymlgikwvw3891nsphw7p2s125aqzpwiw83"}
 ],
+"alejandroantunez.workspace-tools-mcp-server":[
+{"v":"0.1.0","e":"^1.90.0","h":"1nmn1rcml6s534vnalf73xvdamfkga81fr3zic4jjwihgvqfbazv"}
+],
 "alensiljak.abcjs-vscode":[
 {"v":"2.9.1","e":"^1.75.0","h":"0bfpafaz6j7rxqg9lvj83nm5fgvgv4jxax6i1bybjp0gjm1idhjv"},
 {"v":"2.9.0","e":"^1.75.0","h":"01m8npnp1i7nb27ql0sq2y99r2lpxkbz8j4i1jcqpbhdvv6h1y03"},
@@ -2746,6 +2749,7 @@
 {"v":"1.0.0","e":"^1.60.0","h":"195kxgvmrl03zn6blzwy01wfmh8xc7wl5ln5a9z6i5nss5i86m41"}
 ],
 "fridaplatform.frida-extension":[
+{"v":"3.2.3","e":"^1.96.0","h":"1yhmxbv72iplzbf02cihyig9jdcncbya0nd69qash749yaj8anfw","r":true},
 {"v":"3.2.2","e":"^1.96.0","h":"0a2r0xb5v6sspb8nlxp7wrwh2zd76sn9lq7bnq966m7vgfys5gw7"},
 {"v":"3.2.1","e":"^1.96.0","h":"0ymnv7dv73dbg8bsznjnq2vrp65aaz0kamhd85gzx3b0zgszkqdh","r":true},
 {"v":"3.2.0","e":"^1.96.0","h":"0w8xyg5cr762ni31n68jpxkd1l5p5ljh82snfkbv76hfq0wyi77q"},
@@ -3803,6 +3807,7 @@
 {"v":"0.0.1","e":"^1.10.0","h":"16ih319ljh8mrkk6yhlpaidz1fpia6zzk5kybmbppm6gx6c9ssmh"}
 ],
 "ia-souveraine.ia-souveraine-chat":[
+{"v":"0.1.24","e":"^1.85.0","h":"1vzklixs1k8xiy4c68jqs4afnvwgb6vzdlcxfhzq8bwy6s6950k8"},
 {"v":"0.1.16","e":"^1.85.0","h":"089swj0nmwc2g9nvfwi605yk0c1arwlwmqfbyhsa1jmqyhk1hg7d"},
 {"v":"0.1.15","e":"^1.85.0","h":"1fwjnmyp5w8ha8rbsy2pwmdswqrdf410vry7f8jkw2vb4vfsjlwy"}
 ],
@@ -5047,6 +5052,7 @@
 {"v":"0.1.0","e":"^1.85.0","h":"10wkq3v5c8wjqql5z9ldrw36qqkfwx5ij7gjb4rb25rzs5n9h5a8"}
 ],
 "kashifali.pairbridge":[
+{"v":"0.2.0","e":"^1.145.0","h":"0f0zafpppxszpd7p83xmy1yslrrf4d5kxsv335mi7mkx2wiyyc86"},
 {"v":"0.1.2","e":"^1.145.0","h":"1f7slcbp54wvf5nrwsp5iq5n9sx9fshc0bbkhdb1gg0wmkbsxcdc"},
 {"v":"0.1.0","e":"^1.145.0","h":"16b8r7rb4rl219zi2qkadpgkmwy1ai9m2sj3s41jay8hp03a2m1y"}
 ],
@@ -9234,6 +9240,9 @@
 {"v":"0.0.2","e":"^1.74.0","h":"03f088ldbhn9r79p2ibv9aq3045idqai60iva741brif39q03a42"},
 {"v":"0.0.1","e":"^1.74.0","h":"16ar635dnzn8c2wrrifwddsybc74bplwb9sxanckfiqfy7yh7kp1"}
 ],
+"thomasblaine.dracula-remastered":[
+{"v":"1.0.1","e":"^1.128.0","h":"155m89r40j45wa91xjr7w6lka18j0b7hpb7ibrpd6ryhyr9krc9j"}
+],
 "timuntersberger.nogscript-language-support":[
 {"v":"0.0.1","e":"^1.52.0","h":"07ddawppma36iwdk09vywq1fp3202x6y6mhpmkscby8gcxgnd0k9"}
 ],
@@ -9309,6 +9318,9 @@
 {"v":"0.0.3","e":"^1.86.0","h":"064pclqpzkgxgvjbfy22an93d20p94yvmlnrgbdqidyqp37sk3sc"},
 {"v":"0.0.2","e":"^1.86.0","h":"1fcwzbn6wxmjxxa0i41fihfnmn9skr8y95rl25ba0kjd2kxmkvxg"},
 {"v":"0.0.1","e":"^1.86.0","h":"0vq81kkxdaliv6xqf308ikv4qdnkcdhcvf91rvrfb5v9rfxwql87"}
+],
+"toolsmith-labs.branch-sweeper":[
+{"v":"0.1.0","e":"^1.90.0","h":"0d9l1f5b8f4pagcbbgavfw62bvjjxcrswgzgpf81lvycdbrwb4hr"}
 ],
 "torshepherd.raining-in":[
 {"v":"1.1.1","e":"^1.94.0","h":"1dm92582wrmh1wm9hwdrfby7i3yb2kywic84rq6ykahx8f9y6cvl"},
@@ -9621,6 +9633,9 @@
 ],
 "vineetkumarmotwani.smart-file-combiner-for-ai":[
 {"v":"0.0.2","e":"^1.101.0","h":"0l2wypaphgsm6mjii15j9f3iz8b7w5kv1k3ibnmmw0yph6acj2cx"}
+],
+"viraj3106.tuntun-debugger":[
+{"v":"0.1.0","e":"^1.80.0","h":"0pmz9kqwh90npdqcd38vrsvy2vc73kb3nx9vbjm9zq58zrgs0vll"}
 ],
 "vishalraut.vscode-toon":[
 {"v":"0.2.11","e":"^1.80.0","h":"0arhggai923530d3ibmapym0mqg0yr7a9fxw81yp2cf4c01dx9qi"},

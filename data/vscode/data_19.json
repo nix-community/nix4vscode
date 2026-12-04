@@ -113,6 +113,7 @@
 {"v":"0.0.1","e":"^1.104.0","h":"12dnzfs8j8ydraga9fby5f0j82vcifqaqh71qnjqcz0j75nn6fh2"}
 ],
 "agenttelemetry-team.agenttelemetry":[
+{"v":"2.3.4","e":"^1.85.0","h":"0a1lq92bs7ifp5qf9y7dazcvcj1nj4swks8dbvnkvry3x1k33vvx","r":true},
 {"v":"2.3.3","e":"^1.85.0","h":"1ns8s1zrj4fpa4mzn5wcszs6gzlgkv79hdpj8hw9566r15smmr7k","r":true},
 {"v":"2.3.2","e":"^1.85.0","h":"0vrafp6vk7vd11hawwx5r7jrp4xx3n2laiq995fp006ij0fh90xv","r":true},
 {"v":"2.3.1","e":"^1.85.0","h":"0k3lfd70miqss0awjzqkyy506l31zg16my6fb4sdhh7lyifhcg4m","r":true},
@@ -2622,6 +2623,10 @@
 {"v":"1.16.3","e":"^1.45.0","h":"1waahrj4hqx6g279wn1rynlx994pyc3ji7kk589gs6gczhvw02ra"}
 ],
 "docker.docker":[
+{"v":"0.19.2","e":"^1.92.0","p":"darwin-arm64","h":"1aqg4jk8hcwppan4z36ya17976f0b5nj8wjaszbngzr1ya2x33bf"},
+{"v":"0.19.2","e":"^1.92.0","p":"darwin-x64","h":"0sqx8aghbz3d4hfgsrls35wdbii575ij65psqirwhcq8bnf5kf88"},
+{"v":"0.19.2","e":"^1.92.0","p":"linux-arm64","h":"1c7cx59f787ghxzbqlrxb6mabfys0y9l80vvvnzn9994q84h97zz"},
+{"v":"0.19.2","e":"^1.92.0","p":"linux-x64","h":"1jvwr10q2609mda0dfj5pp01a9pawz6vzq9irhf4j9fifp8215ml"},
 {"v":"0.19.1","e":"^1.92.0","p":"darwin-arm64","h":"07bj4vfyih3cwc4pidx959gbz6gj2s4sjpxw7x16w42ch8jsjc5p"},
 {"v":"0.19.1","e":"^1.92.0","p":"darwin-x64","h":"0zkp3m8wzbnj23vv1yhfs94xd2qm0298bwf0cpk44w73179xyamy"},
 {"v":"0.19.1","e":"^1.92.0","p":"linux-arm64","h":"06n9w20dvc6p29b75rh8d1yncarx5kbd3xqjaqiyhkr53yxzga7i"},
@@ -4767,6 +4772,8 @@
 {"v":"0.0.1","e":"^1.103.0","h":"1hb6j18k0yjgk383hrjf1sv9aiifb1fsjqz1bhjfk8nl8dwhxzdi"}
 ],
 "ivanechkheidze.aiworkhub":[
+{"v":"0.13.28","e":"^1.93.0","h":"0bjfkajqxc51wwmmvrqy42jnz0r5r4fc122zv485k80iin7dxv80"},
+{"v":"0.13.26","e":"^1.93.0","h":"0yvhbcgx3z2vhfjm9qqqyz36h0wcm35hli274flmb3scdc2fjj2l"},
 {"v":"0.13.22","e":"^1.93.0","h":"1xlbsak2v657z27wyamjgy4pzqg3w20fsj26xld2ir8ay5pqwi2f"},
 {"v":"0.13.21","e":"^1.93.0","h":"0plb72i32cabfclm721av3s2yxhq9dvgnjr7xnjp15pzfhhrm4x2"},
 {"v":"0.13.20","e":"^1.93.0","h":"1zwlnflrjlpgk5rb76jdzmjxi9p7m3ynglxm4kldzckrn7ii2rzm"},
@@ -5404,6 +5411,10 @@
 {"v":"0.0.3","e":"^1.96.0","h":"0fxbpldw33kmsrbg3ray21wsmq6vqb9jr6p480gaab60y8kf9560"},
 {"v":"0.0.2","e":"^1.96.0","h":"1b9dc3bbs8sinnymygaxgl9m9d12cd5d5zvcpn7ck0r821rqvm1j"},
 {"v":"0.0.1","e":"^1.96.0","h":"1waz0ym81zk6qppmkiwz14mjjncdxy1rfpx9z6j0i2vjy8hf4ybv"}
+],
+"k4va.k4va-contract-explorer":[
+{"v":"0.9.0","e":"^1.85.0","h":"1ngjhs3aqxzxdp2ia8ddyd4sl4h8a9njjv88ka3z21r72x6zswf3"},
+{"v":"0.6.1","e":"^1.85.0","h":"0m70zpylrr58bwywipc08fig1z98vm3x7r3b92ia9rl5r6fgzw2p"}
 ],
 "kaaiii.gotosource":[
 {"v":"0.0.5","e":"^1.64.0","h":"0zqycb7bl44rj696srl432sbi8ix4jy3ypdfyxx8606ggibr7fbh"},
@@ -11543,6 +11554,8 @@
 {"v":"0.0.1","e":"^1.81.0","h":"07fr7m337zbd29yx1hvbg41d7cxa2xfh1yyyb6zsbz50y4m2pnap"}
 ],
 "robreid.edg-lang":[
+{"v":"13.17.0","e":"^1.75.0","h":"0p6qaplaqk74q0cc552fgf3c8j5pzv2hg7r4r33vc75kvkgm0kqs"},
+{"v":"13.14.0","e":"^1.75.0","h":"1w6bdlyhh5f3w2miipm24b1zzd2r1gmm096l3gqrz0vqcgy2k6x3"},
 {"v":"13.13.0","e":"^1.75.0","h":"1yp51gayym3kfqp3cw2r2nnga7z4gr64ybffpdcyy7wyhxjxgng7"},
 {"v":"13.11.2","e":"^1.75.0","h":"0nagnm7kzc6vf6mc54qc39pvm4wc7jgxvwcj6zrknj7c9c2klciy"},
 {"v":"13.9.0","e":"^1.75.0","h":"1n8wlwh6fpcf6l9g80c846ap3ak8b954ryivd91swbk6d0ljfryv"},
@@ -13155,6 +13168,7 @@
 {"v":"1.1.39","e":"^1.109.0","h":"16pcmhw04x9605r8hllyadkvf9v2p6g27ayq6lfpi85kwy7qn84j"}
 ],
 "vicanent.gcmp":[
+{"v":"0.29.9","e":">=1.138.0","h":"14qhszs8p35q7jh1lg4x4vsz9wzrx7hjhkmpi2bh8g39p59z2h1p"},
 {"v":"0.29.8","e":">=1.138.0","h":"06m2sgzvv3pd6nshnrf4ml2q32prfmwvx9mm7ivqwsaxgksjj707"},
 {"v":"0.29.7","e":">=1.138.0","h":"0xg71kg6g88lj7ckb0n0ads7snavzk98756yfgjhl6phskpav77v"},
 {"v":"0.29.6","e":">=1.138.0","h":"15vvbffk23bwvvh9m929p9azd8j65mvr3isc2wd7di6as679wjmp"},
@@ -14125,6 +14139,7 @@
 {"v":"0.0.1","e":"^1.43.0","h":"1wp2hrdyd3jj9q0fh5pcpy38kf3jjbsl29s12dc5lc2y7i9sg6ck"}
 ],
 "zecro.sqlite-desk":[
+{"v":"0.1.4","e":"^1.85.0","h":"0095avaqg33np08fjlq9yjywj4bvqcnlz2c7qm0m8cwscnnmizwn"},
 {"v":"0.1.3","e":"^1.85.0","h":"0vbybxmh126hi1d50n9gpn59wmj2nay326ljh15g2hcsv0ifscnj"},
 {"v":"0.1.2","e":"^1.85.0","h":"124njzs1nbbfc6094wv50b23mk0sg0s36fr82n4wa7yjn6yq2gvr"}
 ],
