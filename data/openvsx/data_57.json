@@ -597,6 +597,10 @@
 {"v":"0.36.1","e":"^1.43.0","h":"191az1gi6c1l8rn46kbmajancsdxk81kpj465dpv69d49kraa7y9"}
 ],
 "dbxlite.dbxlite":[
+{"v":"0.3.0","e":"^1.85.0","p":"darwin-arm64","h":"07fqzhhn606gqg7n1w8aackirdxlfzx36xk6dbibcxrnn64lwvqb"},
+{"v":"0.3.0","e":"^1.85.0","p":"darwin-x64","h":"1garcn596vd19fpb0zahaw7hkx6p8jdrpgcai4mh6i123m92fzry"},
+{"v":"0.3.0","e":"^1.85.0","p":"linux-arm64","h":"1qjsaddfjazpq9w07jl5s4lyp9kfips4z6sb0w48rswjr2gbm34c"},
+{"v":"0.3.0","e":"^1.85.0","p":"linux-x64","h":"0znn4kzjb2iy793lcy1l08bj539c9bn762c1qww9g06anwilj76k"},
 {"v":"0.2.1","e":"^1.85.0","p":"darwin-arm64","h":"0j1y37sdq0hsph26z7cixc0w87fd4jq55blgdv1k4jfysm6xbi7w"},
 {"v":"0.2.1","e":"^1.85.0","p":"darwin-x64","h":"0sqa7a3qv7n5dka1pfc510j1nfwdkfz5wlza0dagwa7sck0zwdmp"},
 {"v":"0.2.1","e":"^1.85.0","p":"linux-arm64","h":"1r9nprn4gsx8q2vf1h048gznksq6wwzrqvaii0vyx19a9vxbicmc"},
@@ -682,6 +686,9 @@
 ],
 "firstbabyreborn-ai.json-to-ts-record-map-types":[
 {"v":"1.0.0","e":"^1.75.0","h":"102j28x7mrl7g137335dabsm0hr3m1agzpdpnyhyvz2mj44fbcyi"}
+],
+"firstbabyreborn-ai.jwt-verify-hs256-decode":[
+{"v":"1.0.0","e":"^1.75.0","h":"0cfa793v91z5z2143himghcgj2angqxkrarknppgb7g7wksqphv5"}
 ],
 "firstbabyreborn-ai.vitest-jest-mock-fetch-global":[
 {"v":"1.0.0","e":"^1.75.0","h":"1vvwcwygqm3c4hdgazz4y3rr511bjbgnhp1v61954848zkr6fr9a"}
@@ -864,6 +871,8 @@
 {"v":"1.2.0","e":"^1.85.0","h":"02jz4jp2lkcncb47jwd3xsch5a2zlqq761a7gd3y9q4c3ias7vvc"}
 ],
 "kajitiluna.erd-designer":[
+{"v":"0.261129.104300","e":"^1.105.0","h":"0bs14vdcidgf3rsdc17rbv4a6vxgm0a58crhpmnn14qkghn6brxg"},
+{"v":"0.261123.142131","e":"^1.105.0","h":"00xakv1n446as3rz3xrq4rvjzv7z8y25x6v2fbpybnn1xjvqmgy3"},
 {"v":"0.261108.144217","e":"^1.105.0","h":"1xig3ydbfzqlbk6bacn1dbzvnymyyns4z8xny6h3l5hl2dwis0y1"},
 {"v":"0.261108.1040","e":"^1.105.0","h":"1zg48xhryfzcklmhdvqambv79fj92swv5jrzsv86ds4cg8d06rvy"},
 {"v":"0.261102.4845","e":"^1.105.0","h":"1h7pqh2xjd4lcg78lj2ha0j31ak3rwm8g1nxzsrkadzqkqivds36"},
@@ -1324,6 +1333,12 @@
 {"v":"0.4.3","e":"^1.104.0","h":"0vw3rzxk1r79rsyddp59imi4a4hbrppsks43hkqw85yjdl2nbih3"},
 {"v":"0.4.2","e":"^1.104.0","h":"1vp2ig6gfwhdgmiggc5sw81c39mfzzwphn0jam6wsz5ds4135yz4"},
 {"v":"0.4.1","e":"^1.104.0","h":"0qrdg409kmzzj5ddda41qm4hd7sgv1c93ccfz34d2431rlhn9za1"}
+],
+"mohamedhakeem.ldf-syntax-analyzer":[
+{"v":"0.4.0","e":"^1.85.0","h":"03l8sjlzjxr3r5a9w123w2lby8xjq4i15lsnv5f9qx0b4wc5n1d9"},
+{"v":"0.3.0","e":"^1.85.0","h":"1ywd4nv2kiqq5z9mb1sv4srrrv61swnwq4rc3mqblq2sm521m4sa"},
+{"v":"0.2.0","e":"^1.85.0","h":"0vnk0lb235lh2h45gmqp853clmsa038d8skgb7244ca2jvjgwi55"},
+{"v":"0.1.0","e":"^1.85.0","h":"1vhz6chgp8a3370p7j4lfklmr1jca44ghbmdcgn3fcd6rvmh6jln"}
 ],
 "ms-ceintl.vscode-language-pack-cs":[
 {"v":"1.131.0","e":"^1.131.0","h":"0y94srkbwb96mszd3zrskicn66lpbkfihgcqa2gmw4ihqsggxlyh"},
