@@ -2220,6 +2220,7 @@
 {"v":"1.2.17","e":"^1.61.0","h":"1z8adj0lxfyhj63amyhrqjdwqs34lvsrr9xfd7xwxv22m1qm56hl"}
 ],
 "leadlens.leadlens":[
+{"v":"1.1.8","e":"^1.90.0","h":"0grmf9qnv5dkxnfikm5r614lqqfkm73dlxcgcsdzsnlgwgj2c6mi"},
 {"v":"1.1.7","e":"^1.90.0","h":"0zlq6s6vq6mj1j3cg3whyf7q0p8ckcwyfd1qsh95gcxwl1pmbkql"},
 {"v":"1.1.6","e":"^1.90.0","h":"0k3zhf2b7izzmyzp0qx3rdmq3cvc59p5vapii8jdmr50cpm9rrzy"},
 {"v":"1.1.5","e":"^1.90.0","h":"0658vnkkyqiv8qdprxkvjkrrwvlyj2p775znh3ph23cc70yxq86a"},
@@ -3142,6 +3143,12 @@
 {"v":"0.1.1","e":"^1.75.0","h":"1ivxw9kw1b3advfinzybr9jc0rr5n2q5bll996sb900g55ydwl2q"},
 {"v":"0.1.0","e":"^1.75.0","h":"0gr8szlkvy8bxvxvrilkkjkz9xb434hzxm24pymvj1pmjn8bf7rd"}
 ],
+"zovo.zovo-aws-s3-bucket-policy-auditor":[
+{"v":"0.1.0","e":"^1.75.0","h":"0hrfyy1a98gj9a518f1m8sahhns48plp78sin6lg8hrqa8pkqipr"}
+],
+"zovo.zovo-backstage-catalog-scorecard-guard":[
+{"v":"0.1.0","e":"^1.75.0","h":"0586dx8m1xd3z60zyw7kbi9skmy596211hdyrawl6nxgb1fdbm5g"}
+],
 "zovo.zovo-html-css-class-intellisense":[
 {"v":"0.2.5","e":"^1.90.0","h":"071iqxfx1jbflc4w72dx6x76bf4j1nak8nwbkypqpw9rzkx2d9q9"},
 {"v":"0.2.4","e":"^1.90.0","h":"1addvc5ks17i32byzka96dvx38ibaa5mvn3j7c1ikdihdv9vhij1"},
@@ -3150,5 +3157,8 @@
 {"v":"0.2.1","e":"^1.90.0","h":"0g67yi66risb2m4id4qby8dpnmd7m9413v5ldhanzj2ya13vdr7w"},
 {"v":"0.2.0","e":"^1.90.0","h":"1d78b0b0ig2qvbgzj10dwa7bj5is399qi9hb3lcc5wk3khr1rml9"},
 {"v":"0.1.0","e":"^1.90.0","h":"0dskhd7gypb96xcji124rkrpkkhk2riwb79ccq1hsp77gbcm0pb6"}
+],
+"zovo.zovo-k8s-hpa-pdb-resilience-guard":[
+{"v":"0.1.0","e":"^1.75.0","h":"0rc0ypb14sh25z6vy3myms72akjrjy8f6qbw17k159d72h1sn4yr"}
 ]
 }

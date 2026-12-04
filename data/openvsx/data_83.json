@@ -2604,6 +2604,8 @@
 {"v":"0.2.0","e":"^1.90.0","h":"13rml2svldy6ahvzxa7d3dd70pnx3fm2g6wziyqm77s1j0yawnq2"}
 ],
 "texyon.texyon":[
+{"v":"0.4.0","e":"^1.85.0","p":"darwin-arm64","h":"0xxhz73nghlr26swm4rldj70ffk7b6bv07yfvg8rflvpc6351q65"},
+{"v":"0.4.0","e":"^1.85.0","p":"linux-x64","h":"10bvpsgxsc3pvxjzprd7j99nnv709jrblm1ph1a0441yg45h1kxg"},
 {"v":"0.3.1","e":"^1.85.0","p":"darwin-arm64","h":"0ixhc6pg710jam05hhh92a9dpwqmkg56arvgq9rhjqwgccnwccsx"},
 {"v":"0.3.1","e":"^1.85.0","p":"linux-x64","h":"1kzgzanlhi3imh1398cv5d305fviznj1cds7q5mzgdlwd43lrvgr"},
 {"v":"0.3.0","e":"^1.85.0","p":"darwin-arm64","h":"1q7mx6y637p6mrw8likdyiwiakbn5x66zvlq1ynyki34nnr13xzm"},
@@ -2859,6 +2861,7 @@
 {"v":"0.1.0","e":"^1.75.0","h":"16mibjwxfhrgdic8cjrqmmbikl465hw8iwaiq5zcvazxzf0hr7gz"}
 ],
 "zovo.zovo-dockerfile-analyzer":[
+{"v":"0.1.2","e":"^1.75.0","h":"09k83cm4naczf6fqnlkiw6j2camq71nw33rjgkkw8hs94h3xl5gb"},
 {"v":"0.1.1","e":"^1.75.0","h":"16cp0j8bz28yvi9iw6gcaf7c9fld6vibrj1kg6yn38vnwdhndlb5"},
 {"v":"0.1.0","e":"^1.75.0","h":"1wxajrczjw5m6z9dxbl27qa69c4djadqh8lb21ilszjm507mjvmv"}
 ],
@@ -2871,5 +2874,8 @@
 {"v":"0.1.2","e":"^1.75.0","h":"1dxnnadb8kim89wc74g94320w8dpn6war3n9x5rgid4dgc2lz6a5"},
 {"v":"0.1.1","e":"^1.75.0","h":"0ywnr73nmslbk3rp8x2yl95q7nmmsdpfn4ksr03zmpdfcr0g91c4"},
 {"v":"0.1.0","e":"^1.75.0","h":"01cfv6fdfs00rd3wz9v3386mfsnzd6r8c6fkvigrwrnf6i1ny7dg"}
+],
+"zovo.zovo-sbom-cyclonedx-vex-guard":[
+{"v":"0.1.0","e":"^1.75.0","h":"13w4d1nic5pmff3rcraa0zaw1hsldwfa51ly9cpb5r9h5mhra7vl"}
 ]
 }

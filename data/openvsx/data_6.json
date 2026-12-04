@@ -605,6 +605,8 @@
 {"v":"1.0.0","e":"^1.85.0","h":"0ihx20d6kfwsx9jmimbpb5m99jczhsx2acn6g1lcgk86mv4x6z1l"}
 ],
 "kio-lang.kio":[
+{"v":"0.3.2","e":"^1.95.0","h":"1a5f89lm8v2bnxk92rpivm0jghi25fbdwb33zvsg7mzmh8y5w1mz"},
+{"v":"0.3.1","e":"^1.95.0","h":"1rg65bma160h2wljiaclzihhmw350szsdbc6hafpcbdc5ckavwqj"},
 {"v":"0.3.0","e":"^1.95.0","h":"1187zifds1abwl4b2yxvsw5c0dxsww9b0qyi4qzzq4kb59mqbd6n"},
 {"v":"0.2.3","e":"^1.95.0","h":"1cbfw6lm1j2v1r5wgvki3l36kcl8fipir6q0pb2lvvyj0f2dblq8"},
 {"v":"0.2.2","e":"^1.95.0","h":"0705dcag8fly1d0pvmq9s514n7583n6ja72lpx18b1nsz7sah8dg"},
@@ -1670,6 +1672,9 @@
 "zero-dawn-studios.pin-panel":[
 {"v":"0.1.0","e":"^1.75.0","h":"0x8f2gziapb3h1lyd2lf6psw7gpi6fabkciy98mfldw415wz40k1"}
 ],
+"zovo.zovo-crossplane-xr-composition-guard":[
+{"v":"0.1.0","e":"^1.75.0","h":"168v3qpk47nf81rj96x3q9gpbviy57j4cl7sm0bbhh5syvzg0ijk"}
+],
 "zovo.zovo-docker-compose-viewer":[
 {"v":"0.1.1","e":"^1.75.0","h":"1pah4cx3wwyihwmfdhnclwnxcmlq3g0wq9w3i1jlp5ckdcr9wai4"},
 {"v":"0.1.0","e":"^1.75.0","h":"16kwnaz6367nmif89xvi1ycfalrqdgzpkmzmszgvhjvkm8nzkygp"}
@@ -1684,10 +1689,12 @@
 {"v":"0.1.0","e":"^1.75.0","h":"1bf75349x583164y4idmbd0vnd9k2xf5fja6yp27c370mzd14ixx"}
 ],
 "zovo.zovo-prometheus-viewer":[
+{"v":"0.1.2","e":"^1.75.0","h":"0amkw15i5yj80x5lr3jnjrmlg5dhc781dwq71800l057skpss73r"},
 {"v":"0.1.1","e":"^1.75.0","h":"0rbir3qc399n5xnj2kh3n36siaxnqfkmchbzljs3r8d31j7v34dl"},
 {"v":"0.1.0","e":"^1.75.0","h":"0axhp5d72pcr17zwz1akn1iavgnw46sh3ikf63529cm35fqygv86"}
 ],
 "zovo.zovo-quarto-qmd-viewer":[
+{"v":"0.1.1","e":"^1.75.0","h":"10ajphvp7p3a62r3pg6bvdpg132bsgqnhwiijmmknv46ipmllsmm"},
 {"v":"0.1.0","e":"^1.75.0","h":"09sx0lmvy0g9ixx046kq0m7rkfwd9gqgvajgqcr9l20vgvx1zydr"}
 ],
 "zovo.zovo-sql-explain-plan-viewer":[

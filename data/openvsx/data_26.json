@@ -479,6 +479,9 @@
 {"v":"0.1.1","e":"^1.74.0","h":"0ps074jq3y96gqnd20h8szqbvk3r8jmrb8axgr0f84ay587cb9z8"},
 {"v":"0.1.0","e":"^1.74.0","h":"0n7mavlyqvikzxvc70pcwhj3hx3rbpnns878fki557fbapf63i07"}
 ],
+"cardamom-code.energy-state-analyzer":[
+{"v":"1.1.0","e":"^1.74.0","h":"1a2ah965c89xmzq7w2vmy9l6k76x4lhg2k1bzl3f4s128ky4ap6w"}
+],
 "celigo.celigo":[
 {"v":"1.1.3","e":"^1.104.0","h":"1gqy9cxwk5hqm9h0v7zj5wmcndphgb21hx2i1bk3vvhzcla9qzw2"},
 {"v":"1.1.2","e":"^1.104.0","h":"11ljlwg5sp0gd8kjvvfch7qh2ymcf022wig4bcqvzkk36ajr7jd0"},
@@ -3549,6 +3552,9 @@
 {"v":"0.1.1","e":"^1.23.0","h":"1mg3i0rrpyqya3xhsr43vpkfwsxyjh0dgbyixxbx3x02s68if3ca"},
 {"v":"0.1.0","e":"^1.23.0","h":"0jaccjrp7kcbfmqazi7d6sgzd4hypqd9sbpr73c4gn0d15xl47bm"}
 ],
+"zovo.zovo-asyncapi-event-contract-guard":[
+{"v":"0.1.0","e":"^1.75.0","h":"1z4g6y985946yzni1l8wxvi612yid270lj0i7k0xc1l1602dh4jn"}
+],
 "zovo.zovo-clang-tidy-report-viewer":[
 {"v":"0.1.0","e":"^1.75.0","h":"05a9fcgd67jiv2242krv0baxq79ymnn4nah6sw7za956sd28bs80"}
 ],
@@ -3557,10 +3563,15 @@
 {"v":"0.1.0","e":"^1.75.0","h":"1agj2hy1qq8qwwfa4aqz241h2haigxm93yar444vm7p50dh2wiw0"}
 ],
 "zovo.zovo-kubescape-report-viewer":[
+{"v":"0.1.1","e":"^1.75.0","h":"0akas4wrx97p0zd2xw7a37v359l8g0hv9d13gvry8ddjmzm6hy6v"},
 {"v":"0.1.0","e":"^1.75.0","h":"0hp0fy3gxx7ib8f3d2382kmp64pcrnxqrwgscf7qcz4grah75jw7"}
 ],
 "zovo.zovo-maven-settings-jvm-auditor":[
 {"v":"0.1.1","e":"^1.75.0","h":"0kcs6pc8f7ca9frwn8c0khghnmp9j8knfa6fwjnlngp26x010p03"},
 {"v":"0.1.0","e":"^1.75.0","h":"0f7vv16w3l9nfn82rn3aj23l20jn89d8q1a0yc00k6862ndnflf2"}
+],
+"zovo.zovo-nix-flake-config-viewer":[
+{"v":"0.1.1","e":"^1.75.0","h":"0l0j68yjc571sf5cza69q34m8q8z2a7b6gq6f8vhb4c23hvwilh9"},
+{"v":"0.1.0","e":"^1.75.0","h":"1v2c21shxhdm5s1qmlypxy8kzrl8ym7041hvj3sqmalggiqdf0ky"}
 ]
 }

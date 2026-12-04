@@ -841,6 +841,9 @@
 "levkosyk.vscode-android-tools":[
 {"v":"1.0.2","e":"^1.85.0","h":"00gq7y6lqpp9l73p08yf528y2mxlqj44zik4cqiw0rrbw1924xlz"}
 ],
+"logbrew.logbrew":[
+{"v":"0.1.0","e":"^1.101.0","h":"09cy03fwhwh6gnca2awz7zck2315zqp0jgc6k4k66lgr13rc9car"}
+],
 "lumiose.lumiose-vscode":[
 {"v":"0.8.1","e":"^1.100.0","p":"darwin-arm64","h":"07c2bmiyl051jc80l41hnjywlw5xkv9yyww2h84bgykr40w4cyh7"},
 {"v":"0.8.1","e":"^1.100.0","p":"darwin-x64","h":"0h63jrxrj1m49f7nrmh6aw8i1q049l6hjkqdn6czf89d43xfixq3"},
@@ -872,6 +875,9 @@
 {"v":"1.0.2","e":"^1.80.0","h":"13cdmj846vssi1jmj3rzbdlyqbrndh241h370jsb43hxlik89mam"},
 {"v":"1.0.1","e":"^1.80.0","h":"0094cin0bp67kfrplj69bha2wc7g23wd8k61xvdi1r8cfw4nsif8"},
 {"v":"1.0.0","e":"^1.80.0","h":"1f55nv5wwsb3qvg1j8cnyb92mn129x52dlyfixa20wkfkbd0mzxi"}
+],
+"mahorobalab.metatext-editor":[
+{"v":"1.0.0","e":"^1.85.0","h":"1dr9rw3ki3g2d0mg48w7zfqkrhqr15igzm1n5aysi4sxc0dwi20d"}
 ],
 "maracko.json-to-go":[
 {"v":"1.4.2","e":"^1.80.0","h":"0mg5c1qbj32bjs3108nlm35005c9kkwyzr4mmvvp1021ya50blr7"}
@@ -1746,6 +1752,10 @@
 {"v":"1.0.0","e":"^1.90.0","h":"1f67ik6lkxccfqmj2lhgfgcc4chfd7r96lpz7111sji6d32jwqw3"}
 ],
 "sudsy.sudsy":[
+{"v":"0.0.4","e":"^1.90.0","p":"darwin-arm64","h":"12yai5iyh35dj1cs7aip4ayjd553nnpdhps1061jmijilbnrypca"},
+{"v":"0.0.4","e":"^1.90.0","p":"darwin-x64","h":"1dni4fkjrj9q7lyjfbd1phxp8r81s0xkshd8gdxqqgd74w3v6lfq"},
+{"v":"0.0.4","e":"^1.90.0","p":"linux-arm64","h":"1rvwc1xg4xw8sk6nr5brqjx927wbzbr52cdnm1z7b6j7ibh1g02c"},
+{"v":"0.0.4","e":"^1.90.0","p":"linux-x64","h":"01lbm61iyd9qwp99lwqlmbnf3kd0yw49mywmw1ffjkdyvg8v58yi"},
 {"v":"0.0.3","e":"^1.90.0","p":"darwin-arm64","h":"1k2ims0zib2xl5qwqky2a744spcq57ca5lhb9bbja7ia5wcyf83k"},
 {"v":"0.0.3","e":"^1.90.0","p":"darwin-x64","h":"0zysn2z4mh1g2s9v18g1pqx9ah2nbgs6qw6636w2bz6qi6v6h55m"},
 {"v":"0.0.3","e":"^1.90.0","p":"linux-arm64","h":"0q23675fwpz6hmk2fjl4mfzd5p9ad4yf65ag3i59p7rjgad7han2"},
@@ -1898,5 +1908,9 @@
 ],
 "zovo.zovo-vim-tmux-config-auditor":[
 {"v":"0.1.0","e":"^1.75.0","h":"021y4pgby2w2b4yb6kkmfv68igl0yw97npq4kghgwzccfj22p5qy"}
+],
+"zovo.zovo-wallaby-live-test-runner":[
+{"v":"0.1.1","e":"^1.75.0","h":"0ywwqpd7cvb32574d5ascb1mgki83v7q2q6fnryscrn435krj4m6"},
+{"v":"0.1.0","e":"^1.75.0","h":"1p4f024fi75m667lncrshx35kdrdq7yzzcmyqnpzwpm24qbm7mhs"}
 ]
 }

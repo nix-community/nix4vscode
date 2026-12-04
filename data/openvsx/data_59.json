@@ -3157,6 +3157,7 @@
 {"v":"1.20.0","e":"^1.85.0","h":"1vkcvvka3z18gmx514w7n743svf291c5hjwqd5cc35k4cymszmjf"}
 ],
 "kimchidev.kimchi-vscode":[
+{"v":"0.19.0","e":"^1.85.0","h":"1bv82drsaq69w20jybr5jvszylbbawqp4nry12hxb4xgzlcli91w"},
 {"v":"0.18.1","e":"^1.85.0","h":"0fbrjj2lr7h3sikgfiwd2jnnwprrk7bjgj89n8jkx1hhzz67l58p"},
 {"v":"0.18.0","e":"^1.85.0","h":"1xwlwn32a07k75yqs22s90nwm52qjkc0c1v5sdjj247frhpmilv8"},
 {"v":"0.17.0","e":"^1.85.0","h":"1297xx9504fmzqfymdjv9a8i56mpqzwc15shzgw148r29d0hr6k7"},
@@ -3470,6 +3471,9 @@
 {"v":"2.1.0","e":"^1.101.0","h":"0rmp56sz0wbqxn50r9drpnsx8d97lqzc5sz7i0n6yi5pnn58gkcp"},
 {"v":"2.0.0","e":"^1.101.0","h":"15la86hs5caypfsj74mphpc8mda2fbwkikh87scijncbkl2f6iqp"},
 {"v":"1.5.0","e":"^1.101.0","h":"08z2gn26sdng7whfy435f0ai5hxswnv9h9gp9yxsiv02l9hrycny"}
+],
+"nowhere.cstcloud-latex":[
+{"v":"0.1.0","e":"^1.90.0","h":"18dixkdr5rl0l08xxxfz1kqra0xr2965v53hv371wi93vlxa9cxd"}
 ],
 "ocamlpro.superbol-studio-pack":[
 {"v":"0.1.0","e":"^1.76.0","h":"0mizbw6cfliz9i4fp249d9x95q6m03rnl30alib2348v1r986a3f"}
@@ -3915,6 +3919,11 @@
 {"v":"8.0.1","e":"^1.89.1","h":"14m456dmjq22z2lrvps3myz78jdy9ny6yf8k61i4q1f9bsqi1lxk"}
 ],
 "scholzmx.ry":[
+{"v":"0.13.0","e":"^1.90.0","p":"darwin-arm64","h":"0qp2hc7d69mcl2zrndk69vgr04k0fi9gdni31ind9pby5x74l5qs"},
+{"v":"0.13.0","e":"^1.90.0","p":"darwin-x64","h":"1dw2xyv91zbh9bn1jhwj1nvrmcdxqa5vbvgky3qp143slw0i143b"},
+{"v":"0.13.0","e":"^1.90.0","p":"linux-arm64","h":"0kyj3j0b6qlrjg72hq7345v16k1d9ff1j15rw7sljrw499chyrl6"},
+{"v":"0.13.0","e":"^1.90.0","p":"linux-armhf","h":"0ykj9dxsgj81qk39nizc0wqf8snfqsxjf7acn1sj6hbsqznmbi66"},
+{"v":"0.13.0","e":"^1.90.0","p":"linux-x64","h":"0ll93xsyqzxp3w86mr5w0wyyyy6nyi4c59pk9fdncmylxjf653c2"},
 {"v":"0.12.0","e":"^1.90.0","p":"darwin-arm64","h":"0q6ld9z13n7svfpvsdl5ls85vpw9w7zcl1y9v1g1cjx54j4s6x6a"},
 {"v":"0.12.0","e":"^1.90.0","p":"darwin-x64","h":"066vw23wq4fgmg1fik9ys4y03j73mh4p2my2l4b3psghn6fy894g"},
 {"v":"0.12.0","e":"^1.90.0","p":"linux-arm64","h":"0kzi2yshlvg0dw3xsahz0p5c7vsfm1ph03b8z70i4mnlzjfwbcyw"},
@@ -4572,7 +4581,11 @@
 {"v":"0.1.1","e":"^1.90.0","h":"1q8zk73vfmi8ddfkz9f5q7fy0l50ahs5h6msa463pmv43ddhip68"},
 {"v":"0.1.0","e":"^1.90.0","h":"1fr3jrzj8ch3xnjwg8vhks6q70sif1149fhsb6r25qzbfh4abfvm"}
 ],
+"zovo.zovo-canary-rollout-slo-burn-guard":[
+{"v":"0.1.0","e":"^1.75.0","h":"02g7ylsb1swq2bkgk4s0j5ppkx71g8zvri3if38d7yqs4zwhmypi"}
+],
 "zovo.zovo-dep-audit-report-viewer":[
+{"v":"0.1.1","e":"^1.75.0","h":"0a131ay44ygp6njfbwkvkx6144m0y53zznzcm3qlcl0mg4kwn5dw"},
 {"v":"0.1.0","e":"^1.75.0","h":"1h6iqacirfrmm3wjwf4yrml3cm3sdadyvgdrcryw9nja7niyvmhh"}
 ]
 }

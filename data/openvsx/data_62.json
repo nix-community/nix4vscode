@@ -219,6 +219,7 @@
 {"v":"0.1.0","e":"^1.147.0","h":"17z6grk7s2y0bcq4grchjgzsdakrpm4r8v1iaw0razc1zz0yvzc6","r":true}
 ],
 "clancytools.playbook-vscode":[
+{"v":"2.2.1","e":"^1.75.0","h":"0cmswzhw370v7dgpyk9rdayccgx4nv81liij4skc3i0s9sag9qd2"},
 {"v":"2.1.1","e":"^1.75.0","h":"1cbncq58rc0cjraxnckfhapq15w12cxzqi7z9j118km33vsf9nx7"},
 {"v":"2.1.0","e":"^1.75.0","h":"0kn4dqk3fzjafd2h82a8hf6xf5jzjwyypr7r54wdz4vyidpmxnjz"},
 {"v":"2.0.0","e":"^1.75.0","h":"0sf28gqd8av7ga9z1njk7wxagfh7gmz9fp1midawzz429ncqn7za"},
@@ -576,6 +577,12 @@
 {"v":"0.1.1","e":"^1.85.0","h":"02kr9zj4a6g2rpvdl74k4xas7j1wylsjhj1pi3kj26kp579wh1kg"},
 {"v":"0.1.0","e":"^1.85.0","h":"1rldkfwr1hn8kr1hra5rvp47kd0dwgc535pxrjg0c18aj3vckh4l"}
 ],
+"kevujin.task-time-tracker":[
+{"v":"0.1.0","e":"^1.74.0","h":"0v9hybh3dxpk08rl5lm86blhp48ycp4sb8jzd6ymkxmivs6k8h54"}
+],
+"klee-contrib-codoc.codoc-vscode":[
+{"v":"0.1.0","e":"^1.90.0","h":"1bnfykmc83nxh5i3an2hnjzgaxjlkzbnx5c28k9n7wcgagn7yw1g"}
+],
 "kodeohq.kodeo":[
 {"v":"2.4.2","e":"^1.96.0","h":"1kcdqfpz19qw06fxhwhv8577a4dpjshq1w4bzs1wbrz8sk7f2z98"},
 {"v":"2.3.0","e":"^1.96.0","h":"0vikpmivwh8bzp1vyz0kp34yv3kxiqpna4ygzw6mhvlanpxhzc62"},
@@ -790,6 +797,11 @@
 {"v":"1.7.0","e":"^1.70.0","h":"0xlgciw04cdrh9dzcr6cml0i9854xk36smkx86xang3ki8vz6iwg"},
 {"v":"1.4.7","e":"^1.70.0","h":"182fy0wj392w0pr9nj5wgnd6fxw68s4jy2dp1d16g4gv9wk7rzdl"},
 {"v":"1.4.6","e":"^1.70.0","h":"07f1zdslf9zm5dyyrhmphlja8y1ky4xqv5q4jk92vkgrw15z63ac"}
+],
+"patapscoai.remote-workspace":[
+{"v":"0.2.1","e":"^1.93.0","h":"1svg8wdmc721jcd3aqnxgbxz0mllxchzbrha4wlignslvx07czxd"},
+{"v":"0.2.1","e":"^1.93.0","p":"linux-arm64","h":"06narcg0cp1iaqbnmf4m0xv3kdvlmgigf1d63sjwgvrmr55c1jh4"},
+{"v":"0.2.1","e":"^1.93.0","p":"linux-x64","h":"1dvnsn6nmrlx3zcb3rgbfysrq150cy22416c5vf703g1yf79qqpl"}
 ],
 "patrickluzdev.esquadro":[
 {"v":"0.16.1","e":"^1.91.0","h":"1943z0sffw2c0anjcvbkkzqlzm2r8jnc469qpnkbjhhkzwqm455n"},
@@ -1672,8 +1684,14 @@
 "zmlsaggg.leksika-language":[
 {"v":"0.1.0","e":"^1.85.0","h":"1b04qjfg66k5y1vd2gy0kv7wzms3527vk2qrl3r6iyk0fqcs1cs1"}
 ],
+"zovo.zovo-data-engineering-lakehouse-pack":[
+{"v":"0.1.0","e":"^1.75.0","h":"1sqixc66bb0bzxailfrqlz0hqxbs4s2vq4pbd9n928gymc06bzrm"}
+],
 "zovo.zovo-goreleaser-golangci-viewer":[
 {"v":"0.1.0","e":"^1.75.0","h":"0xh34vvqr3r82gzw83dha1h24nsg262wqvhmnkpa751jr9p1xc8d"}
+],
+"zovo.zovo-postgres-pgbouncer-pool-guard":[
+{"v":"0.1.0","e":"^1.75.0","h":"1pjx35l129fgxqg8fyhw7bphja4wh9qxqvn6hyrdxsy6x7s8kb9a"}
 ],
 "zovo.zovo-spreadsheet-editor":[
 {"v":"0.1.2","e":"^1.90.0","h":"1wmss19qx7xhnspb0f7d7q6qxcsksi74n3vyh8v85djld0s2zf7k"},
