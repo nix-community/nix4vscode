@@ -1859,6 +1859,7 @@
 {"v":"2.9.5","e":"^1.45.0","h":"1cwl0jqp396cx270ashay0zxkxxsmis6cmrs56pq52kvnyxsw0kf"}
 ],
 "swerky.khyoot-work-tracker":[
+{"v":"0.6.6","e":"^1.95.0","h":"1wzlr1y0hv0srl31ln3sg7840pqy5ak025ynikmr77lirks7nhgd"},
 {"v":"0.6.5","e":"^1.95.0","h":"1gprs5cd9nnm214h760gc3d704qn2jgpdyjk7d1bak22s404fgpn"},
 {"v":"0.6.3","e":"^1.95.0","h":"0vqiv8k41ri6lbj0f33lwv03gxix1vhfsjk2807jyxwr2h4gz4iw"}
 ],
@@ -2367,9 +2368,17 @@
 "zovo.zovo-python-tracemalloc-viewer":[
 {"v":"0.1.0","e":"^1.75.0","h":"0mmlrkcdlq71qlmj5jqw6g74xprpndgk09p9ri9imh9jqb056p0j"}
 ],
+"zovo.zovo-tool-call-replay":[
+{"v":"0.1.1","e":"^1.75.0","h":"05vnghd6sgfm320jycp732wjfgbggqcg4sipzlzp6b083mph9a06"},
+{"v":"0.1.0","e":"^1.75.0","h":"0ilr4mc1cqh6n79galpsxzk9n3k6lg0qjyna25h3p89samghay89"}
+],
 "zovo.zovo-vercel-netlify-config-viewer":[
+{"v":"0.1.2","e":"^1.75.0","h":"1v739cisziv4lxmgxj80a6mmyn7qzs8b3ik8c8cdz2ayczns40y3"},
 {"v":"0.1.1","e":"^1.75.0","h":"1ck4slv15fs51ab90dak3brd2bbdhhh5nif6l5fzs9xvg47gm5l8"},
 {"v":"0.1.0","e":"^1.75.0","h":"0ydxjz431y1a6vdsnp5d2xwhpbd0f2k5nydrrgyyh97dfx153y12"}
+],
+"zovo.zovo-vertex-ai-model-armor-guard":[
+{"v":"0.1.0","e":"^1.75.0","h":"1w1gzrmh54488ckyafrlgm687443vk94han60h1afgb3d50yaxwq"}
 ],
 "zovo.zovo-zero-trust-mtls-cert-guard":[
 {"v":"0.1.0","e":"^1.75.0","h":"0ldzjd7vg7kfhvynfcskwqsmyr56nl2im7rn32knhhaikykys6hh"}
