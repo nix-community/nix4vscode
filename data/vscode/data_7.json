@@ -1427,6 +1427,8 @@
 {"v":"1.0.0","e":"*","h":"19rawvlnw4f1s565rbsdckyd8ffdbwn4j3slr57xp28ga18l8pac"}
 ],
 "chosengeneration.light-code-vscode":[
+{"v":"0.250.0","e":"^1.84.0","h":"0cwif59lphgz70jhcj3rnv03s00dr0d6h439rga9glkp3sf04wza"},
+{"v":"0.249.0","e":"^1.84.0","h":"0a6ivr75gb50q42g66a1984mdpq034nsqx2wcfxsdfg4bz523hsz"},
 {"v":"0.247.0","e":"^1.84.0","h":"1pb7gfln7dz4kvq6i22xcnip5hvsfydgamrvnh2hirzpzmk7yqa7"},
 {"v":"0.246.0","e":"^1.84.0","h":"15z8d6d1qm08f9gfs61x0dv0s1jyv44fxzbwfbmqih38cn5g45qx"},
 {"v":"0.245.0","e":"^1.84.0","h":"0654as9paaas3z5bz2w8fsh70ahxfkf95pjzzalv8xcxnfbswb78"},
@@ -2802,6 +2804,10 @@
 {"v":"1.0.0","e":"^1.63.0","h":"1mcycklagfcqaphpn6934lvh78q8n9gzpnmclgbdca208yi9np08"}
 ],
 "embedder.embedder-enterprise-ef7":[
+{"v":"0.3.228","e":"^1.85.0","p":"darwin-arm64","h":"1l48c9acrl56g63wmsr24y62anjxhjzsgd1c8cp75zgkh2gj1i5a"},
+{"v":"0.3.228","e":"^1.85.0","p":"darwin-x64","h":"05i6nc1szymml2kjax6d646kpq2rj0qr7mxllmdphc3jr57m9rjl"},
+{"v":"0.3.228","e":"^1.85.0","p":"linux-arm64","h":"117br3ia7025jqlmzklivabxf5chxyn7f2snz32zn4lp7qad46ks"},
+{"v":"0.3.228","e":"^1.85.0","p":"linux-x64","h":"0f6g7y3ycfv7i7nnvrss8jra5x4gls19z7zj4i0abf1jmvl0chvw"},
 {"v":"0.3.227","e":"^1.85.0","p":"darwin-arm64","h":"06zd68gxq8xynv96nyam8dkcp7w1xbmr562m0fzdaxwy5kdssr6i"},
 {"v":"0.3.227","e":"^1.85.0","p":"darwin-x64","h":"1cb1k989ih8g4kcqmlwfm93ad7yg3pn8afmy09pwdf5frdalh515"},
 {"v":"0.3.227","e":"^1.85.0","p":"linux-arm64","h":"005knah613k0pcrsgsmj3fq0cbjwpjq8cr7h9l3qfqrxs3v6ix1h"},
@@ -7844,6 +7850,9 @@
 "naveensnsgroups.industry-code-reviewer-python":[
 {"v":"0.1.0","e":"^1.85.0","h":"1422641chnq5as2pq2mk0fc7j1hjjaqjph8c75mm7zraks9imq52"}
 ],
+"nef-language.nef":[
+{"v":"1.0.0","e":"^1.90.0","h":"124vhshb0rnk5vi427ip7nbfvcjx0wp9vwf6pl6fcp37sg0w2zyi"}
+],
 "neibla.launchx":[
 {"v":"0.1.0","e":"^1.46.0","h":"0qic3pb96mwap08g5qx307q87y56z01vkzz1kdjizxl4wwpmg73q"},
 {"v":"0.0.2","e":"^1.46.0","h":"14mvxj2wnrcbj3k4c22xmmfdsds9gn8azg8lqc10d2yxp8r8wl4b"},
@@ -10701,6 +10710,8 @@
 {"v":"0.0.1","e":"^1.13.0","h":"06jf6wp28l5m2rsmqzsgphpany2g1662clyj31sf1hmdi1z15aq1"}
 ],
 "teitelberg.aantje-dev":[
+{"v":"0.4.1","e":"^1.140.0","p":"linux-arm64","h":"1hfrfr3w48v5wiwj88cyd3cfc4djzmcg1q1g3n337dn4mgxd86pi"},
+{"v":"0.4.1","e":"^1.140.0","p":"linux-x64","h":"10m6gw8x2xf0gy584d5x20qkwc5hfp1l08pkd74h3nl7xq572bj4"},
 {"v":"0.3.2","e":"^1.140.0","p":"linux-arm64","h":"1yhayv4v5bdgyg9l2f7rzblvmzjrw60mgyfcrbl52szxcd1x2grb"},
 {"v":"0.3.2","e":"^1.140.0","p":"linux-x64","h":"1s8rkmhic9dknp6kns3w45h763jgn2v8q13aphiavnbla6qy5594"}
 ],
@@ -11466,6 +11477,7 @@
 {"v":"0.1.0","e":"^1.33.0","h":"1kl5dz16ljh8i81yp7c31lnyicsvhccmnjnnn0sdjd87q389jwni"}
 ],
 "vinitgore.euler-companion":[
+{"v":"0.5.1","e":"^1.96.0","h":"1xpx0llr7y5d5rdz7fcjjz5lwzi8lwlw8a38b4v17hnf0rgbm15r"},
 {"v":"0.5.0","e":"^1.96.0","h":"0fa874hcpzmhcmp6dkh65gq15mm6kbaw8wrjm1v9l3gjcvqlsida"},
 {"v":"0.4.2","e":"^1.96.0","h":"0lcyxhwcv25xjcmmw29gz9bf3mfg3n7y5v21xs3qpf2yi390p1x4"}
 ],
@@ -11846,6 +11858,7 @@
 {"v":"0.0.1","e":"^1.60.0","h":"15fkw9xdxmxyy17irpqchvagsjcs4654lfk603ygs2wif0schp0r"}
 ],
 "woodbetweenstudio.wbs-cron-lens":[
+{"v":"1.0.1","e":"^1.85.0","h":"0s52f34rafffv26laji85lfibdvszjs9d74k8cv04f1h8x0m001k"},
 {"v":"1.0.0","e":"^1.85.0","h":"0d4y3y3an3hsx1daz0cf19w9m8605x9amvl8vzmkxpxh5y87yrjp"}
 ],
 "woolersuk.toggle-vscode-colour":[
@@ -12020,6 +12033,12 @@
 "yarden.tasklet":[
 {"v":"1.0.1","e":"^1.72.0","h":"1llra2i66lhcqx9v8fyizgaccbd83fmgly5knc2jc9mzb22wsq4x"},
 {"v":"1.0.0","e":"^1.72.0","h":"10wqprhsj5hfkw3l3x4h05p0mssyb782778qrg236szb366cr6db"}
+],
+"yazwh0.bitmagic-x16documentation":[
+{"v":"0.1.6","e":"^1.95.0","h":"0lpbw66i8axxgfxa9z51ys14rj7isy12cpl5bfn9vyfkqvswan8x"},
+{"v":"0.1.2","e":"^1.95.0","h":"0lygvg7d8j1qzyd443d76xbgy490hwgml7fnvg3bxjsav6ychizr"},
+{"v":"0.1.1","e":"^1.95.0","h":"1n046bx7bba17cjrjnlnhwgn07swmi0yq445yfq4dnxvk3bpam0h"},
+{"v":"0.1.0","e":"^1.95.0","h":"1dd58iq0zb6g46c66dgdpay0cffd97vmfs7fzp078ydgpgrdahdj"}
 ],
 "ykhirao.vscode-search-files":[
 {"v":"0.0.5","e":"^1.78.0","h":"1gxqxhnzj9ap8j9zw2w6hs0cbfkvqczy8fzk6hfvnvdmv97b44dn"},
