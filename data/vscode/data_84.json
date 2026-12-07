@@ -306,6 +306,7 @@
 {"v":"0.0.1","e":"^1.120.0","h":"1ridp02fxgzsc9il1fkygdl7g5vxgy4bgdgpz46g9jr36rw85vlj"}
 ],
 "alexanderulm.pbip-tools":[
+{"v":"0.12.13","e":"^1.85.0","h":"07ifvr6qannh26336sd94z608439mrn1nki1hdhqanwzs427cmml"},
 {"v":"0.12.7","e":"^1.85.0","h":"1snss8f3c6dwcznbxdijqs1fxkgabjxhvdvh0s1r7k0s9pmgzyqj"}
 ],
 "alexeevsergey.ethereum-gas-price":[
@@ -724,6 +725,7 @@
 {"v":"1.0.0","e":"^0.10.0","h":"0k164njwxjgk74psvad6p3qd5q9x82p4b2szkh652kzbqvka2dix"}
 ],
 "assert-pc.agent-visualizer-for-claude-code":[
+{"v":"0.5.3","e":"^1.90.0","h":"0qj6npqwra5v94khbrjiimb7rszalxjnq5ipq118iyccwl9vgi7a"},
 {"v":"0.5.2","e":"^1.90.0","h":"0pxxjdzzc27nd6b4z5gx6jyz4yzk10jdb0nah83visdrzibwm5v3"},
 {"v":"0.5.1","e":"^1.90.0","h":"0bwbcbajqmdsc7jvswnykai03gn3m0kawhm6bd19xsvs94jcfprs"},
 {"v":"0.5.0","e":"^1.90.0","h":"1ydpgfsaznnpm9drxgxd7d8312bl0xd9j4i696i76rcl14nw980k"}
@@ -1507,6 +1509,9 @@
 "cuminai.localgpu":[
 {"v":"0.0.2","e":"^1.60.0","h":"1md79kb4x3jnvgcsllh1za7pcg52yl5g79bzzbb8z1sq88djdwfk"},
 {"v":"0.0.1","e":"^1.60.0","h":"0jfng20akgb6z1b1x7g4skmydgx3apgfbkj29f0mqrrjbc12cmxz"}
+],
+"cunda.coverops":[
+{"v":"0.2.0","e":"^1.93.0","h":"008akn1hqwjalj0bmgdvw0zk7qg5h7ywhabpf4gpkm91ldknyjsh"}
 ],
 "cursed-dev.codeflow-pro":[
 {"v":"1.1.3","e":"^1.80.0","h":"07yy19i2383xyb5c8q6mnnkcjzwk5p8q0p03q4p62iyrnmsjw9c5"},
@@ -2685,6 +2690,7 @@
 {"v":"0.0.1","e":"^1.44.0","h":"0abcchaqzk5c03j1ggq33fh0d8cdfzjaww5i1i11q5mfxljswpfd"}
 ],
 "flycoo.copy-for-cli-agent":[
+{"v":"0.1.2","e":"^1.85.0","h":"011zzynia6jcl5wvci7pdnmi9m5swqr2mrkww8ynxvpi7fm5s487"},
 {"v":"0.1.1","e":"^1.85.0","h":"0d5yii5baia9k8ls3n3s7m0wfjlm8m2hbxkh5p55xgsanbzbrfks"}
 ],
 "fnando.linter":[
@@ -6809,6 +6815,9 @@
 {"v":"1.1.0","e":"^1.33.0","h":"1fzlqxd8m48naz6j6rl80h4v49nvfh4a47b1vmbhs84z3996a9gs"},
 {"v":"1.0.0","e":"^1.33.0","h":"0yjf7k5rsvgjf327kz2c6qyv17wxly8hpr7dv3aii5pgqil4kc3f"}
 ],
+"rahulchaube.blyx-drain-workers":[
+{"v":"0.2.0","e":"^1.85.0","h":"0p59ddhkhxhxqj87q5b1nrx2dfw20j36nsjdlmy91mlyxya50bri"}
+],
 "rahulchaube.blyx-turnstone":[
 {"v":"0.3.1","e":"^1.90.0","h":"136pn0i189dfb54zcmmwyz32a5flvay5c75glb8aldhq89rwgh5k"},
 {"v":"0.3.0","e":"^1.90.0","h":"0pmf13dszxz74hh4c261hj1zxj6fq7nrmg0ilpj2x1mmxvhvpk6m"},
@@ -6922,6 +6931,9 @@
 {"v":"0.0.1","e":"^1.0.0","h":"1g8hzb3a9i5bscj3fh4x9zz363ppnhkfiy1hw516wanz7spq07wz"}
 ],
 "repomine.repomine-blueprint":[
+{"v":"1.0.3","e":"^1.107.1","p":"darwin-arm64","h":"1qa7mg4kmz2ijx52m77l3s1slw6j477xmci1rybjzjpj1xqlf3z4"},
+{"v":"1.0.3","e":"^1.107.1","p":"darwin-x64","h":"1iwyykyzlvliv1xr9i2n4iarh1h84lii4jqjyp9mka5q7zdha7wz"},
+{"v":"1.0.3","e":"^1.107.1","p":"linux-x64","h":"0dmqz3z4i4sjnffkr7fs20bbnbpb3nkk71pjg5hncv7050ns9xan"},
 {"v":"1.0.2","e":"^1.107.1","p":"darwin-arm64","h":"01m5q4cikxpmxgdk5baxqz5imham9s4fjrfa7n59dp91q5iyzwb0"},
 {"v":"1.0.2","e":"^1.107.1","p":"darwin-x64","h":"03kxrzsn8rj3m5gjb270ggp3aj2g8idl482b940ri6136p57v6fx"},
 {"v":"1.0.2","e":"^1.107.1","p":"linux-x64","h":"0hcf216d3wbxg1s7fr9fzk8hvfnnz7j694vwdbaimnlfvfz419xv"},
@@ -11559,6 +11571,7 @@
 {"v":"0.0.0","e":"^1.54.0","h":"130dnsdk8hxanla0kpfpiass94553f885jmih577hb4bkgnv4h35"}
 ],
 "tokei.tokei-usage":[
+{"v":"0.5.18","e":"^1.135.0","h":"07zg0snzlj4xnfjzwk96v0w623v05mn9mndhq22fbxpmw4pq2558"},
 {"v":"0.5.16","e":"^1.135.0","h":"1abmfb4bly6fgqa6g9x85l4ywwa7hrw140j0kj4ghn92arsz7csb"},
 {"v":"0.5.14","e":"^1.135.0","h":"0bgbqcwzmwvvv5jmn24pgqi6j94bsyjkfwwdbvln56gwfc9qlz0s"},
 {"v":"0.5.8","e":"^1.135.0","h":"0nrbynz9d9bh36xll7sjn9bkx1a2xq1x4jvj3w5asnm2k2ibbh67"},
@@ -11921,6 +11934,9 @@
 {"v":"0.0.1","e":"^1.85.0","h":"0y4am0arfmic68qiz5v8gh0gg3y90kfnlzrba4pfzd702cd06pck"}
 ],
 "visualizerpro.visualizer-vscode":[
+{"v":"0.4.2","e":"^1.95.0","h":"03g7szidyapr5rrr090m27hpba3s3cgcg54yc8bi42a7ls2zhna4"},
+{"v":"0.4.1","e":"^1.95.0","h":"04zwga5yjk6hsk2man0244ijw244k6c1rjffsgm420x8iwhzy98i"},
+{"v":"0.4.0","e":"^1.95.0","h":"1k37p8ay60lsd52g7rrrpr5zraa186cs6b3n115sbfk5wk6ipwcl"},
 {"v":"0.3.0","e":"^1.95.0","h":"1yw84ds5hmjwm3ifi4hl99gxnszhvvrkjcs65rwpcmymbwnf7wq7"},
 {"v":"0.2.6","e":"^1.95.0","h":"0ms585k3cbsb42xb2n471rq8jpz41l8q4an3lvmn4jzny8z02y2k"},
 {"v":"0.2.5","e":"^1.95.0","h":"13ikwsqsdp3zax1z4737s6l4zs3i5m4kzfgjjhp4f3dnfz5j7r4p"}

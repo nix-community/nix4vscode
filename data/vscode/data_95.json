@@ -125,6 +125,11 @@
 {"v":"0.2.0","e":"^1.90.0","h":"01mzz02jhgjxrh0vk5khjkavikz3z1gk1wnpfs9jl02fzq9d32pj"}
 ],
 "abacusai.abacusai-agent":[
+{"v":"1.86.0","e":"^1.105.0","p":"darwin-arm64","h":"1ldv65acdwpy70ibgx4xj3zvyvfmm27w57mn073lmi9vhnqhq81i"},
+{"v":"1.86.0","e":"^1.105.0","p":"darwin-x64","h":"1innimcyi1a5w359cm5c7z5ma51i4kifsrx62npmjm4h4lwshp62"},
+{"v":"1.86.0","e":"^1.105.0","p":"linux-arm64","h":"1pj7dkzqnsixv158qcpn0d9c9dfkxbgqsk9rl89majak4xklpdyq"},
+{"v":"1.86.0","e":"^1.105.0","p":"linux-armhf","h":"1r7gc7lq2scxziqj4mdmnxzhlndvr4kxsdds8yini78fn0q6xp50"},
+{"v":"1.86.0","e":"^1.105.0","p":"linux-x64","h":"0f0kr6avjf8vwksv4d0jgzp3jkqdl201abah54nvv1xl3l88yxww"},
 {"v":"1.85.2","e":"^1.105.0","p":"darwin-arm64","h":"04514p9i7kbbj8dwsyfrb6a9shs82d7y0mifkjz9fz9sfkbmwpf7","r":true},
 {"v":"1.85.2","e":"^1.105.0","p":"darwin-x64","h":"1xqhiz6nxmi5aifn91n9420wrzdgziqg8l313nbcabb6qbf8nv60","r":true},
 {"v":"1.85.2","e":"^1.105.0","p":"linux-arm64","h":"12v4my8ng05fwl2gx9s4immw3dvg6s8x67szsszysslk3xrzl5xz","r":true},
@@ -2994,6 +2999,9 @@
 {"v":"1.0.0","e":"^1.0.0","h":"17407fw2q98lhy69iy8hj0qirh7ap6ck6ap5y9r6cg6bv53xdbki"}
 ],
 "cybershield.cybershield-vscode":[
+{"v":"3.5.0","e":"^1.95.0","p":"darwin-arm64","h":"1nd2z0j8dj1y2nfccmydpwi5wp5xxb2izfva2ra8afyaag6ab7d9"},
+{"v":"3.5.0","e":"^1.95.0","p":"darwin-x64","h":"1ysp7qkfxhkqw2f4lyb19i059i7skj8hdsfdl9igs24frjvlbm47"},
+{"v":"3.5.0","e":"^1.95.0","p":"linux-x64","h":"1zgdjyps5xq4fvc2vipj3hdvyxgvnamlcz8n3cakknfkcz1wbld7"},
 {"v":"3.4.1","e":"^1.95.0","p":"darwin-arm64","h":"0dy8j3mnj7i64r8s4rdykfwlbayym655z3y6jy77sirzzcjz52fr"},
 {"v":"3.4.1","e":"^1.95.0","p":"darwin-x64","h":"0psliki4bg09p5cjwnzw46hfcjvbf69lhw8xv0jz4b0h45rxpd39"},
 {"v":"3.4.1","e":"^1.95.0","p":"linux-x64","h":"1p42s3b8jwr1dqpdm7mqim7m2isni74h2lwhm47i7hyv8hx2f96x"},
@@ -4666,6 +4674,10 @@
 {"v":"1.0.2","e":"^1.59.0","h":"17hxqi6ldvxr7ld2607nqia41yhz4ilr7yi30bghs9nbgly7m02a"},
 {"v":"1.0.1","e":"^1.59.0","h":"1dvqk3w3jsw7zvcac4wpbgcf9ymw8fk8yw54rhckhq7dgbrhdbcq"}
 ],
+"hanjo-winter.visual-code-explorer":[
+{"v":"1.3.0","e":"^1.85.0","h":"00b7l6aj9bv06cdlp1piq5ifqx0v91kawhpmp0rgds4kwz9nx2zj"},
+{"v":"1.0.1","e":"^1.85.0","h":"0y5b28ak8h7jp3yz05r70wxr70br3y4ds9r3iak94ssdj4nsji4c"}
+],
 "hapteam.hap-custom-activity":[
 {"v":"0.0.4","e":"^1.99.2","h":"1jh3ch3asp4y5bb6pxy8rhg23xx80h0r9zg7ajq15jx0fshv932g"},
 {"v":"0.0.3","e":"^1.99.2","h":"19ngwids9y00dfisyzbnic4c0xy161r9mdyb0kq12yjvvphivd9s"},
@@ -5097,6 +5109,7 @@
 {"v":"0.1.9","e":"^1.43.0","h":"07fwbd1wsvwnr8acpgrbhs4jdkpgfkzzsc7sgcjskq24pq0006c9"}
 ],
 "jakubkozera.csharp-dev-tools":[
+{"v":"1.17.6","e":"^1.100.0","h":"08cgmv426n979fyhbprv713c0px1mhfbvfy146xxzhmfcdn8n4fg"},
 {"v":"1.17.5","e":"^1.100.0","h":"0xw1jg3a5j79in758avl2qh6bbx22f9aq8lv8pvgd197z0l4hawx"},
 {"v":"1.17.4","e":"^1.100.0","h":"1jcw5y8r3p842fgy0b6ps6q968jqj84hgx81d19l1zaasqwvf3vw"},
 {"v":"1.17.2","e":"^1.100.0","h":"0ycm32zj1qp3xm5cr47hb0sws60glsxy3sjhsvq32bm7xpmj77r8"},
@@ -11887,6 +11900,7 @@
 {"v":"1.0.0","e":"^1.38.0","h":"0ff66y5vp549d9y7qlpiskn1mrgvmsw3ch74kszxqwjc1nppqfd1"}
 ],
 "markusaugust.streamlord":[
+{"v":"0.20.0","e":"^1.105.0","h":"1kcfq50qrqd7jlc9yfp96mrd4vgfxnxhabsqzsjmb0c6f9jgf3jj"},
 {"v":"0.19.0","e":"^1.105.0","h":"12zgdqnvmbp30nm3b5qx2msqfs2bki6bg2bhnd74grpwb2gr88hw"},
 {"v":"0.18.0","e":"^1.105.0","h":"1lfzfs53iaqlwrzizn5xk7wp7m841z77148gxw31jk5fxdgmm49c"},
 {"v":"0.17.0","e":"^1.105.0","h":"1nii3vby2qmlvhb01xs3bxfd9fhifwqy748rcq4dcqqfdgpr82gw"},
@@ -12343,6 +12357,9 @@
 {"v":"0.1.0","e":"^1.78.0","h":"0wsymyicw1gvvy86kjizq1z2za2yhxsndsl8g3wnwgvrdvqyqvbw"}
 ],
 "moost.atscript-as":[
+{"v":"0.2.40","e":"^1.80.0","h":"1x0dis3cn4fy045q1kzm569p31s9pq1x250sd0cbg2cg3n1f6w6c"},
+{"v":"0.2.38","e":"^1.80.0","h":"0937fmdkfi6wq5q7vp8s48ncpw9h64c6aarypl93si9mppi2w8k2"},
+{"v":"0.2.37","e":"^1.80.0","h":"1my9l5fxb0kdsk6zxrl1nkvfri645iswlv5y5151cb8m1qqqc559"},
 {"v":"0.2.34","e":"^1.80.0","h":"0vh69mdxkkfdpfd9q0z0p96v7kwl1wcq9ryai9j94s4d1y06kwv4"},
 {"v":"0.2.21","e":"^1.80.0","h":"1bd32fhdc0pkkpbaw13nj77ix819prrgjnhp3hfwivkb7p3ay3zl"},
 {"v":"0.2.19","e":"^1.80.0","h":"1g5fxikrbn6xzfv1iklybkrzdnmm749s9db06yi14h7j4v5p1a0y"},
@@ -12560,6 +12577,11 @@
 {"v":"1.0.0","e":"^1.80.0","h":"0lpjf689s3ivgmj3z90369pqyf6283lgfx2li15nw581kzl99q6g"}
 ],
 "musingzone.vscode-translate-anywhere":[
+{"v":"1.0.0","e":"^1.100.0","p":"darwin-arm64","h":"1q7lw35k34pydq2xihrsxs193alx4lswqxk0j1a97dj1j8pzxx3p"},
+{"v":"1.0.0","e":"^1.100.0","p":"darwin-x64","h":"04kfla37dfmarx063a1qvq6qq7v7s5lwfbwcv99gvwg9ij2l4b3l"},
+{"v":"1.0.0","e":"^1.100.0","p":"linux-arm64","h":"0jqlv0ix7d94yy1zf7sgl8jnqpk4xrp5hcvqciz1rbyfib38g5m8"},
+{"v":"1.0.0","e":"^1.100.0","p":"linux-armhf","h":"08hw23pajqd9m9423cmzy2yww9zs0ycpisz0i1ry5hqqm461zw4k"},
+{"v":"1.0.0","e":"^1.100.0","p":"linux-x64","h":"1fb36i9vxiqfzsf0y31sk399lagbsirhrj7zqbl2l81bvdqhskl0"},
 {"v":"0.10.0","e":"^1.100.0","p":"darwin-arm64","h":"0pmrj0bzzrgigk5rbv7qvif3mzclw1wlabg1q3rkd1car1qxvk81"},
 {"v":"0.10.0","e":"^1.100.0","p":"darwin-x64","h":"04dmjzh4p806sc66cjw411a62dcqk1q5p6nxr4mppgwi54gs2hm2"},
 {"v":"0.10.0","e":"^1.100.0","p":"linux-arm64","h":"15iv6kw8qw4lhbys1xn177w0da2idlf3sr9pi1vnb7p8w7bc72y9"},
@@ -13102,6 +13124,7 @@
 {"v":"0.0.1","e":"^1.97.0","h":"0rvwx5nmi79g1j66bm259qv3x690p4iafacbdbfjbmkks8ji40n5"}
 ],
 "onesoftqwq.opencode-go-copilot-provider":[
+{"v":"1.17.0","e":"^1.116.0","h":"1rsbh88nbk74vqvapfw5wflai6ch942xpybrvhj6xy8ccpj8l2yp"},
 {"v":"1.16.0","e":"^1.116.0","h":"16axp7bmsjpkbsyyn9rswrandcx9csqysp661gc1fismfci54sjf"},
 {"v":"1.15.2","e":"^1.116.0","h":"0ym1c0m5zn5nis6wzawjhh8fyirn5hbpnm6nc0aflzfgw3j5icsk"},
 {"v":"1.15.1","e":"^1.116.0","h":"0m3yajla540bxgdmwwh37qqp8h5bak1f5p0hi43fgwpys72jy9mi"},
@@ -15681,6 +15704,9 @@
 {"v":"0.6.0","e":"^1.85.0","h":"1jlhdlrkg0ygdadvw8zi2kzgxrjmry1661szqxyrbyxahk6pcj0m"},
 {"v":"0.4.0","e":"^1.85.0","h":"0n73nsqrv7mdjqpbxmj746nq8yb4lfwizk2w1qlya8zf6fgril0b"},
 {"v":"0.3.0","e":"^1.85.0","h":"1lvlps1i4q7yb42vkz73dlawar73migckp7nl8bdhc825gc4y401"}
+],
+"usefultabs.action-pin-check":[
+{"v":"0.1.7","e":"^1.90.0","h":"15xn23il3k7i44plnx1vaq6yxkskmja6x8kpyzccs3i15z7slpdm"}
 ],
 "vaibhavnaik.vaibhav-naik-darkstar":[
 {"v":"2.3.9","e":"^1.96.2","h":"1m2pbfa2fby658dilmzl40wjv5hc1cii7hfariw8wvxm60cd01yw"},
