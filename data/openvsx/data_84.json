@@ -119,6 +119,11 @@
 "aryan02420.debugadapter-evaluate":[
 {"v":"0.0.1","e":"^1.68.0","h":"06lydwpjisbw94j2g0bq60gaiwfv94gwrzcwqqnjyhjl2509jis3"}
 ],
+"assert-pc.agent-visualizer-for-claude-code":[
+{"v":"0.5.3","e":"^1.90.0","h":"0qj6npqwra5v94khbrjiimb7rszalxjnq5ipq118iyccwl9vgi7a"},
+{"v":"0.5.2","e":"^1.90.0","h":"0pxxjdzzc27nd6b4z5gx6jyz4yzk10jdb0nah83visdrzibwm5v3"},
+{"v":"0.5.1","e":"^1.90.0","h":"0bwbcbajqmdsc7jvswnykai03gn3m0kawhm6bd19xsvs94jcfprs"}
+],
 "ayushmaansingh.blazetheme":[
 {"v":"2.2.5","e":"^1.88.0","h":"1r9g24j39jzxs8a0yap3slr6hs5zqpw66i507slhwrr0315sis1r"},
 {"v":"2.2.4","e":"^1.88.0","h":"0k0wc5vnwaqxhx6cs9vh8wmp7bvg1fc2y07zw2n9zq0af0mpfamk"},
@@ -205,6 +210,9 @@
 {"v":"0.5.3","e":"^1.74.0","h":"1v70ip7kibkysfyqclg11h3q57nbsys2nn72nsgdnm1w6ghwhjlk"},
 {"v":"0.3.8","e":"^1.74.0","h":"1jakxabjgz77f4x2c2vcxdi8ppc1dw8cwzdn6q7kr4j8lra2z9hs"},
 {"v":"0.2.9","e":"^1.74.0","h":"0qb1zykgiy9nwxyf1mrwadx4khisf9mshiffhzw181hxsfyrvzli"}
+],
+"cunda.coverops":[
+{"v":"0.2.0","e":"^1.93.0","h":"008akn1hqwjalj0bmgdvw0zk7qg5h7ywhabpf4gpkm91ldknyjsh"}
 ],
 "davidkoen.vanesse":[
 {"v":"0.1.0","e":"^1.90.0","h":"186rn9cjram797pg0fwbq3g4xx3lg6g7nscm18rv84cx8dh1mnnm"}
@@ -728,6 +736,7 @@
 {"v":"0.1.0","e":"^1.105.0","h":"1fjxhbs8w85nbjxhjggps98hsmjns3w7dpnpkaszlnc6h9ngfk2x"}
 ],
 "miragon-gmbh.pulse-cockpit":[
+{"v":"0.36.0","e":"^1.101.0","h":"0n3sll5di3b3nm05gghcnp8l826g3ra9vq2ri4ssyp2vjn4101p3"},
 {"v":"0.35.0","e":"^1.101.0","h":"1ywx786pnwrj3isl3sgww3im1qyx5lrbz8y448b8irbrqyv2b7kk"},
 {"v":"0.34.0","e":"^1.101.0","h":"14hz3dxl8xj7gyd8jisf870w3iwcjwgdz02z5yca6i9f9621h67w"},
 {"v":"0.33.0","e":"^1.101.0","h":"0ar4viz16l91pc23053f1r953mmfw9is5yg1glc9k2a1nvbzncrc"},
@@ -3754,6 +3763,9 @@
 {"v":"1.0.2","e":"^1.85.0","h":"1dv4sjnms8a8r6bqd68v4q4lb8p462a49y1lhymc23qgl64vq5vq"},
 {"v":"1.0.1","e":"^1.85.0","h":"16jm8qa73rc0mjgc61rsr83dg6ri63d17k8yv1j482flcjwm0h80"}
 ],
+"topmarksdevelopment.top-marks-dart-package-manager":[
+{"v":"0.1.0","e":"^1.116.0","h":"1barb2mhaah96cdbx2930702ix7iz22i5dpn2x9jxkcqm4ng15j0","r":true}
+],
 "tsquare-js.tsquare-vscode":[
 {"v":"0.2.2","e":"^1.90.0","h":"12i36nfx41dza563pihpk67fajyjjvyw6v8rm982dxvsmlcmkc4d"},
 {"v":"0.2.1","e":"^1.90.0","h":"0lxl8pg9c6jshmpbnyxgjq2ykcvvzb4wmdw2brxk6qgykrhairyq"},
@@ -3973,10 +3985,16 @@
 {"v":"1.0.6","e":"^1.77.0","h":"1s3r48k2cjhspg8h2vfl5nzvw6b2w1lbsjvq29vflgj0an1jwpaa"},
 {"v":"1.0.5","e":"^1.77.0","h":"10dlbnlvcn1siv0fpp6bli1zhywpbzr3rsrnjhldgmna3w0fxa4y"}
 ],
+"zovo.zovo-5kw6-presidio-pii-redact-guard":[
+{"v":"0.1.1","e":"^1.75.0","h":"0gkqby28q3vrpqlsda23fd3sfyyg95740s9p9g6gqm8klm5p4nph"},
+{"v":"0.1.0","e":"^1.75.0","h":"06pszdx2k0a5n0x2vikgp8zm9vzrg4izq4w0lgxc4g2zfcvd7djx"}
+],
 "zovo.zovo-great-expectations-suite-guard":[
+{"v":"0.1.1","e":"^1.75.0","h":"1l9922526gz9hb9bwncs7h4syzb5x1wqhxgvh5yc6mg0kspyysxz"},
 {"v":"0.1.0","e":"^1.75.0","h":"033adf4r9bf1y7g30zvc03ij2yj3gcmh755gs0rw4djjmjkppc8y"}
 ],
 "zovo.zovo-terraform-cost-drift-guard":[
+{"v":"0.1.1","e":"^1.75.0","h":"03sl0p763fijmcdlk092w6cc5lsibl20ns8x1ir6nzkb7q9byk0l"},
 {"v":"0.1.0","e":"^1.75.0","h":"1zz01h245gqvgdgw6ww9qsvylw6vcc3g50hjgfsydssgh2bc0cjm"}
 ]
 }

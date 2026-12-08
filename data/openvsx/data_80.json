@@ -772,6 +772,7 @@
 {"v":"0.0.2","e":"^1.55.0","h":"12aswzd35mpnb57j0b8likzjpyvp5cphhycyfvz623x81ackdk91"}
 ],
 "guthon.guthon-language-support":[
+{"v":"1.0.14","e":"^1.100.0","h":"1ww400418l6bpfinfxmlf14ac333qkqmyr2l1rxd01k1i6l9vbs6"},
 {"v":"1.0.13","e":"^1.100.0","h":"0wf9sqwnm1iy5ran9fv884yfwjs2p4sgdicmix9sm954xy3dqpqx"},
 {"v":"1.0.12","e":"^1.100.0","h":"0d7vwl59vq1m1aawabvjxwi60g3l1gi8gshg5ig4bygdwhg9jdmm"},
 {"v":"1.0.11","e":"^1.100.0","h":"11lj0hsv0vd14jkhmfqi5mrmrghi1g90klnc164w4mdv116j00gh"},
@@ -877,6 +878,7 @@
 {"v":"1.0.3","e":"^1.74.0","h":"0hvi19218715grzq2cgyg20v3npvdnbb3b7safbnyn0ljf0f86xd"}
 ],
 "hpon.linear-to-code":[
+{"v":"0.5.0","e":"^1.105.0","h":"0yy7xv0v6g0bg3cwqw27kfjyvq6628c0prpdm8s8a9rxz7i5x0pb"},
 {"v":"0.4.0","e":"^1.105.0","h":"0v4xmmmvm4lwzy75wwaka1b3kwqbbg786asx41wr9xqalaqi8y21"},
 {"v":"0.3.0","e":"^1.105.0","h":"0b0b49gh1vzxl35m5mavkrrdmp99dha7d479za22yfhsw3vr913c"},
 {"v":"0.2.1","e":"^1.105.0","h":"0ay6338zw0f8xbzzqyk4lasvx9jlfqnrf23hs2znybsvdkp3cgal"},
@@ -928,6 +930,7 @@
 {"v":"1.0.4","e":"^1.96.0","h":"0l5513440irp90m5p9mwk5xjnwjc2n9mpjgyv36g5ba9z2lc7sgz"}
 ],
 "intersystems-community.servermanager":[
+{"v":"3.16.1","e":"^1.109.0","h":"1g731hf9vnqnk7sk2759znhgycv7by08agyxqmpqzwpdfmpk06k6"},
 {"v":"3.16.0","e":"^1.109.0","h":"1bwx9bi2arrb0jwjz3kldir3hih647x4czn4wkxqxdsn0ry8p44y"},
 {"v":"3.14.2","e":"^1.109.0","h":"1d31q8vs48a6vq7kxslk5fhjlxi38jckws23ln5q2bkg6hjnjs1c"},
 {"v":"3.14.1","e":"^1.109.0","h":"1xqwmhp8lsndsd1rnknqfp5xhdr5jgcm73pf9li9lmjrqdm6jy7p"},
@@ -1932,6 +1935,9 @@
 {"v":"1.2.1","e":"^1.101.0","h":"0zwgzr3my6r3s0fwp7blzkz3yvh5prxs2gj9aa79b2x67pz79gyc"},
 {"v":"1.2.0","e":"^1.101.0","h":"1jhzmmq0j1vnk8sksflwp61xzs73lmk5s7vy3lb7r6x455xvhzay"}
 ],
+"topmarksdevelopment.top-marks-nuget-package-manager":[
+{"v":"0.1.0","e":"^1.116.0","h":"0qzi9s81p0j7q3v2gzz8fmzjki5fxm7vzw67d8nsaav975ndd1wi","r":true}
+],
 "triloksinghmaitry.frostbyte":[
 {"v":"0.0.6","e":"^1.120.0","h":"0f9qbwcp4ij9733894ml7zrypyfpjj6pv0vv355rk3ihlpjz9fly"}
 ],
@@ -2076,12 +2082,14 @@
 {"v":"0.3.0","e":"^1.23.0","h":"1q5d38inwwiswpin9l6mrjv5vq1w2snxs8d4hn581w3yvy8d0qgk"}
 ],
 "zovo.zovo-azure-rbac-role-policy-guard":[
+{"v":"0.1.1","e":"^1.75.0","h":"1ppghfn4r0149b84k6pbhbwc8njps58lsvbpvzibzl4xrp6xhz77"},
 {"v":"0.1.0","e":"^1.75.0","h":"1z5b7qfdj7l4vky9r93bsvq8w32mpbjfxl4pbhrfcp1548djrl44"}
 ],
 "zovo.zovo-finance-quant-pack":[
 {"v":"0.1.0","e":"^1.75.0","h":"005jbi2nw3qc4k16v0likhx72z3ngq3p14avql3h0xlzq4jmnq3v"}
 ],
 "zovo.zovo-gcp-org-policy-vpc-sc-guard":[
+{"v":"0.1.1","e":"^1.75.0","h":"0f10bmsf6x715az748gy3l3jcpj0wbssrxjqdc5z35bcmcj8hq56"},
 {"v":"0.1.0","e":"^1.75.0","h":"18w9sc5d7zvfzs7n7ykw0lbd5djs3y783g46fqykfyhyipgmyh8d"}
 ],
 "zovo.zovo-jsonl-viewer":[
@@ -2092,6 +2100,9 @@
 {"v":"0.2.2","e":"^1.90.0","h":"1lmwv3rqfs2k5hss02q4q6jsp2yvksix77gp1pdxy4w05g63jd02"},
 {"v":"0.1.4","e":"^1.90.0","h":"092g0d9l6ivqp35vhdbw7802nzqws4g1h42n6fjhdjdba7v6fn2p"}
 ],
+"zovo.zovo-mysqldump-ddl-stats-viewer":[
+{"v":"0.1.0","e":"^1.75.0","h":"1ir2n4b3y6zchk4i1ialhqp7mi5a3782d9n2435qdg5ngihzgc8b"}
+],
 "zovo.zovo-onnx-viewer":[
 {"v":"0.1.1","e":"^1.75.0","h":"1y4zfc2h4rjacxbl3acj95dlbazir07brsii3nfpws3dijkl2dwr"}
 ],
@@ -2099,9 +2110,16 @@
 {"v":"0.1.1","e":"^1.75.0","h":"0bpzk0cczbp17hj96f9bap083rp2jfjwz5cp9dximjrqsp2qi7vy"},
 {"v":"0.1.0","e":"^1.75.0","h":"1gw45ywmf7457vsbgbwcvcmxg9f2pv5kz9cxgr9fz2vlljmcqwb0"}
 ],
+"zovo.zovo-rtp-media-header-viewer":[
+{"v":"0.1.0","e":"^1.75.0","h":"1p7acrg1mv2j61r14dk1pdwkyv6c0ngyp6884rqk4va4vs7ibzv3"}
+],
 "zovo.zovo-terraform-hcl-auditor":[
+{"v":"0.1.2","e":"^1.75.0","h":"19byanq4vq4v45sjzjj7gh7hjkafyj9j5jqianvfnj24n7x9yzh6"},
 {"v":"0.1.1","e":"^1.75.0","h":"1i5lkzz54kcxbf8fc9wwfyv1355i1xz01kinmdwsrpgln9qxs2p4"},
 {"v":"0.1.0","e":"^1.75.0","h":"1wvkdhsnflfnh9lnv5r4ygdvypgwryjkq9sxjrj4zw1li3zzmli9"}
+],
+"zovo.zovo-w5-gpu-cluster-utilization-auditor":[
+{"v":"0.1.0","e":"^1.75.0","h":"1ma7n4lxqaandqxh2w4im0xr2s6a3bi5w9ljh66idy151f0asf0x"}
 ],
 "zowe.cics-extension-for-zowe":[
 {"v":"3.23.2","e":"^1.101.0","h":"18zhaf5w851bci5ps3k8c4h4gnz4b3sflc4p63bvddx8263v3gk9"},
