@@ -161,6 +161,7 @@
 {"v":"1.2.1","e":"^1.85.0","h":"11pcznn1482isjizdv2zpm8l5r9jzswsajxjll50r60mvg5n7acq"}
 ],
 "cann-pub.md-tag-plugin":[
+{"v":"1.0.4","e":"^1.85.0","h":"0vjp7gxc88sq8mbxvvr35p6flvv0fm3vddrbq1bj9diad7fk03dx"},
 {"v":"1.0.3","e":"^1.85.0","h":"0413bz81mg4y02p40cj95a96lbnwvqqv01f69hxz435a2lbbbnf2"},
 {"v":"1.0.2","e":"^1.85.0","h":"0657khzi7b9yjnhdhkyg7bnvyf4fpvyibz3xm9qam3cwkly4973j"},
 {"v":"1.0.1","e":"^1.85.0","h":"0fsj39v32dqrwqmxnisq88yvskrpvrl5i3rm9g0n0yrq4bv45ww3"}
@@ -703,6 +704,13 @@
 {"v":"0.6.0","e":"^1.74.0","h":"0sx9235zq2is9r2b7vz1nrpnnapx2rdwwvx2pnixqjwll8n7z97i"},
 {"v":"0.1.0","e":"^1.74.0","h":"16qm4ak3h25i2jr4y5qjmfykp2n4hcwr2avfwba6iq4zxgmw1275"}
 ],
+"neon-devtools.mermaid-studio-offline":[
+{"v":"1.0.4","e":"^1.85.0","h":"03xbknjhvxd5ir0n4rcd1wrrzl1dpr0anp1wrhk6ksmipwhja967"},
+{"v":"1.0.3","e":"^1.85.0","h":"0749xzlr484vpc7bz216ys27mrkarpxpq7hdjckh4j4s4kp1hcnz"},
+{"v":"1.0.2","e":"^1.85.0","h":"078lrazzhzbqlidkvc93cg473kwaqqn838b8jpfsmhkqbziqmpc3"},
+{"v":"1.0.1","e":"^1.85.0","h":"1fpa201s759wm7ds88x1s2zh2qrvgf6r8i0aifj11cg2qk9isd51"},
+{"v":"1.0.0","e":"^1.85.0","h":"03rvczw1ga0yh6yfm29zcf0bmv1w5d7d17fj037cf5773fndriln"}
+],
 "nhh0718.nhh0718-script-runner":[
 {"v":"0.2.1","e":"^1.85.0","h":"07hzdv3y1hw7awiv7hqx27r39wql7ifdd4a4whq6smc4kha6464c"},
 {"v":"0.2.0","e":"^1.85.0","h":"09s2ikchrkjscd4ds47y4wcprsfkcd2axxfk7rb5mcwvsx3dbyq9"},
@@ -976,6 +984,9 @@
 {"v":"0.4.1","e":"^1.90.0","h":"09y8dcrkv29h47jkf3y0srmn19npjyv00bbbdr29by1w5kvi4pal"}
 ],
 "pollux.gmod-glua-ls":[
+{"v":"1.4.6","e":"^1.100.0","p":"darwin-arm64","h":"0smgdcig5ic05p1pwqd15vhwq6g9ywlxr5w5kfs25d359z2ca03r","r":true},
+{"v":"1.4.6","e":"^1.100.0","p":"darwin-x64","h":"1mcs7rxgkjj4lw81qhxl52kln59crp4667ivq4szs6nll937f1ig","r":true},
+{"v":"1.4.6","e":"^1.100.0","p":"linux-x64","h":"1kvikxz96ycxb51axxprlpm89r7capnvz1553mac2lgnjfgwiykq","r":true},
 {"v":"1.4.5","e":"^1.100.0","p":"darwin-arm64","h":"0w8s9mpfvd9kly9kbm62l2c70k40v0l52ja211zz590l3jn2gwgc","r":true},
 {"v":"1.4.5","e":"^1.100.0","p":"darwin-x64","h":"02cgvwaas8s8ihz5w2mxaa7c2jcprbdkpvkxigf9scjrxqw7dagr","r":true},
 {"v":"1.4.5","e":"^1.100.0","p":"linux-x64","h":"1zakhfsqhcb5srbz5fv19089iz4gyxm3p2i8m1h430yx766zhz6c","r":true},
@@ -1565,6 +1576,10 @@
 {"v":"0.0.3","e":"^1.80.0","h":"016znbi152ngzhxhjwg81hrmh34nfx9flrc1rixy8sv67rlv3a1c"},
 {"v":"0.0.2","e":"^1.80.0","h":"0snghpzchmzq4acqfd8xhb3k8q7k5b7cfj4bfm117w0z5y2sdb4m"}
 ],
+"zovo.zovo-5kw6-knx-dali-bms-line-guard":[
+{"v":"0.1.1","e":"^1.75.0","h":"0z2zr8lwbrd6lzyiikpb857lnhd5mwqb2iagf0ngm8plvkkimddi"},
+{"v":"0.1.0","e":"^1.75.0","h":"0i770p66irh8h79742gsxmfd4hpiz2m307ix72ai6rfmpp91sliy"}
+],
 "zovo.zovo-5kw9-clickhouse-mergetree-guard":[
 {"v":"0.1.1","e":"^1.75.0","h":"1y3d0x8yx61kkz34zp7vvsqr31x2dzds0q22vx78xp0i94rb9yp3"},
 {"v":"0.1.0","e":"^1.75.0","h":"12rbn0flm15wjggx9p6wiiv5k1b3gcnf1wlhp0rpmf1hv4z14b71"}
@@ -1577,9 +1592,11 @@
 {"v":"0.1.0","e":"^1.75.0","h":"0wkw5npv7fkwm80mijy97b7b8i8rcicvrik2xwkap386jdbazacp"}
 ],
 "zovo.zovo-frontend-a11y-studio-pack":[
+{"v":"0.1.1","e":"^1.75.0","h":"19cpcmannfcmk5x2m5zk9mwp03ywm0xmibsvvjjpxblwpl0gx4rq"},
 {"v":"0.1.0","e":"^1.75.0","h":"0fqhflykjwyw2kc81939mavqsccznqf894x1bar3z2vcrslbw02i"}
 ],
 "zovo.zovo-github-actions-viewer":[
+{"v":"0.1.3","e":"^1.75.0","h":"1h3qfgm8w7x1a3j2fd9c9qwhv1kd1k30zp1fckss8sbrjg9a2y67"},
 {"v":"0.1.2","e":"^1.75.0","h":"0d5wqhvcdkdw1yjf5ki09r6j538acpxq65mg3n77fsnqzhnymrds"},
 {"v":"0.1.1","e":"^1.75.0","h":"056xp0nfm0nr7gkp4j1f9kvvgsghck9a8wwkb3b7882c146f8c1y"},
 {"v":"0.1.0","e":"^1.75.0","h":"00bvzajysrpaf3avs71pdrs8dfizan6bq7fyrxf39kpglqy3r80m"}

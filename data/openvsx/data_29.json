@@ -66,6 +66,9 @@
 "autx.autx-business-pos":[
 {"v":"1.0.0","e":"^1.96.0","h":"05ywdv3zpij8x5p6hyw7s8knxwga4ngsv3w1j29rg6l1kry12xlb"}
 ],
+"axiler-test.athena-aca-ide":[
+{"v":"0.1.0","e":"^1.85.0","h":"0cmvgwscm64m4gswwrsafkll106d69ag6g4vmj6xs834lnj39r6x"}
+],
 "bailuoyan.go-deps-explorer":[
 {"v":"0.2.10","e":"^1.75.0","h":"12avhpg1w7alhapmym9mzvvkayk6211v4yic04j7ycq55w4yhfsx"},
 {"v":"0.2.9","e":"^1.75.0","h":"03a0dk409vl56ngkwzlslaaqrz2x0lyc9wv6z1sh3c0k1n5qgqfn"},
@@ -1545,6 +1548,14 @@
 {"v":"1.2.4","e":"^1.107.0","h":"0j4yvgcnm15kc7rpxr4xrsmvx2wk1n7v1rfy1mh9gs60s4r8vg2y"},
 {"v":"1.2.3","e":"^1.109.0","h":"1m65dh4brk1cwsnispn4972nm4q13379vx6xhmxapfpz5h5fyl45"}
 ],
+"makerclass.circuitpython-uploader":[
+{"v":"1.1.0","e":"^1.90.0","h":"0fcjf2s30n22cjp6ny3sf5719p0m6fkhc8mib6ahl3ji3ijmbzib"},
+{"v":"1.1.0","e":"^1.90.0","p":"darwin-arm64","h":"13z12g2niwykam05j12k4vwxj5fyigfwldxx57dxc5j37yivxavh"},
+{"v":"1.1.0","e":"^1.90.0","p":"darwin-x64","h":"127s22b56m1qf5hvx7dyn6x0ncs7ck8yr8p9y7dch57wm2j3ilhd"},
+{"v":"1.1.0","e":"^1.90.0","p":"linux-arm64","h":"0ih3md1yn4vlqc6ng1qrhkwjdngka0zdxqgxk00ha3zv2rdr9a7v"},
+{"v":"1.1.0","e":"^1.90.0","p":"linux-armhf","h":"0n8s6kxlj27npcsbzlswp060ksx7zgpw8zs2rs0y3hz1ac2xl509"},
+{"v":"1.1.0","e":"^1.90.0","p":"linux-x64","h":"0wva5xqix0yi2r97hapvznwk7v9jlfcsr93zwnvxpir1s5hrc27w"}
+],
 "mantrakp04.diff-viewer":[
 {"v":"0.0.1","e":"^1.85.0","h":"02cxw1isl64kksj639mm8zdhxyg5h42r7p2vz8qcvz9drz02mvn0"}
 ],
@@ -1835,6 +1846,9 @@
 {"v":"1.2.0","e":"^1.80.0","h":"0q6rq6j08yljhm87y4zljdf1n1sssn6l2zcak74sry7fd615nk56"},
 {"v":"1.1.0","e":"^1.80.0","h":"0lksnmxrjw9rilcbggarh580rgxm5y2488abx204a9j4iavk9xr2"},
 {"v":"1.0.3","e":"^1.80.0","h":"11d78brmfnjvz5fhawy4bn5rv51ncfhwwm5swp90q5nqxnw1bjca"}
+],
+"psychometrician.gog":[
+{"v":"0.0.2","e":"^1.75.0","h":"1scsd4y0cx4hqzgw7l8giwlg2y2hdql5zsmyrxijnsskrzy4v12w"}
 ],
 "q-werty452.codearena":[
 {"v":"0.4.3","e":"^1.100.0","h":"14vmpvrfilanjsk74z5n6f6qaz5xgj1b3a8lixvk2g5r508h2rki"},
@@ -2707,7 +2721,12 @@
 {"v":"0.1.1","e":"^1.75.0","h":"173awrnvxg66dbw0xmpbms9iwjfi0d3h7lg3d883x6jyx67axk0b"},
 {"v":"0.1.0","e":"^1.75.0","h":"051qj995n2h81h9vjd2q5gxh5a702cbkcp05iprccp8lj5q2g0v4"}
 ],
+"zovo.zovo-opsgenie-incident-routing-guard":[
+{"v":"0.1.1","e":"^1.75.0","h":"1nkznd5789apb1zsf0nhnl5nbg0wgm729zqc3xd8h80mjy24qh97"},
+{"v":"0.1.0","e":"^1.75.0","h":"0p0pwwhy5qlknr5178dsxf23r07a16kzqkf1jhx6i725k78zqfj6"}
+],
 "zovo.zovo-otel-prometheus-config-viewer":[
+{"v":"0.1.2","e":"^1.75.0","h":"0dajn1gmfmf82y0x2hbw007k14fwflxlaj12mnhnnbz5pbsaqfxj"},
 {"v":"0.1.1","e":"^1.75.0","h":"01saxspmpqbcd6xivxb6d3rklvk3l4nr63bgyn3s1ly42i2998xz"},
 {"v":"0.1.0","e":"^1.75.0","h":"06fdqm8944jhnkvq1p9lbgrcvyy69rw5rw396jbjs0ljca6fi6y0"}
 ],

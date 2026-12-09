@@ -147,6 +147,9 @@
 "autx.autx-business-accounting":[
 {"v":"1.0.0","e":"^1.96.0","h":"0pbc1dw2s5x1n1a5hwzgdc14n110pms9asip40dlnx9qvj1r3rdr"}
 ],
+"autx.autx-usb-rescue-creator":[
+{"v":"2.2.1","e":"^1.96.0","h":"1rba9kz56395wq91qcc4j12km194jyib4y0h73z1y34vdqk5ak38"}
+],
 "avitrano.void-nebula":[
 {"v":"0.2.4","e":"^1.51.0","h":"1c6lpw04wz9bww29n70919vqxk9nrbj3ip59zkmlkspa622ykyhg"}
 ],
@@ -269,6 +272,7 @@
 {"v":"1.9.0","e":"^1.82.0","h":"0qvchwzfskqi708w0mpjs7j9y141b0mi2hapay14lpqd6iskwqa3"}
 ],
 "checkmarx.ast-results":[
+{"v":"2.76.0","e":"^1.63.0","h":"1lf0jp0j7a4wm0rbhwphakvs4r4m0cicny11y7wsq84sj4095sv0"},
 {"v":"2.75.0","e":"^1.63.0","h":"1za5wznq3wg1g224qga38iv9ipg3892bsb1jlrk4gc8zgx3fzwy3"},
 {"v":"2.74.0","e":"^1.63.0","h":"12simi1l4gavrzn5m3flxqznsrrp5migfmli26hlgjgw2ab8bi0v"},
 {"v":"2.73.0","e":"^1.63.0","h":"151h3zhlpw67gvkjzds7g75qh31v8i77hgh1hwhdk1hyzwx1z0y1"},
@@ -641,6 +645,9 @@
 ],
 "firstbabyreborn-ai.dockerfile-compose-optimizer":[
 {"v":"1.0.0","e":"^1.75.0","h":"1c076wk8nrh7bps97ziymcp9ywfr7v978j4v1py5vbvbqnyhh9k8"}
+],
+"firstbabyreborn-ai.json-to-pydantic-pydantic-config-dict":[
+{"v":"1.0.0","e":"^1.75.0","h":"03vrdizpghjkr63czc6psifql270a3za6z99rqvsggqnnzsjbip7"}
 ],
 "frasnym.devutil":[
 {"v":"0.0.1","e":"^1.85.0","h":"1dhfp9sw6j7c8f1p2yfwc2598gk6pq94l6wbsl06fn6b58105g5b"}
@@ -1344,6 +1351,7 @@
 {"v":"0.1.0","e":"^1.75.0","h":"13cwsly0a9qzwxcxyfcs6a8mbd897zvj7mnmgpggnv9zjqbsdac1"}
 ],
 "kx.kdb":[
+{"v":"1.22.0","e":"^1.103.0","h":"0a0nwzwsiyh01gglw82gghkmibr92a9gq3wrqz57j9hzvlk64i5y"},
 {"v":"1.21.0","e":"^1.103.0","h":"1qi0p56piv0vn83raza3nzfp22aqi8w79clfnl0h05mvigl6n43c"},
 {"v":"1.20.1","e":"^1.103.0","h":"0zifxjr3lba34bnr7qxv7c75dnacbf86lhfz2mgiz7f0kmn6i5ck"},
 {"v":"1.20.0","e":"^1.103.0","h":"1j0r6saa34hc82nlzf5gqjp4chym54vhs3p4ph9824f37d7yk7zj"},
@@ -1829,6 +1837,7 @@
 {"v":"0.0.14","e":"^1.100.0","h":"0bdbsmk15psblmh880ld6wg832xgd72z4hhn3h9ys5sngazkxc3g"}
 ],
 "pasquale95.oh-my-pi-code":[
+{"v":"1.0.1","e":"^1.90.0","h":"0ddv4fs2s4dcry30m87g0mf4gmqmnmkk00zw8smyfv51anh4jqay"},
 {"v":"1.0.0","e":"^1.90.0","h":"1gkwvynnqdmbmf6bclls26xbiy6x9495jdbhbfgn1hgp0aacv740"},
 {"v":"0.1.0","e":"^1.90.0","h":"16w11jnzwd7q5dl1dk9ihd85b4iihsvla77lp4vxfk79fdr4ag8z"}
 ],
@@ -1862,6 +1871,7 @@
 {"v":"0.1.2","e":"^1.85.0","h":"12lzsm6s4brvqfxalyphy0j1q7c3qs43wy80gadmzv6pgqnpqrm1"}
 ],
 "pumasai.pumasaide":[
+{"v":"0.3.0","e":"^1.101.0","h":"0jcwjw6f1lq2dfldd6j0srf5avi51jiz7bqr7q3n78miqbkvml8d"},
 {"v":"0.2.0","e":"^1.101.0","h":"0p70pm4lh57a30ycdaisnfssicpl6c6pk4j49a4fsgaiij9q38dz"},
 {"v":"0.1.0","e":"^1.101.0","h":"0s06d2xyyrg4sc2xh0xcq42crdiazr9ykch7ikzjr0sf1v780hsg"}
 ],
@@ -1898,6 +1908,12 @@
 {"v":"0.3.0","e":"^1.93.0","h":"0cvf3sw8a0zvfbqwk5i5kkv6apb4c0as9xshaljl7lsgx8wha9gm"},
 {"v":"0.2.0","e":"^1.93.0","h":"0c6aamh8z341cvwkf04pdhv9scfxxqaypks5yq1nwf4zgjg8g161"},
 {"v":"0.1.2","e":"^1.93.0","h":"1p58chzhn1dv6n0z103zw1nnrzrkgp6lx6dw8y06pnp7jj94adm0"}
+],
+"rahulchaube.blyx-fd-softmax-backward":[
+{"v":"0.4.0","e":"^1.93.0","h":"1vmcv9aa8a1lcz4bb3cm4mhzx7wjl240g6y9a28qg37anyd78xn7"},
+{"v":"0.3.0","e":"^1.93.0","h":"19zqhnq0xqdxk51kccsah0mrjv2pwhldrqdzzi0bcfzydqv61a0k"},
+{"v":"0.2.0","e":"^1.93.0","h":"0nf62388k3m630m85k4bnrnqf1warg207xhy456il8v00vqlqb25"},
+{"v":"0.1.2","e":"^1.93.0","h":"1a6j2xaf0b6aa6n43s1l3qxjd82h7rcl3ccyccmfadb1z7p4lwgq"}
 ],
 "rahulchaube.blyx-peak-sample-index":[
 {"v":"0.1.1","e":"^1.85.0","h":"04b9n5x4zrb3gcprh2zznbxkpx8j4vzha3p9sfmayw3ryci3rq5i"}
@@ -2382,6 +2398,12 @@
 {"v":"0.1.0","e":"^1.75.0","h":"0dw33zsqs3aisszh2knn8d651mqim6rdxmgsjhxmcn656icf7qf8"}
 ],
 "zovo.zovo-iam-policy-viewer":[
+{"v":"0.1.7","e":"^1.75.0","h":"019f4bv17lvbi33wkjy4ha49gzyi905c7s2q1475xmcf5f60mkbb"},
+{"v":"0.1.6","e":"^1.75.0","h":"12k52fm0x300m9gfjr0nygk9yl49a6m9cqx49ck0lz28ip2gmbsw"},
+{"v":"0.1.5","e":"^1.75.0","h":"1z4an00hgbd1zns8pzpqxywxlyrpjsxm3248b5qc68pphnqxzip2"},
+{"v":"0.1.4","e":"^1.75.0","h":"15mqv4l734xi5d83fl96gwyqp8kda8bb8ll9lbr975cmmy823ssy"},
+{"v":"0.1.3","e":"^1.75.0","h":"1ldiz2dak6wn3bxcx2bgjai7fag6366m66xbxy9qail564nhwwma"},
+{"v":"0.1.2","e":"^1.75.0","h":"0qpdh393zks1v8l0ib5sx7l41srzggfzh3pxd2z7w6g3mdjra1nm"},
 {"v":"0.1.1","e":"^1.75.0","h":"00z6hfmn7iz097f2h6nbhg90dgwl4clvdi7qs65nrbjmcq2p7777"},
 {"v":"0.1.0","e":"^1.75.0","h":"01nsgyql7gf661xfrf1igfyf0cwskmzhsl9gfzdsdpqga74cnajb"}
 ],
@@ -2425,6 +2447,12 @@
 {"v":"0.1.0","e":"^1.75.0","h":"009hywynw51s2y7vvrrp82rvh14dwx41jvfypvdx1v152allrqgh"}
 ],
 "zovo.zovo-sftp":[
+{"v":"0.1.9","e":"^1.75.0","h":"0cg8ppq3n0wgyyrsbvmpp869pdhspcd62dal9x0vlyzk0py1gamy"},
+{"v":"0.1.8","e":"^1.75.0","h":"1lpjh5azg70cr5kggmxkirkvpyf3l5nv9qmmfhhwfwbd3mp4vc3f"},
+{"v":"0.1.7","e":"^1.75.0","h":"0lhv7kkxv4fk5qi0cpwzz8zrhlfz9rgabprfj55amigfmhcpvw6q"},
+{"v":"0.1.6","e":"^1.75.0","h":"1z3cwbxaphhyr2qv7svgnsla1b0k4qzv0jsisx2x7yd5jjzrv7bp"},
+{"v":"0.1.5","e":"^1.75.0","h":"0d27sqv1gvz3acmlz22srvkfv6chpr7w5xny031zq32gn4qhjmkz"},
+{"v":"0.1.4","e":"^1.75.0","h":"0fw72wv7vgxycbhnf44wvc8h2dgrv1y9dw5vslz53qnhjjaxfigx"},
 {"v":"0.1.3","e":"^1.75.0","h":"1gag5rv3ffk2a9bx6jxa9hidssfjxbr2qf1kh4cm7xmlz6pqf0mb"},
 {"v":"0.1.2","e":"^1.75.0","h":"1qv2xqx9hi02ymfily7ga802vq69wsrqx8ds917fskcr5jv9qmp6"},
 {"v":"0.1.1","e":"^1.75.0","h":"1d04wr0yggxxl9907qsqsv8zsxik9ws583gw7ywj7cj3i93r5lkj"},
@@ -2437,6 +2465,7 @@
 {"v":"0.1.0","e":"^1.75.0","h":"1b68pnrmgkhpv16smy8y47ppyd60mw10f6n3cmdiv41gy62z2fr8"}
 ],
 "zovo.zovo-wcag-a11y-audit-studio":[
+{"v":"0.1.1","e":"^1.75.0","h":"0plxl0qljyji2jw5zm4xj6kb7yca97r1nbnv5xrw4h3rarkz01m0"},
 {"v":"0.1.0","e":"^1.75.0","h":"090rkp8k0g1qpp229rddnwgzz4wzsk66x0jzm6h3k0j2v6dm9il6"}
 ]
 }

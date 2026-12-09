@@ -378,6 +378,9 @@
 {"v":"4.0.6","e":"^1.64.0","h":"04gv56vryvy44q1lcxkhnfaad0lb6wmxwj50gjydp0j4qnam3fn1"}
 ],
 "duanapi-aicodeagent.duanapi":[
+{"v":"2.2.93","e":"^1.104.0","p":"darwin-arm64","h":"0rhsl4zsydy32xjbllbqyv0y407p54xy5wyf51jq77g9r8wbaff6"},
+{"v":"2.2.93","e":"^1.104.0","p":"darwin-x64","h":"1zl2f4i1jnf5vyn0203fb48dbxvgl9xpzkm3s996vfimb7j5bpa5"},
+{"v":"2.2.93","e":"^1.104.0","p":"linux-x64","h":"0fsmawjd4nh5aivm8ark04pmcmynpnk0rw568da6wsh91jnz5qqa"},
 {"v":"2.2.92","e":"^1.104.0","p":"darwin-arm64","h":"0286j80jgadkq7pdcb137ymbnfc3yzcyi83pppba9by5d4hmsncc"},
 {"v":"2.2.92","e":"^1.104.0","p":"darwin-x64","h":"05x73lj1cjdrqfjdgb11w23qx8syz12nlf4w03q8r1l36rylgfkq"},
 {"v":"2.2.92","e":"^1.104.0","p":"linux-x64","h":"1ipcv5zr8kz30a1vpbz76v9rch4sivnadswdvxl6jj412hnhb59c"}
@@ -2304,6 +2307,10 @@
 "zovo.zovo-1kw7-sip-sdp-flow-viewer":[
 {"v":"0.1.0","e":"^1.75.0","h":"1wg42b1zgjdwk6kw1kbci6d430rwxyp84p909ml61ndzshlg2l3w"}
 ],
+"zovo.zovo-5kw6-stix-taxii-cti-guard":[
+{"v":"0.1.1","e":"^1.75.0","h":"1k9w7588yjzh3xgrs0yrsy8xn8c8lqnly099yrsl73mkg4f6rfrm"},
+{"v":"0.1.0","e":"^1.75.0","h":"08h3m8miqmwikkpyyzyn223yvdap6i6d1d4mrsf47shrwzqcbgaw"}
+],
 "zovo.zovo-aws-iam-policy-simulator":[
 {"v":"0.1.5","e":"^1.75.0","h":"0klp1p3rb2ccjw0q302lcrakf7dn92l9dxp83qdkmq3kdmc08bp3"},
 {"v":"0.1.4","e":"^1.75.0","h":"1h1mhk7mpp25974j2qxngy8v5wk1fvnfqshfp8bfs7ci0ws7qib9"},
@@ -2336,6 +2343,10 @@
 ],
 "zovo.zovo-p4-dataplane-table-guard":[
 {"v":"0.1.0","e":"^1.75.0","h":"1qp54cliq1kljdznimssi9rhrj15dr3l48vki6g882m3s33aldld"}
+],
+"zovo.zovo-promql-alert-rules-studio":[
+{"v":"0.1.1","e":"^1.75.0","h":"04m3mlnm0p9y889abgn2frba3brbfdwr99v5glg5q0v3fxvqz24a"},
+{"v":"0.1.0","e":"^1.75.0","h":"1f5w1fvdmyyza11520rnc7qsac5d1jwbsq1p5sfma3wzmqsh4awa"}
 ],
 "zovo.zovo-protobuf-grpc-studio":[
 {"v":"0.1.2","e":"^1.75.0","h":"0jc8hy6xl33i5l4jb1g3p0490sxxd9h8bp7n4i17gdspd1pf0nnv"},
