@@ -2859,6 +2859,8 @@
 {"v":"0.1.0","e":"^1.45.0","h":"144q79336qi1nsnn2140glj9903wkwzwhy8916kp889h499r19zh"}
 ],
 "gitlab.gitlab-workflow":[
+{"v":"7.11.1","e":"^1.106.0","h":"0c301gzlfz0k9y8vfy3wfgxjbiz7cxbk00g1y72y95q49hpxbmig"},
+{"v":"7.11.0","e":"^1.106.0","h":"0kf1nanssmrmsw580l069bbdbzdljpix7s3za8m08a2bb6af44g9","r":true},
 {"v":"7.10.8","e":"^1.106.0","h":"002z3jyg5xniziq078r2kblxzsa1p00a7jk0k88i14s0hsrymxv2","r":true},
 {"v":"7.10.7","e":"^1.106.0","h":"1bn710yfc6nzkp26la12avyhw063c2f8gvzfgyxzl75cl1f01vla","r":true},
 {"v":"7.10.6","e":"^1.106.0","h":"15z7ghc992bsvpvc6v6l9gj635rjp28a1vmqh2d9v565586b17db","r":true},
@@ -4116,6 +4118,14 @@
 {"v":"0.0.1","e":"^1.52.0","h":"08r0b50wc602gyi5am135n0afp5mqg7c73s0sf0vn2adxaxvbk85"}
 ],
 "hunkweave.hunkweave":[
+{"v":"0.1.0","e":"^1.90.0","h":"1846bih9g6lsc5h0r47llf22wnifxf998nkyxnsxjal6xg8x5f1p"},
+{"v":"0.1.0","e":"^1.90.0","p":"darwin-arm64","h":"0mk1sw5d04p2lr3npc3h9a3bczpwcch6w3kn5fzp0v3h33j1ji04"},
+{"v":"0.1.0","e":"^1.90.0","p":"darwin-x64","h":"024s9filsyldk7nv5xknryfp7him5vf9mk4qd7cpw2gfham097hn"},
+{"v":"0.1.0","e":"^1.90.0","p":"linux-arm64","h":"0ax2vzxd5cp43rh3k7dldaryqf3kq1n64sdym9n0kbf5yyja5cfx"},
+{"v":"0.1.0","e":"^1.90.0","p":"linux-x64","h":"1wfcwh45xbxb2i725na79aynfhvmchng6dv3rxfkag7sajilaqrd"},
+{"v":"0.0.5","e":"^1.90.0","h":"11w2w295kdvs73j89lxyl0ly6097blvikxlfpajbyyjcvdv5a45l","r":true},
+{"v":"0.0.5","e":"^1.90.0","p":"linux-arm64","h":"0nfhc5czj4irbwpkkr3mjpz6rlqmm0n4zg3d5gvrladd4hfnssz3","r":true},
+{"v":"0.0.5","e":"^1.90.0","p":"linux-x64","h":"0ggzd1a77crjyzfkvy8hxl7bwvsapkwj62cxsjkl32j7yhzbaz5b","r":true},
 {"v":"0.0.4","e":"^1.90.0","h":"1qcy8dwfcgdgw56fzrvgpcpmg94nadwjrdnlsylchx6m3hgbp5yj","r":true},
 {"v":"0.0.4","e":"^1.90.0","p":"linux-arm64","h":"1r0l6f9glcwnx1mz5jfrblxngrly8drx4ljpspcrcdxbyhh5xr5q","r":true},
 {"v":"0.0.4","e":"^1.90.0","p":"linux-x64","h":"19ifyb1y4b08f5q9p5rjzy6wwd11ihcpkg7bin3frw8q32vf6275","r":true},
@@ -5783,6 +5793,9 @@
 {"v":"1.0.1","e":"^1.86.0","h":"1dvwdw1bv6xg7lpknhjlwgg7hdyf8hyigz6ar3yzsggmm9zmhchi"},
 {"v":"1.0.0","e":"^1.86.0","h":"0q16iyjc4sxmgj4b5p14vj4n76aczbn84yn4d0yjyn9axs3g4565"}
 ],
+"mah-devtools.code-intelligence-studio":[
+{"v":"0.9.1","e":"^1.90.0","h":"0kaka9qdx4zzl97qs1br1cffi1538hby43khmrpvrp09qxkjlqp6"}
+],
 "makindajack.makinda-dark":[
 {"v":"1.0.0","e":"^1.74.0","h":"154nbvapd1cfk4m5pf0mbjynqwdzfpmpgnv0nays4jl0my9z40qh"},
 {"v":"0.2.6","e":"^1.58.0","h":"14xb1jl3hbvz2z9kgn8rky85nh8l2xnzv80dynigzhzx4bc85vah"},
@@ -6448,6 +6461,9 @@
 {"v":"0.0.3","e":"^1.16.0","h":"0m13y277vk3fjqyxq9cv0xf4bmf2prr408dcpm2qfv79sgmmfhqn"},
 {"v":"0.0.2","e":"^1.16.0","h":"0jjakv6f8qyjrkn71jnjw4m5alpyl71z04s5rbh0x5ibpcg4fn0z"},
 {"v":"0.0.1","e":"^1.16.0","h":"0igkzkaafq81y6dldx89h38ggdd43pw3wsqx2vfc17h0915ln76n"}
+],
+"montey.ai-slop-guard":[
+{"v":"0.1.0","e":"^1.85.0","h":"1kx96fidzzrsgrrx8a7xd1ngcxn5i9si8fl4117n28r5fsfnhdhk"}
 ],
 "moocorp.vscode-quack-demo-old-name":[
 {"v":"0.0.1","e":"^1.95.0","h":"17303p212r1q2nallkr7dm3p4l2sjrdyzzlhnv942l930lpsdpdz"}
@@ -7905,6 +7921,9 @@
 ],
 "royaljain.share-error":[
 {"v":"0.0.1","e":"^1.67.0","h":"1va1hjrdxnx43kx721a2a33yljaxkg4nc5b946p68f7yscxqn36g"}
+],
+"rpm-spec-intellisense.rpm-spec-intellisense":[
+{"v":"0.1.0","e":"^1.140.0","h":"0vz0yf7rlm0jrvw0pnfax96hrpxl9lgjdx7sb2lc679x1szd4vds"}
 ],
 "rpsebb.glsl-syntax-validator":[
 {"v":"0.1.0","e":"^1.93.0","h":"0w34pzbzjwkbrq3rmmk5fngd11av7g95zqm43ihnbhs95f1j2n8v"},
@@ -10003,6 +10022,7 @@
 {"v":"0.0.2","e":"^1.57.0","h":"19mhfnf6ilnp5z91vpn8xjgnsi30yn55x49d89db8h4scmx415xd"}
 ],
 "turtletech.snapper":[
+{"v":"0.12.0","e":"^1.75.0","h":"1p6iiyxcd9vg4a16pkqd64a0zqq7v30ji0nknw0savcnsdjjj8n3"},
 {"v":"0.11.8","e":"^1.75.0","h":"1ivkz83w5yg6f5r4sxnl7gljdlg710lx3z4ww7b7yr8kzwfvp2mn"},
 {"v":"0.11.4","e":"^1.75.0","h":"0ph1vpw7rsnnnncgqv8p27vy5gf6cbz7g8xmxq8h84kwfi9c55gx"},
 {"v":"0.11.3","e":"^1.75.0","h":"1jcz003sqrag5lay78x5b39sr843mw5mh8ljib3zl8z9nsrp7hyd"},
