@@ -1309,6 +1309,10 @@
 {"v":"0.0.4","e":"^1.20.0","h":"1lbplcdf9lbv2av3qbfbmvd08rnr6l33c2ywxi2q75d4gfyqsiag"}
 ],
 "modelware.sysmantic":[
+{"v":"0.6.0","e":"^1.90.0","p":"darwin-arm64","h":"0z9m0gi98zz3z3bb9jyq39466g0s6csdiswkwgih0pa2q24h9xrh"},
+{"v":"0.6.0","e":"^1.90.0","p":"darwin-x64","h":"0mijhr39qnv44laxkw384v73gds5lf7x36s3id68hwc6x44mnjj8"},
+{"v":"0.6.0","e":"^1.90.0","p":"linux-arm64","h":"095l0jjsm0nrgc5rgd92msrcmig7jfz0fh58w6zxxi83hb88z72v"},
+{"v":"0.6.0","e":"^1.90.0","p":"linux-x64","h":"1ia82vs52s72m2sjhddby56sgh2l5d1xgjqnw4s09afgbq5wdhi1"},
 {"v":"0.5.0","e":"^1.90.0","p":"darwin-arm64","h":"0vnwwlqsx09bikz2i59g426fa6p5bs5mnbmn8rm86rfqb3hhkvzk"},
 {"v":"0.5.0","e":"^1.90.0","p":"darwin-x64","h":"1lr23y0ilrhnbwxx2ddb93b5gwn4b7ikmklwvzmcqh30wh2q83vz"},
 {"v":"0.5.0","e":"^1.90.0","p":"linux-arm64","h":"07dgc2m7cylhpw8nyvvn0a8jwplf3jc8z9b0cnmqhfx6mzi91vcr"},
@@ -2135,10 +2139,16 @@
 {"v":"0.1.1","e":"^1.75.0","h":"1dsiqczfy0n7akv0vcpsdacnrzvpasicx7fily5wy0lrg518plx5"},
 {"v":"0.1.0","e":"^1.75.0","h":"0fp6pwaibm3czhpfgqr6ardf39hx33c4hf4q0lji53nwbcr8wvg3"}
 ],
+"zovo.zovo-mavlink-uav-geofence-guard":[
+{"v":"0.1.0","e":"^1.75.0","h":"0f1kvg2wf7v5g9g3wd1s32bw4pcrh0j00h2b3bhifjknbycbfx4y"}
+],
 "zovo.zovo-offline-pr-reviewer":[
 {"v":"0.1.2","e":"^1.75.0","h":"1cbnky6ry0ff6zp9nrsrn26pxdlq9i8kjdxvbxbrfw7dcjl3lg0f"},
 {"v":"0.1.1","e":"^1.75.0","h":"0zbjfq6qrgzvi1h21zxxsnmaz92j2sp3hyn92bq4hhg7mygmalr4"},
 {"v":"0.1.0","e":"^1.75.0","h":"1il5jn0qj7a709czxg7achpcx5jas2308sd6mb97zm01bb9579l1"}
+],
+"zovo.zovo-saml2-assertion-xml-auditor":[
+{"v":"0.1.0","e":"^1.75.0","h":"00mp88y7jhz1fhgr0r93az6c7ym09c98myangmhmz29fadj6fsq1"}
 ],
 "zovo.zovo-ssh-config-viewer":[
 {"v":"0.1.3","e":"^1.75.0","h":"0gf5l1zablh4g9hnbr2w49z24spifychi4qzmhnbhy0qnlxw4vs3"},
