@@ -1481,6 +1481,10 @@
 {"v":"0.0.2","e":"^0.10.2","h":"1hp1pfaj1shl9yqq3zvk7f2ni7l6k2zya980hplwa8bdv3pqy0hy"},
 {"v":"0.0.1","e":"^0.10.2","h":"0a4ykja2ylfxikkbcix9s0d8rl6s273lnvvs9ig3hgbz22623aji"}
 ],
+"bmhive.bmhive":[
+{"v":"0.0.2","e":"^1.80.0","h":"1gp9yxmp8g770hwpbfc7qnlgd51p0m0hh74085gknq7mxnbk301j"},
+{"v":"0.0.1","e":"^1.80.0","h":"1h3vkkgwd1k1m7wzvfpkgv6k5g31n63j1vyvy7ixlwrr4r8gsfi0"}
+],
 "bobo320.traslate":[
 {"v":"0.0.1","e":"^1.62.0","h":"0q6qpznkyhphrlcbll9crcjc68krkf3pjfhiccpzd5263i2d6j2l"}
 ],
@@ -1880,6 +1884,11 @@
 {"v":"0.0.4","e":"^1.66.0","h":"1bcli73bish29d4w7qj37a6758253djnc4pkgkf5yml9amhbhvij"},
 {"v":"0.0.3","e":"^1.66.0","h":"1f1swvzlmx4fdp24gwhy2n1ywahq3phyy0xggnd3ygv2763gn097"},
 {"v":"0.0.2","e":"^1.66.0","h":"0lar1ykr793xg5px8dikfjh5c70lmyrb1lchfzb0yn6v3b4bgl8r"}
+],
+"clootee.clootee":[
+{"v":"3.1.58","e":"^1.96.0","h":"05mis320fizfkjbas0m37c936iw3cv6ggsv1kj55nixg7966il7c"},
+{"v":"3.1.57","e":"^1.96.0","h":"1qv987adnvcrdbamvj1cxld7jafck856m36nnylv3ckzpmql8vs9"},
+{"v":"3.1.56","e":"^1.96.0","h":"0kddzpjvvhbs56fgv79j1jmw4qp0004kq99943sqf36i9qbma5mx"}
 ],
 "cluzier.lumon":[
 {"v":"0.0.42","e":"^1.96.0","h":"0xa9w2wvwh4z35dzciw1k9n424knvfg7qhzdbbani87fpfvkb51m"},
@@ -3036,6 +3045,7 @@
 {"v":"0.1.1","e":"^1.85.0","h":"1n57qn77b85bj17qz8y8nz49cxpvw4idnq8fbd58pgn90jqn4khd"}
 ],
 "drkameleon.arturo":[
+{"v":"0.9.6","e":"^1.52.0","h":"0d557y4h4k5kw05qw66wlndzcl31mcll4hm35a9km005s3gg8lbz"},
 {"v":"0.9.5","e":"^1.52.0","h":"093s7zg8sza0hk1gf3mbhvb91n2pcjvms2wsg42zw1wl2r26rkh0"},
 {"v":"0.9.4","e":"^1.52.0","h":"16is0b1sljdi5zpmqa4lww0aybaymydj5rdpi747lgkym5ydhgjj"},
 {"v":"0.9.3","e":"^1.52.0","h":"06k0va4bmliq1snbhviawvaf598x0zn4wmnq876amz0pdyn90idk"},
@@ -3863,10 +3873,12 @@
 {"v":"0.0.1","e":"^1.85.0","h":"1cr5izbzs1k808a86jq6nyr9anldlndpiwalgwj4bg2f739rl705"}
 ],
 "gnanendrap.terminal-workspace-manager":[
+{"v":"0.0.4","e":"^1.95.0","h":"19v2dpmzs44nd70rsc8ld16x86j4mj4n13izlw5lf27hz322xwc2"},
 {"v":"0.0.3","e":"^1.95.0","h":"1lam66v9l5dc8ba50ax03rlnc1y23jri4q34y7zyd25pzlzfhckf"},
 {"v":"0.0.1","e":"^1.95.0","h":"0sxg4zfrs79kahpgjxmi4mziblq7shhk3mxygc7g5fizd3cddb4i"}
 ],
 "gooddata.gooddata-vscode":[
+{"v":"0.69.0","e":"^1.100.0","h":"13gh9py2dighx2kh61bqc6b0c360qsjqcknzddhcyd0s13ky5b1g"},
 {"v":"0.68.0","e":"^1.100.0","h":"1by9gxkvncs4sq8xpkhxbakkmj69gr5yqnd6dg099c5ikvd5m49f"},
 {"v":"0.67.0","e":"^1.100.0","h":"07ws9na8slg4lhhxlyn64b0mlz2fsc4yp1i23ws9vpwlw1i96p97"},
 {"v":"0.66.0","e":"^1.100.0","h":"0qis2x3f03bnd1jzvnmzwlqfakhrzcdn7h672k6bfgr8gxy6qz3n"},
@@ -4461,6 +4473,9 @@
 ],
 "ingjoelcaraballo.smartphone-view":[
 {"v":"1.0.0","e":"^1.136.0","h":"10g2p93pcailjcpijk8nn1i0bci160bys1a98j9j5aqn5a5lzrca"}
+],
+"inkmap.schemadock-vscode":[
+{"v":"0.1.0","e":"^1.93.0","h":"1cry8a460sgbhnv1jqlgj1gwvvw5zzp09sr91v8f1rynbllqnjh9"}
 ],
 "inkton.nester-develop":[
 {"v":"1.5.11","e":"^1.30.2","h":"0xgd2nq6bjid5sz1qnkjmmgh92h3vy5bds9cxgrr9rggif3xayqa"},
@@ -7613,6 +7628,8 @@
 {"v":"0.0.1","e":"^1.29.0","h":"1kq30vpkimvpicbk28m1k45zs25qzgb5kxbcs1y58x14fbx242ss"}
 ],
 "opsmill.infrahub":[
+{"v":"1.2.0","e":"^1.99.0","h":"02djmb3h653wb5mcclfwfhav6iijrgvvdw7fvxwhsx3mn16pqn3c"},
+{"v":"1.1.0","e":"^1.99.0","h":"1yd36lj6fvycv00igyavqz70vx0h56wmwlknmsyk275p64p41vw8"},
 {"v":"1.0.9","e":"^1.99.0","h":"0hr6bw2hdmxsmg9dvmvb0ajb977zwiy96b4s4hbg5h5pmajrf295"},
 {"v":"1.0.8","e":"^1.99.0","h":"0gfic4zhq3j2brn2a7k61yih1m8s03bbppmca0fsl7kqc8q244lx"},
 {"v":"1.0.7","e":"^1.99.0","h":"0jwlygh16kik273k8pv1gbjz5si6hggzh47qj2gfdks0yb7id1zc"},
@@ -9695,6 +9712,7 @@
 {"v":"0.0.1","e":"^1.74.0","h":"0h0qixfdrgxy0i4b062fsjdqsa5smi51ibxwa1syx5vd6kzrqr8h"}
 ],
 "softiom.softiom-query-hub":[
+{"v":"7.0.8","e":"^1.80.0","h":"0nicr4kkrr0mcnrrx3qfc5sb2fmm6nkyrj0p1109p3yyn134pghv"},
 {"v":"7.0.7","e":"^1.80.0","h":"1ps41csanfyn7yn3k4w3n21s6483syizbwvxfmzv5hxn81sf1j3m"},
 {"v":"7.0.6","e":"^1.80.0","h":"084sgs38fz2rxlqakf1nywan6mlszdn1ldja4ra23s15c9fg37i1"},
 {"v":"7.0.5","e":"^1.80.0","h":"0jkbzy3r6zipg8wn2kscd51lz8fmv3i6d7k6clqavjs23dkfvgdl"},
@@ -10634,6 +10652,7 @@
 {"v":"0.0.1","e":"^1.85.0","h":"10p3fp6dl9l4q0194j4nk66k9jalcdmhi5d1xij2kkcri98dckl3"}
 ],
 "utopikprompt.aro-mgmt-for-copilot":[
+{"v":"0.0.4","e":"^1.111.0","h":"0s2zhyw5xzx6zhhqnpm9jx6kdn0q9ngbs96k5hsdnci5x4vhvwz9"},
 {"v":"0.0.3","e":"^1.111.0","h":"14wx0hn5sx7vwixhgj4skk0zv66b483mly4msqqppsflfwf2ljw6"},
 {"v":"0.0.2","e":"^1.111.0","h":"0chiifjk3m9z1617jxkimg39a472929cwj1zxwknnyln7fiyyx54"},
 {"v":"0.0.1","e":"^1.111.0","h":"1qd5qbfy54fjmlf0bdaanb07k331f7snrx5c80aabi74v8fjfg87"}
@@ -11371,6 +11390,8 @@
 {"v":"0.0.1","e":"^1.36.0","h":"13m32rnzcghyxp1z7aa27wmym5wkmqp7mkg471yl0nmxg0cvlnqr"}
 ],
 "williamsmithe.openjs":[
+{"v":"1.2.0","e":"^1.95.0","h":"0my201rq4cf2cr9q34z8ixbnarf0qvnmj1zyv35clhh5ga7jcx8j"},
+{"v":"1.1.0","e":"^1.95.0","h":"0vz58ixbl1mvyw8z0nfivcycrgq2lz8dbzw863b7fccxnr5kmdjz"},
 {"v":"1.0.0","e":"^1.95.0","h":"1d4rrkh9g51992s6d0d334pj0ygwgy329402002zvw3rmzmiy5ip"}
 ],
 "win26-team22.codebase-visualizer":[
