@@ -619,6 +619,11 @@
 {"v":"1.0.0","e":"^1.104.3","h":"1bwkglimypakfka2za1hm5s2lqrnxy31a98b9r1w18nd1qwlfy4r"}
 ],
 "ggsql.ggsql":[
+{"v":"0.6.0","e":"^1.75.0","h":"17bf5zk48lkfqf1z3nkg61xbz67i4nbqghrlrxwhiyypwl67ky4i"},
+{"v":"0.6.0","e":"^1.75.0","p":"darwin-arm64","h":"0qg0v4llz5n6ly17b76zhlbwfi6q8cvs02qg1flxriidn4l3cg0r"},
+{"v":"0.6.0","e":"^1.75.0","p":"darwin-x64","h":"13k92vzbvyf6m8nal8f59nizyi1g624j05ynpr2iznvqz2v6p1pr"},
+{"v":"0.6.0","e":"^1.75.0","p":"linux-arm64","h":"1kvdakwws0m6bnxm6jjdyds2djk7sj6ygdcqbx61grhr0pjbzkqz"},
+{"v":"0.6.0","e":"^1.75.0","p":"linux-x64","h":"10ikgl99abjh2dajraqpfy7h6pilc5yg228i8bsbvsfjnm4wxfzb"},
 {"v":"0.5.2","e":"^1.75.0","h":"162xifhk1n16j0ngdvxzl6f36jsl1aavvf6hbrig76qixxhv7ifi"},
 {"v":"0.5.2","e":"^1.75.0","p":"darwin-arm64","h":"0yn2p12g6xqdf9lnw137q6x4b236xf3g7x3shb5ll1bb81r1a8dy"},
 {"v":"0.5.2","e":"^1.75.0","p":"darwin-x64","h":"073ahq25cqk455824k4cliwnjkwa3ba2fm0nhfrkp5k0wy50xb31"},
@@ -3425,6 +3430,9 @@
 {"v":"1.1.1","e":"^1.75.0","h":"0086yhm2bkf5z5airb35cjzz7llzmvxq5rdcdf8141wjs3yiv3f5"},
 {"v":"1.1.0","e":"^1.75.0","h":"12220ivc9vwgvv7c6myik4jx2a6222a11br18mj45jd6qvnm3kgd"}
 ],
+"veerswap.veerswap-address-validator":[
+{"v":"1.0.0","e":"^1.80.0","h":"08b2mr805s75wrnpbrdknljh3lsp2a6qw1hq87mp03n0xkl0a3by"}
+],
 "vinz1444.run-configurations":[
 {"v":"1.3.0","e":"^1.85.0","h":"0hrpv1mmshmshvl7qcribhw8cx06cwyzxvbz7b77rvp8pwxkf5ya"},
 {"v":"1.2.0","e":"^1.85.0","h":"1dkqjwa4xcidh81yybc69k8zry0r89n5147i0qgg9zpbnmc2rpdw"},
@@ -4097,6 +4105,7 @@
 {"v":"0.1.0","e":"^1.75.0","h":"0s916gf5xs45c3bw0bjnc48qhliij7is12lhjw90mgmwa0v4kzpd"}
 ],
 "zovo.zovo-apache-airflow-dag-sla-guard":[
+{"v":"0.1.1","e":"^1.75.0","h":"0wzh7026spq0c8bv3ap4qzd7hvhdnhsz2pi92bcwcxl1a9m0gapy"},
 {"v":"0.1.0","e":"^1.75.0","h":"1vakb6qnw0acvlfk5snkr6mjhmabppmq9x4dhrhqvjfmnfxkdf1j"}
 ],
 "zovo.zovo-email-dmarc-dkim-deliverability-guard":[
@@ -4126,6 +4135,7 @@
 {"v":"0.1.0","e":"^1.75.0","h":"0z3y9ddx4spm3cwm4xwb58ppb2s38phymkii5nzp8sr18qiqa1gm"}
 ],
 "zovo.zovo-secrets-vault-lease-rotation-guard":[
+{"v":"0.1.1","e":"^1.75.0","h":"02amgihjl1lnr0faxh7vkq4pi9x6a633f8mkml16g1d07pcl4a9x"},
 {"v":"0.1.0","e":"^1.75.0","h":"1sxmqmmplmqwk2xam1p1jpv2m6b51wqav3hl15vv5p02jlbzxp2f"}
 ],
 "zovo.zovo-wasm-viewer":[
