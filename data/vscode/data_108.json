@@ -2122,6 +2122,7 @@
 {"v":"0.0.1","e":"^1.98.0","h":"1ydhm8c8xj5laidgc4nh0wmm6k5vlkjqp1m0xjmhl4q0ic5dqwm2"}
 ],
 "dericlee.edi-edifact-support":[
+{"v":"3.1.1","e":"^1.78.0","h":"1cwjnylhrr9iq0v38611l7x6j98yg67c0ab4lhbsh05cmijdi3hc"},
 {"v":"3.1.0","e":"^1.78.0","h":"05788g60y331g4kmw8ifbxfgkp82gfyzqvznfq52v1rmznjsgf79"},
 {"v":"3.0.0","e":"^1.78.0","h":"0kzhivwpf1afw7aswsiy4jr26zcw185gp8dsd7ki02za2fh9jmfs"},
 {"v":"2.2.0","e":"^1.78.0","h":"1k42vdrqchf1a6chq39638avnjh3nk55lyz8fbasxr75j6rya3sb"},
@@ -3209,6 +3210,10 @@
 {"v":"1.0.0","e":"^1.91.0","h":"0b0bqf8j9qmnd94r4z1chhrcp4vk4qz7f5czig5ky4723bx6j0yy"}
 ],
 "facade.facadecode":[
+{"v":"0.1.6","e":"^1.105.0","p":"darwin-arm64","h":"0axl6i4r670b4dzir31q8r0ximlijdf66nf8yr912bl1n1xdf39x"},
+{"v":"0.1.6","e":"^1.105.0","p":"darwin-x64","h":"0w92hfx7vz7cd6gg931n1z2dyiz3qlhkwf1fb1s16hhils7zchkd"},
+{"v":"0.1.6","e":"^1.105.0","p":"linux-arm64","h":"1rwzdvd47wvga23cycmzg75hsv8a7kr3q9l0wcgyig94a47z1w7m"},
+{"v":"0.1.6","e":"^1.105.0","p":"linux-x64","h":"1gc30fi2q8r2rjwslnrc4xdm1s282jx4rcb32xxbh2jrr40gwq04"},
 {"v":"0.1.5","e":"^1.105.0","p":"darwin-arm64","h":"1i85srcn8c0hjby2s02d6a82bjj8ri8qndxxiar5ysrn6lbym085"},
 {"v":"0.1.5","e":"^1.105.0","p":"darwin-x64","h":"12gi98ajzqwa6smfq4zf7i31i9micjb86mzkp5ys4zss40g4gb9j"},
 {"v":"0.1.5","e":"^1.105.0","p":"linux-arm64","h":"1hi16xvcdq662f72kqsrk9zx02wgb0cakr50f5i4y0d2g8hd9syw"},
@@ -4743,6 +4748,9 @@
 "jenna-studio.blue-of-wonder":[
 {"v":"0.1.2","e":"^1.85.0","h":"1zzixhpfsf8qsr84sdk3mz04yr8i909msxb3kzbrjybin8bvbd96"}
 ],
+"jgaltidor.wildj":[
+{"v":"1.2.0","e":"^1.88.0","h":"05f0lvaw9gky5j6y9817lnc52ncq5rqmzdpl9gcsgzlswsnljsj7"}
+],
 "jgroom.ciena":[
 {"v":"0.0.2","e":"^1.5.0","h":"090n6kw0whqjhl19851568kp1hjd9r6xjaj1i22vppn4giia5q7w"},
 {"v":"0.0.1","e":"^1.5.0","h":"1p7gcvbbaps590g56fmzzjnwlvf9r6nphyv6bqlapbd7np3r7qv6"}
@@ -5778,6 +5786,10 @@
 {"v":"0.0.3","e":"^1.15.5","h":"1xgc00azyyr623k4f277nfvsj8zplmcx5bm60i2fq8c6j5mfa6mv"},
 {"v":"0.0.2","e":"^1.15.5","h":"01f8wcc0hvjyd5jrx8759zhbs3ggh6mja080cv4z81j1kwjlv2sb"}
 ],
+"luanzun.fonts-for-pendev":[
+{"v":"0.1.1","e":"^1.100.0","h":"1bzclqhganwg5h7n687anpzxbl3zs8vz4cv3zswj7pg985hj30z9"},
+{"v":"0.1.0","e":"^1.100.0","h":"0x04brw9szr9g66ablvxnfd1wz50imx1fyr9qkrk2g49a8c483ai"}
+],
 "luanzun.pendevzh":[
 {"v":"1.0.5","e":"^1.100.0","h":"1a9jrcijifr2b4sav068zkn0kharlsjbyjplmbqnvnz7ds39xywv"},
 {"v":"1.0.4","e":"^1.100.0","h":"1qvm39i0kwmhk8rx561ylq7054w398zaisj9vkk2ngjii783qy5k"},
@@ -6744,6 +6756,7 @@
 {"v":"0.1.0","e":"^1.80.0","h":"0mj2kmb364jsshxg61d27wa1cjwyzgqayfnb8xqfcjhgzjqik6pm"}
 ],
 "ms-ceintl.vscode-language-pack-pt-br":[
+{"v":"1.148.2026121023","e":"^1.148.0","h":"0w8c3h7hq7nmmykylv2vqzs3fwv16fcwndikhxg356z6cay2diqs"},
 {"v":"1.148.2026120321","e":"^1.148.0","h":"1c918drmicg7g1mjh63nsdrhvqam3s2k4w9c92mkhpbdsd0vlnfy"},
 {"v":"1.131.2026090407","e":"^1.131.0","h":"14aggsah6bqnds5ivn27y20sml8k7j68prhriz8pacr7n7v2x6y0"},
 {"v":"1.131.2026082318","e":"^1.131.0","h":"1jx2c44agrsginz1mmnb4ll2ylsygmi03816qyc427j02l3knpyf"},
@@ -11667,6 +11680,7 @@
 {"v":"0.2.0","e":"^1.107.0","h":"0998jjmas1v77xv0na9ij9lxxdfsq3z9y86msqnf9yvfpqs493lq"}
 ],
 "zilvereyes.wow-addon-toc":[
+{"v":"0.8.0","e":"^1.74.0","h":"11mpnxdckbn840cfkc3pkflpzxyrkn9vi7wxhys3lvjirz02fvlr"},
 {"v":"0.7.1","e":"^1.74.0","h":"16ngwi7a4q8zc1kmwpbn1l0a3zpp8bz8irh0zg9ghwp45nkfcviv"},
 {"v":"0.6.1","e":"^1.74.0","h":"0pni2hpx940dqwzljz0fwlv82aicz83iirhgna8sk3x7kf4nq5xg"}
 ],
@@ -11683,6 +11697,7 @@
 {"v":"0.0.1","e":"^1.0.0","h":"15wwirf62lvv7rfjfiqm34d812w9ikzvfm58a0gxyqdf3ddb6ba9"}
 ],
 "ziqq.codepen-theme-original":[
+{"v":"1.0.6","e":"^1.96.0","h":"170nh4hkk2pf49y410pmiqpcj41nadaqglc7md578dnamb2bww4r"},
 {"v":"1.0.5","e":"^1.96.0","h":"0i434hv1ndj7dkpn01lcwhslnmrssf3pzm03rv8mrla8p87fb94k"},
 {"v":"1.0.4","e":"^1.96.0","h":"0pp27b2lsx3jljca4qysfk9lq6arm3pask0bng0di3d0n7h5hj0x"},
 {"v":"1.0.3","e":"^1.96.0","h":"1vmwwxbpak797j9dk4rqhzya01y8q78k2qy57x41a54h4l01lczy"},

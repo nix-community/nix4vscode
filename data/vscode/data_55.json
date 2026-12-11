@@ -311,6 +311,7 @@
 {"v":"0.0.1","e":"^1.76.0","h":"0b5sajq8mswcgmc7bf53s7kpc3v24xlhhkl414ngq85jfx5har0d"}
 ],
 "airflowsdataplatform.airflows":[
+{"v":"1.5.2","e":"^1.136.0","h":"1yflfiwcgik6rl9gryl482w9qvp1li2fmjfxzqna8j510l73jdq5"},
 {"v":"1.5.1","e":"^1.136.0","h":"06vg8p8fcxjhxzs8n9ccwh11dzfwv932i8vrss0cqd9j8zc56rv0"},
 {"v":"1.5.0","e":"^1.136.0","h":"0r1qabxgchp9xflvjzbnw2l7nhi9bn4w32yw89zvg2ndw9dpyvm6"},
 {"v":"1.3.0","e":"^1.136.0","h":"0n93bfbjv9qpy0my7zj281ddajv96wh87jdgxk8wq153dkfjwdb5"},
@@ -715,6 +716,8 @@
 {"v":"0.1.0","e":"^1.45.0","h":"0sl91622ggvi7cw7dla04hprjay1ryafk2v83lcn6zaz1dflf4c0"}
 ],
 "anysola.anysola-code":[
+{"v":"1.10.0","e":"^1.106.0","p":"linux-arm64","h":"0hd9f0n58g8y1pzx7my7mdl86vyvrr4i0mfyfdpbvckrak0fd8dx"},
+{"v":"1.10.0","e":"^1.106.0","p":"linux-x64","h":"0lan5a7q2mgyfwj9fk7qdwgny48lgp2aq8dh0jrw6yr06a8zg162"},
 {"v":"1.9.2","e":"^1.106.0","p":"linux-arm64","h":"1i276z6bfs73lxbcp2cj20ab4zb919ivjljx2ky03fn81gh92nsa"},
 {"v":"1.9.2","e":"^1.106.0","p":"linux-x64","h":"0gdypjmd7hz3jv39l8hxva741qsm13ydnlfs4z0sfq71qmidjlvg"},
 {"v":"1.9.1","e":"^1.106.0","p":"linux-arm64","h":"1jdyfxwzlsijzx4fsbcybn62ji56425zqn0w3rnc95asv0szz244"},
@@ -1571,6 +1574,9 @@
 "brieucinc.csv-to-tableur":[
 {"v":"0.2.0","e":"^1.80.0","h":"0wqgnkym5cl2ry7vb0p5m3z2fp5mbk14p46ny4694q9qwnjdriqf"},
 {"v":"0.1.0","e":"^1.80.0","h":"14kbkydfyiip6cjd8m9xk7nxy5cd616f3i9l8z9clabjbrg411w7"}
+],
+"brightcone.codeops":[
+{"v":"0.1.0","e":"^1.90.0","p":"darwin-arm64","h":"0ayibxnah4zqw2sskrsg5wcacjii10nlkfw90cq6z0spmbd2d9px"}
 ],
 "brinnixs.jsx-tsx-wrapper":[
 {"v":"1.0.0","e":"^1.94.2","h":"197zz3sdcbn8996bh9534bqxjd5p0dfgq3z0h9k3p7kyvlj1ynck"},
@@ -2897,6 +2903,7 @@
 {"v":"0.1.0","e":"^1.85.0","h":"0811n7593g0pc1sf2xiq7d4ma4wl773fl359i0ff6wnb9zrhhfnd"}
 ],
 "eamodio.gitlens":[
+{"v":"2026.12.110411","e":"^1.101.0","h":"1r4v2fjnn1lkkwzf8jsbd16hiksjq4r67cl52qmxlzhzkfvir4f1","r":true},
 {"v":"2026.12.100411","e":"^1.101.0","h":"0zngfjfxsxjimj0299289is72gnlzqkrzh034p61vzvaq3jgs3ff","r":true},
 {"v":"2026.12.90411","e":"^1.101.0","h":"1kcp9s060p11h6wjmq5m92yqhw81449sgzzyx0cibc43l2s8ifpm","r":true},
 {"v":"2026.12.80410","e":"^1.101.0","h":"06qli8az88na9va9vijwjbf5n6hxhx7l5zhbq8wfniwpcwz76lkb","r":true},
@@ -11937,6 +11944,7 @@
 {"v":"0.0.1","e":"^1.95.0","h":"188rxm0rldgymnvl92q0ahxq9117yaxs7vfn21qjy9mh7gwb92mv"}
 ],
 "techfetch-dev.coding-plans-for-copilot":[
+{"v":"0.20.6","e":"^1.142.0","h":"118n9pgmfgf0rn93qn2jcb9irqlarrdgs86nalzhrb8xx8h0awx2"},
 {"v":"0.20.3","e":"^1.142.0","h":"05kc1k46z2hgysmpxi8jnvn2dff4phi4lv0zx6bxcrb1fq6gxvd7"},
 {"v":"0.20.2","e":"^1.142.0","h":"1p8bggw9g4gn5xzigxhp2x2v08lm6pdrx79fq9qsghdck55jxra6"},
 {"v":"0.19.1","e":"^1.142.0","h":"0y7r1n5wffhb0p4kzhdkkz9gz6287j3jib6rd92b1nqr2d91d6w4"},
@@ -12905,6 +12913,7 @@
 {"v":"0.0.1","e":"^1.63.0","h":"1ch8529439whcqzschy54mfyh2r0s3cckmz7nylkamdr114wxr5n"}
 ],
 "weir-shell.weir":[
+{"v":"0.5.1","e":"^1.91.0","h":"01270iq8jv34cf1qb4ah5ml9abdv8np710bwndsx6rmqhdqmr7d2"},
 {"v":"0.5.0","e":"^1.91.0","h":"1h1ipnrg4niishpfzxxwlz9f3zkrx19412a99rs9prgkgb62z7rn"},
 {"v":"0.4.0","e":"^1.91.0","h":"1bjl9qdkmp0gj9c6gxl3146lv812wv4dqnzda695z702sakwmxkk"},
 {"v":"0.3.0","e":"^1.91.0","h":"10s99mf6dbqcls35sr19spyv1v9ci2pk1xa9ga0x0b9xns900fsr"},
@@ -12941,6 +12950,7 @@
 {"v":"1.0.0","e":"^1.85.0","h":"0qf3lv9h3f7wpknwlnhj4vqmhvqpc7a5kngaccfm6bvwzxkbsgc4"}
 ],
 "wireless-cable.gongjubao-companion":[
+{"v":"1.2.2","e":"^1.145.3","h":"1h1yr0vdakzagdd6srnzxaalndj8z1wddnwgzq9iw1i4dli18a9r"},
 {"v":"1.2.1","e":"^1.145.3","h":"09vj1xkqlkkx18gyrrjrvmvjrkjcz6ba935c02zviy2sp2471w8a"}
 ],
 "wizishop.wizi-angular-component":[
@@ -13229,6 +13239,7 @@
 {"v":"0.0.1","e":"^1.52.0","h":"0lin2gng34vfwvvv40accq5z1zwx9zqyr89r16pz9jk2kb6g5r63"}
 ],
 "yonyou-bip.yonbuilder-development-studio-script-tools":[
+{"v":"0.1.92","e":"^1.85.0","h":"1s3ag7b522y9jglj1c7z8dwpn8m400r6fkfff6zvy357cnwqiwaj"},
 {"v":"0.1.91","e":"^1.85.0","h":"1n7bp56sw4ys0c1xvjz1nqqc045bj0qlabvhflmv2naxmxc67cl4"},
 {"v":"0.1.90","e":"^1.85.0","h":"1nj5kskc1pkraji9hfmjd9avf04w2ila57jmi2r4cd6p9vqiiz9h"},
 {"v":"0.1.89","e":"^1.85.0","h":"0vl5cdgxlv10a5hwfkr2y1k1krc6vyacjgq2xbcmbg26550crbzv"},

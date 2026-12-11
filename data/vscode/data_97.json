@@ -2494,6 +2494,7 @@
 {"v":"0.0.1","e":"^1.98.0","h":"1v3c4dx8fy3r2a481ssfgda4k5hm27lmss7waq94g00y5y5k9k1m"}
 ],
 "dougchardester.vela-theme":[
+{"v":"1.1.0","e":"^1.80.0","h":"1xg5dav02aqmf6rl2p4dn0hyqakj9dxv6h4ydp8ingm53j9wh907"},
 {"v":"1.0.1","e":"^1.80.0","h":"133k78ahvx1agxx5kc1h300ak53s1fmbm47r4g3s5h2ign39ildr"},
 {"v":"1.0.0","e":"^1.80.0","h":"0iy8i4dikbm35756mp8sngq97lh3i4axk60m9jkizcz6ks2qysqz"}
 ],
@@ -4924,6 +4925,14 @@
 {"v":"0.0.1","e":"^1.96.2","h":"01kbdxvxw1kn7an7rmfa247vfs5d3b66hjngx5bv7lggg2ik31bf"}
 ],
 "lid-tools.lid":[
+{"v":"0.5.0","e":"^1.85.0","p":"darwin-arm64","h":"1g03fxjm7n7vzns2cmh1lgwllamds2s9g0vgnm0z7a1lyz6ns7pq"},
+{"v":"0.5.0","e":"^1.85.0","p":"darwin-x64","h":"1a1ixmp9inrmw7v95xs6qlc90hxww19fpfy28w0w6y4kyysy8bqa"},
+{"v":"0.5.0","e":"^1.85.0","p":"linux-arm64","h":"1sbhd5lvxfsrsg0caa9wzpxx8pjxvmzbwx6n3gmpag8nq6hdh5d5"},
+{"v":"0.5.0","e":"^1.85.0","p":"linux-x64","h":"1jlz4pr7qmbbakysrz66rj1vf4xaazyk90r3c2s9lq08l3bkr0s3"},
+{"v":"0.4.1","e":"^1.85.0","p":"darwin-arm64","h":"1y9ldpf8671nn1mcz8kli6dhgnhmdbqby2qkyw4sisvihxiliffa"},
+{"v":"0.4.1","e":"^1.85.0","p":"darwin-x64","h":"13il62q704gpq8ycwkfcbxbcqx81516jb852wa6sgi5i8bglhk5v"},
+{"v":"0.4.1","e":"^1.85.0","p":"linux-arm64","h":"00f5p4ppyh7p4yfmricv5hqqq8zaj4jdgixqg7j86cmaig9q26vk"},
+{"v":"0.4.1","e":"^1.85.0","p":"linux-x64","h":"1b782kcvjbz4vp5gywjhm45qq1cd6wgk6g966zw233vkfqsa3slh"},
 {"v":"0.4.0","e":"^1.85.0","p":"darwin-arm64","h":"0pdkknirr4dwmyfkmfhw873r7ax6lbf44fvpfxkhfmv3s9n5cjhf"},
 {"v":"0.4.0","e":"^1.85.0","p":"darwin-x64","h":"19zdss4a6wd1iyf53g5zf181i4svfhscxmqw2in66ni3b30dihzc"},
 {"v":"0.4.0","e":"^1.85.0","p":"linux-arm64","h":"0ynl6lfv32sphad3mkwd251y27xzz7ych8vgkaf5kcdn0n5ks8mp"},
@@ -5595,6 +5604,7 @@
 {"v":"0.0.2","e":"^1.45.0","h":"1mbcclxrda26jkgig8rn52yqr68jdvk8m8v0y30vxmg2zz16wyqn"}
 ],
 "ms-ceintl.vscode-language-pack-zh-hant":[
+{"v":"1.148.2026121023","e":"^1.148.0","h":"18v12zjwfpx67np04r44k3ri9d012w6hgvpz9d21awmw9blk53cs"},
 {"v":"1.148.2026120321","e":"^1.148.0","h":"08d1r2im2x263cid0z7arqp26071bxnj96yzgf1s26pwxn4rbafk"},
 {"v":"1.131.2026090407","e":"^1.131.0","h":"0r4w0qar7sidbdhqn7ycjihbv2715ikkmp1b65dn9lhj18x4qdhp"},
 {"v":"1.131.2026082318","e":"^1.131.0","h":"1v45qy3q76c995mv8i2ja6jd5g3gd63b2y07c8havwxny9q06y9z"},
@@ -7693,6 +7703,10 @@
 {"v":"0.0.2","e":"^1.63.0","h":"1m987hyjicv36c5n1gr8gnmwx2hxr52xy083gxiay1mzwm4cycrw"},
 {"v":"0.0.1","e":"^1.63.0","h":"00zsp15311awspf5vz0kcpyakgxb38g6h9b5c4aymag1x8rc5f0i"}
 ],
+"reve-serum.dart-activity-header":[
+{"v":"0.3.0","e":"^1.95.0","h":"0ymiy00sw9dnimj449n2y8yc0cfvdppdbx68cd2yf8d0fjd4m0av"},
+{"v":"0.2.0","e":"^1.95.0","h":"11my7r3h9yx6xqrcxs33kzvkj35f8gziylmvz7wjnx72dxsr335x"}
+],
 "rfanth.tjson-highlight":[
 {"v":"0.3.0","e":"^1.75.0","h":"0v3fqfp3qqk2k2lm8kld379cknlaz8r0dc4rv2fvs9brw390q4gd"},
 {"v":"0.2.1","e":"^1.75.0","h":"1fqiw185b88cqfb765lpj5wl8fc3pvnmcja5ly638ayhc4v26q5x"},
@@ -8463,6 +8477,7 @@
 {"v":"1.0.0","e":"^1.127.0","h":"0nnyfpnp245bysc1r6i9b5nhr5swpsg7rm95cdnrphraibj1x3i2"}
 ],
 "sinitek.sinitek-cli-tools":[
+{"v":"1.10.24","e":"^1.104.0","h":"13d5prz161gk5a7dz2gmjqknfv9jzwri1hk55k3zs5943a2g53q7"},
 {"v":"1.10.23","e":"^1.104.0","h":"0j2x8i1pmzvsjibvbshp5r2hw1s2l00q4pr49d8l1a11im66551r"},
 {"v":"1.10.22","e":"^1.104.0","h":"1df4406lmkq4qss177v1xbgn695zzki3q1w7mvvszrk8yai3hx0q"},
 {"v":"1.10.21","e":"^1.104.0","h":"0vxcx67b776i5nkvbalfb17sz4hf903fdjwqhss5h45ss7k1rjll"},
@@ -8843,6 +8858,10 @@
 {"v":"0.0.2","e":"^1.63.0","h":"182knh1kwwa0gyw1bwkqijlfh104mi63m91fi9j3akhl55bwgz21"}
 ],
 "src-dbgr.cfc-llm-context":[
+{"v":"0.1.1","e":"^1.101.0","h":"0lw9wyhs3n23gd9cswp37hwv9r6h9k96ds7a6gfsicyajm7z83nh"},
+{"v":"0.1.1","e":"^1.101.0","p":"darwin-arm64","h":"1ncqb57snw5fx0nf0l3cmijhqki6zs4xz2mxzz27h9s6a1isvya9"},
+{"v":"0.1.1","e":"^1.101.0","p":"darwin-x64","h":"1wsnskcb049654v3ardxgrfmvha14rgvw7vxgg22nmcr1wf88vy7"},
+{"v":"0.1.1","e":"^1.101.0","p":"linux-x64","h":"1wk1w6pxvs7bw7zgrn7xxp1hh942kazrc3vmrjsn3al8wrnm9jqd"},
 {"v":"0.1.0","e":"^1.101.0","h":"0fkqlq6clzvk57ab421j33zyl9l891q3kqlsbnn04jnmmisb8j31"},
 {"v":"0.1.0","e":"^1.101.0","p":"darwin-arm64","h":"1423g45p8mc0w1v3qszbgxvrzd00lj38d4z2id3g6ic965yl1li6"},
 {"v":"0.1.0","e":"^1.101.0","p":"darwin-x64","h":"1x3jwn2iiw5k019n45kbz7kdjrnjp82qhp1iljvinn2nz48n2mjb"},
