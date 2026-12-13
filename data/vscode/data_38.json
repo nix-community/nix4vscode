@@ -393,6 +393,9 @@
 {"v":"0.0.1","e":"^1.103.0","h":"1qzf8xn4fh69i781y8vr0qyhzlnczy9sh6nbxfw2n4by0i60j9if"}
 ],
 "aidencuneo.jbb-lint":[
+{"v":"0.1.4","e":"^1.125.0","h":"16k79cffbicr10qwr0152i7pwpnr1cay0hh6364w0iz402vzvnj2"},
+{"v":"0.1.3","e":"^1.125.0","h":"0xdp4vh0311ssdpiqlqzjplgs17ibfv0q2ypzc3vf6gk1c1icfxv"},
+{"v":"0.1.2","e":"^1.125.0","h":"1inl1mmnkkcqkb0qimxn1789iih0j1w22fi0zc2jr2k0s2n2ns64"},
 {"v":"0.1.1","e":"^1.125.0","h":"0iflja8mdxjm5rxy5w7rkqkh1gwnd7hlb1gxz0q3kffjslrjvrc6"},
 {"v":"0.1.0","e":"^1.125.0","h":"1xc75lcdx5jch44cr86d9n9mpdm70q8ljs9kwcz2byhqdqsrdrsj"},
 {"v":"0.0.1","e":"^1.125.0","h":"0f91y74m4671bn17qh82lk4l6xiqvnriylm68gqdwv76304bc0cc"}
@@ -4957,6 +4960,7 @@
 {"v":"1.0.18","e":"^1.85.0","h":"1r76y49p40fgf6wfhy0nry2fm1vi8i6jf4k1bd6q4s2fixzki8qk"}
 ],
 "halosoftworks.aura-terran":[
+{"v":"2.0.17","e":"^1.85.0","h":"0vhamkpzrq2bmdkj5lf91yr9ilp79gpk9731bg5v0c1jhqfgizab"},
 {"v":"2.0.14","e":"^1.85.0","h":"1v83bfl8s1akbakxx7g80bjnpk8hb9rmia8k69svh7lxsikfs5j3"},
 {"v":"2.0.13","e":"^1.85.0","h":"1yjqq7yqbwdw7c432ixjy7l62vkdrf6hs7jgw7y55cpw070d3lwx"},
 {"v":"2.0.9","e":"^1.85.0","h":"1ayv2fn5ig2lknksqcwfi7xnar0v4ywnxfzswf350jahccm9syxc"},
@@ -7075,6 +7079,10 @@
 {"v":"0.0.1","e":"^1.102.0","h":"1657zpmzzl5g146qqgnng9jp62w5jk09jla3h4ms4l3dqwjs1s81"}
 ],
 "mistralai.mistral-vibe-code":[
+{"v":"1.30.626","e":"^1.94.0","p":"darwin-arm64","h":"1g27gifcrzgqc33mw0pmb41h575xy82ngfg4p0a4qv6pqmk58jvw","r":true},
+{"v":"1.30.626","e":"^1.94.0","p":"darwin-x64","h":"08k8b6azapkmhjh4finixcrhwmza1v660ycxakxryb03hyzcp3mp","r":true},
+{"v":"1.30.626","e":"^1.94.0","p":"linux-arm64","h":"1rfv4p9h4ankkvypkwmb8nrpnkn5j3z9qvjvgh2lhr3zbbc4i05w","r":true},
+{"v":"1.30.626","e":"^1.94.0","p":"linux-x64","h":"1v018hgzdcv2gs76dn764wmqqc717kqa799ff7lqrqxag5kklr51","r":true},
 {"v":"1.30.625","e":"^1.94.0","p":"darwin-arm64","h":"1q61idlfcj6frbksm026m7xwl0733nfyxnm930d52wkb3wjpdr41","r":true},
 {"v":"1.30.625","e":"^1.94.0","p":"darwin-x64","h":"0ljalgaz3m18fvif8n5vb04i5jh9wbv2ihqzqq504qb0zixj685r","r":true},
 {"v":"1.30.625","e":"^1.94.0","p":"linux-arm64","h":"1c4s7igpx8d8ysn62hq4jnf5pp3zwfkkyhq0a3azwcfaa3j89bpb","r":true},
@@ -13896,6 +13904,11 @@
 {"v":"1.0.2","e":"^1.102.0","h":"0zxd99zf2n1j2i2mqii6as22iymylbkkrq74difi6x68vf17lbqn"},
 {"v":"1.0.1","e":"^1.102.0","h":"1i2akv94km42w347s79awr129yj3w16ihgmq9gsb9m2qfxz9ymv4"},
 {"v":"1.0.0","e":"^1.102.0","h":"06kg5n02amhmkpkckgcgzzahs91ns3zb2p848fxirhgz8i233z2v"}
+],
+"rahulchaube.blyx-fd-centralize-grad":[
+{"v":"0.4.0","e":"^1.93.0","h":"0qdihnm0zrp2lg7sa521nipykskxslqkr8n6h5f817b8n5rrc1yb"},
+{"v":"0.3.0","e":"^1.93.0","h":"0rkkkisys98mvj7ww3llasqc16ilf5axpi7740nwgrmmxh7pmssw"},
+{"v":"0.2.0","e":"^1.93.0","h":"08vbn9dks4prp3zaf8ni15f0n0y2kdvvw00f5rm6hdlshqxjv5fh"}
 ],
 "ramon-ahnert.vscode-open-in-terminal-tab-context-menu":[
 {"v":"1.0.0","e":"^1.34.0","h":"0nhsm2ilzjmfvya5plwpa9hgxlv9wiw48hy9c0q6r6m9dh0pbb11"}
@@ -21695,7 +21708,14 @@
 {"v":"1.0.0","e":"^1.105.0","h":"13r4dkrxv8pr3qgrk0jngvnvrzxpfla1s0yx4apsi5b3cjd2qsrn"}
 ],
 "xpncore.xpncore-agent":[
+{"v":"1.0.29","e":"^1.92.0","p":"darwin-arm64","h":"1jdn39qxww2ziqr3bdk1ss7j3m9xadyv06hmqcc78sqag1rlis1j"},
+{"v":"1.0.29","e":"^1.92.0","p":"darwin-x64","h":"1k0szp4m8sml4a2a0z5n6d7pspkpxvwpcaymxkp0ada4j4416ipi"},
+{"v":"1.0.29","e":"^1.92.0","p":"linux-arm64","h":"1drjzpfvfpsj75x3kpdk6y65rl4w3ddagqa3cn85gqbnmm9q86c4"},
+{"v":"1.0.29","e":"^1.92.0","p":"linux-x64","h":"102akwrs47h9ql5jpcczqvkamjnjmj5hfz1nq8pa44gv47gzld8v"},
 {"v":"1.0.28","e":"^1.92.0","p":"darwin-arm64","h":"0lrc8zmcb9d8vyd0wjgmq2ngmh5lh3fkidb9460m88vrn3y3aiwh"},
+{"v":"1.0.28","e":"^1.92.0","p":"darwin-x64","h":"1kxaaz9i4pqirhq4y26n6xglbbz584a6w6nnzd050fx32k4xry3f"},
+{"v":"1.0.28","e":"^1.92.0","p":"linux-arm64","h":"18z8yisvb9i6qmw4gsqlcbgk5s4rsdjvlpr9lh6cc6y2l8dn5kz9"},
+{"v":"1.0.28","e":"^1.92.0","p":"linux-x64","h":"102rlyhiv6rhmapv4q2mmphcdhshqhm6npfyf3gkrj8a1blncxmp"},
 {"v":"1.0.27","e":"^1.92.0","p":"darwin-arm64","h":"17qab4h8cmrvcr7jhblxlf22rkgdd7gb5j4j5pskidvrahr3xf18"},
 {"v":"1.0.27","e":"^1.92.0","p":"darwin-x64","h":"0f38vfcqlbdbiklxmvr99kdbdfh06hkjxir01mw8bghwiggk5al9"},
 {"v":"1.0.27","e":"^1.92.0","p":"linux-arm64","h":"0vwd6py83qwjzpv1a3yp48xc9064w03qkhr2jskws4m7x08470fa"},
