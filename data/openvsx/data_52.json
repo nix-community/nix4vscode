@@ -1424,6 +1424,10 @@
 {"v":"0.2.2","e":"^1.85.0","h":"053ldknam8md7h0fznxxn1kpalmrsj4ww4a0ssms64ns8g08jrq9"}
 ],
 "nordic-semiconductor.nrf-connect":[
+{"v":"2026.11.3027","e":"^1.101.0","p":"darwin-arm64","h":"0gc2srbr1b6msrrcyw2h6ww2kbw5r2h36i4x6gyf3skmld7rsmp1"},
+{"v":"2026.11.3027","e":"^1.101.0","p":"darwin-x64","h":"12ia165clzarl3sljz597vylr5867kmv6815mkd5bm34n67k9a6x"},
+{"v":"2026.11.3027","e":"^1.101.0","p":"linux-arm64","h":"11mx8n0z7kf973x5i54nn68q3qknhd9z9qpcwy4kbw3slm0wzmi2"},
+{"v":"2026.11.3027","e":"^1.101.0","p":"linux-x64","h":"1fmr2ra70ncaa1m9pad3ii0kf3bhwmhz7xs1b53krwa90lsqs5wg"},
 {"v":"2026.10.2941","e":"^1.101.0","p":"darwin-arm64","h":"0v4k3y6i9vbkmngrbdk2f8iwm7xa8pkqhd7c8hagsqg8a4052z1b"},
 {"v":"2026.10.2941","e":"^1.101.0","p":"darwin-x64","h":"08whyjzsan91kpnqz2bxgcyrcc4y68lkiw401fdg83g85kzhy5rq"},
 {"v":"2026.10.2941","e":"^1.101.0","p":"linux-arm64","h":"0v9spxgg6sm1bviaafpjrgvlwaikfq0yj49yg4gjkacjaw4a8is9"},
@@ -2735,6 +2739,7 @@
 {"v":"0.1.0","e":"^1.75.0","h":"1qyb86aw4yqq0znmpqm4fnm1iy6rpa5i993lm7n7c8vqi6hln34k"}
 ],
 "zovo.zovo-fly-render-config-viewer":[
+{"v":"0.1.5","e":"^1.75.0","h":"05dmmq2k9ij9rjf2ikja2jwsy3lzv2kkv8rparz82scfl1azwapk"},
 {"v":"0.1.4","e":"^1.75.0","h":"1cxig4bw4sw162b79w9yyrcp02j5dqys36m3wg8kj2q6wac8pqv8"},
 {"v":"0.1.3","e":"^1.75.0","h":"1818rw6gbv4dsw7lkgzicnrb8wk4dsbvxgzf7i3f3ybyffcza73k"},
 {"v":"0.1.2","e":"^1.75.0","h":"00lb30n4gb0rl53ixp8fl9h9mdmmbxnqs0hk15ib7rgc5inknkgg"},
@@ -2759,5 +2764,8 @@
 ],
 "zovo.zovo-spiffe-spire-svid-workload-guard":[
 {"v":"0.1.0","e":"^1.75.0","h":"06ygl0p9791yy20ybvjin3w5vj5bp0hfih4f73kv67mnq6lxpxb5"}
+],
+"zovo.zovo-srdf-viewer":[
+{"v":"0.1.1","e":"^1.75.0","h":"01jwzhv1fsdrcdy5qbbcsa9vcqdid4zcanzbd2qzcqgnz4lxfr8r"}
 ]
 }

@@ -1038,6 +1038,8 @@
 {"v":"0.0.1","e":"^1.85.0","h":"0z6s7n73m54rnc69g5aby1531hs2xswlvxmlsg4ds7yb402s8vah"}
 ],
 "puzaricloud.coding-time-tracker-local":[
+{"v":"1.1.0","e":"^1.90.0","h":"14jdzynpdpbx08wsvcbjnfarjai70x72z20f83w4597jy78kn74k"},
+{"v":"1.0.2","e":"^1.90.0","h":"1aw410qdjkj26xx6d1dvpj2k0blhfy3wjrrn69kw643zaiqqbnpc"},
 {"v":"1.0.1","e":"^1.90.0","h":"07fd1zq6s87980yvq0vkzbr1wzjflinp63zmqq8cji2zk0fwr0fy"},
 {"v":"1.0.0","e":"^1.90.0","h":"039hv8pj9hmqbgg8kmbj55r66hvc45fy4rxlgymazc2v4iar3qpd"}
 ],
@@ -1933,8 +1935,13 @@
 {"v":"0.1.0","e":"^1.75.0","h":"0b8dx71gdccrh3cyhwsdf0rll20waka4xyilmvacmxh4k79bml6d"}
 ],
 "zovo.zovo-ai-code-review-policy-gate":[
+{"v":"0.1.3","e":"^1.75.0","h":"1w50x1pa7cvvhw2gx03dblam0k87k34yfz14lvk1hy4p70n3h5z3"},
+{"v":"0.1.2","e":"^1.75.0","h":"10cfmzx8i7glm10njws1virbdzxv8sn5yiljzd8phv32jvgfq8am"},
 {"v":"0.1.1","e":"^1.75.0","h":"00x7jzn90wdh124zaczmk7drqvpr93w9s9vdibwqvpbbkp91b7np"},
 {"v":"0.1.0","e":"^1.75.0","h":"0pl9kw4ml0y8wyv05anhbv9hkcipna70mrgifddy17x1ibgfqirp"}
+],
+"zovo.zovo-amf-viewer":[
+{"v":"0.1.1","e":"^1.75.0","h":"0qid177sjcw8144z6nx6cz39kb4fxjmpnxyc7hrmr5v2h7r6qvg7"}
 ],
 "zovo.zovo-arinc429-avionics-viewer":[
 {"v":"0.1.2","e":"^1.75.0","h":"16gmb0zg4z6bl0ydg0js6rnlw4ldz7arb367f88wr4n1dbx1aa7j"},
@@ -1970,6 +1977,7 @@
 {"v":"0.1.0","e":"^1.75.0","h":"186ccb95ngrmfyw3z849ndphk28r6c359qvxnnmg59ffcs1kcy62"}
 ],
 "zovo.zovo-mcp-firewall-proxy":[
+{"v":"0.1.3","e":"^1.75.0","h":"1jfr1zzaw5nhwy85ssjizpgmqfci3zhf70fnq7790yq2dmay5n0k"},
 {"v":"0.1.2","e":"^1.75.0","h":"0w1x1gmdp2v369bywsssgncq9aq89jas9zg5p9a2zp4nkpyy31ih"},
 {"v":"0.1.1","e":"^1.75.0","h":"1n5yw70w02bfd2pmzgy6s93ivz96lhky9rj73k9fi4z2rgpk9vfg"},
 {"v":"0.1.0","e":"^1.75.0","h":"055120wcqz7i6xlxw92mb7lmy3kp6qwh8xg5x1hn6v3hwgv8jv4v"}
@@ -1977,6 +1985,9 @@
 "zovo.zovo-oidc-federation-trust-guard":[
 {"v":"0.1.1","e":"^1.75.0","h":"0lqx7g1f1vral7xyfwm716gj42n2fpdwpmxalpgv2xa3r1b4qs52"},
 {"v":"0.1.0","e":"^1.75.0","h":"1hm7ad5cpm3fz5ybnl3zgzh6bykaaa8jiq75yjbrq23rqgd607f3"}
+],
+"zovo.zovo-rpp-viewer":[
+{"v":"0.1.1","e":"^1.75.0","h":"0zcln2fbal74vjgjlcl54s7nii0nl0dx2g3aqghggcyfpibkzyhv"}
 ],
 "zovo.zovo-w5-terraform-plan-blast-guard":[
 {"v":"0.1.0","e":"^1.75.0","h":"10za0gva5gxda01v9zha5s5caij5n7ly15bpfqpcz4bgqia3sb7x"}

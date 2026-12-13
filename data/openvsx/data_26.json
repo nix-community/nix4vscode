@@ -199,6 +199,8 @@
 {"v":"0.0.5","e":"^1.74.0","h":"1k6hf388sjjay8jhawsbvvhyddjj300kmlyr08z7jznkkpzsb2ka"}
 ],
 "autx.autx-plumbing-hvac":[
+{"v":"1.1.3","e":"^1.96.0","h":"1vajv6j7msdw9as6ksv2zmk9z8hi4hr6kl9sgvzlm4cwg55bz4ic"},
+{"v":"1.1.1","e":"^1.96.0","h":"18fzggiwhp5n7mcz0g7xybsilg8z6vk80dx9l2x8wc2qmmxx8l15"},
 {"v":"1.0.0","e":"^1.96.0","h":"068q31jpmvsi0xq519cl4vh70kspi6gxvlqnblf9rwl5n7fv8x2l"}
 ],
 "azuralight.openapi-explorer":[
@@ -3667,6 +3669,7 @@
 {"v":"0.1.0","e":"^1.75.0","h":"1z4g6y985946yzni1l8wxvi612yid270lj0i7k0xc1l1602dh4jn"}
 ],
 "zovo.zovo-clang-tidy-report-viewer":[
+{"v":"0.1.2","e":"^1.75.0","h":"1hbbwwfp0ggy2q5j3zimaqf6mh7lvjyjrnqihjxqin08b7l56i1s"},
 {"v":"0.1.1","e":"^1.75.0","h":"0kd3gw4m1lk5a9ljsgflgavqk1axxm8wyacq72sbb8879kipn30w"},
 {"v":"0.1.0","e":"^1.75.0","h":"05a9fcgd67jiv2242krv0baxq79ymnn4nah6sw7za956sd28bs80"}
 ],
@@ -3675,6 +3678,7 @@
 {"v":"0.1.0","e":"^1.75.0","h":"0rxc8igivpr3akhj51c56zxl52qx5lk7ybnh7xw29k2dm9ghqq5s"}
 ],
 "zovo.zovo-haproxy-viewer":[
+{"v":"0.1.6","e":"^1.75.0","h":"1x4cnhbyiam1i3r1qwnnlyyc693iaqh71lf1gac9iil7zjl7vdxg"},
 {"v":"0.1.5","e":"^1.75.0","h":"1n413yszvpc23wcv9ay181g7i9lqfh9rfpchbpb0j4ls91sxwc1f"},
 {"v":"0.1.4","e":"^1.75.0","h":"1d2g721pmd1kx85s3vy5v1vnkb2axbnyjkbsn732c7xgsbz7vbqq"},
 {"v":"0.1.3","e":"^1.75.0","h":"1knngxi3mvh3z3bi073yzr97zdbxw5na7q118ai6zhj2s5jia8vw"},
@@ -3691,7 +3695,15 @@
 {"v":"0.1.1","e":"^1.75.0","h":"0akas4wrx97p0zd2xw7a37v359l8g0hv9d13gvry8ddjmzm6hy6v"},
 {"v":"0.1.0","e":"^1.75.0","h":"0hp0fy3gxx7ib8f3d2382kmp64pcrnxqrwgscf7qcz4grah75jw7"}
 ],
+"zovo.zovo-llvm-opt-remarks-viewer":[
+{"v":"0.1.4","e":"^1.75.0","h":"1ax2af5kqz6r2v510ps5ibf224zfhcrchppmwvk4cgfci1w6z3f1"},
+{"v":"0.1.3","e":"^1.75.0","h":"1gd518kxkvhimnda800ln7s962amxs1rwf5jbpazag2zhqkqwbdj"},
+{"v":"0.1.2","e":"^1.75.0","h":"1q94mxnwarzcfax34xkwh87a8l1flwcqg137zxi94la255qvhyhy"},
+{"v":"0.1.1","e":"^1.75.0","h":"0sm7yiyvz434p0w0kk12knrhgjnbqdr1v3f31z07qymmnpsh3dl0"},
+{"v":"0.1.0","e":"^1.75.0","h":"1bgsjkr93s03v0qsqcspjpvcxcf7cf2y519r0zyjbx6lbp80b6bv"}
+],
 "zovo.zovo-maven-settings-jvm-auditor":[
+{"v":"0.1.6","e":"^1.75.0","h":"0pqniw4f3w4z3fmqfgc8kq6w29fgpz3y9ca1djxbvpzxykswnspx"},
 {"v":"0.1.5","e":"^1.75.0","h":"1yxccxp1r6h5xgyml69qsd0zai9sp2ff27y6gr73p5769jxnhial"},
 {"v":"0.1.4","e":"^1.75.0","h":"077iyjbqpzrhdjpb4jcc4jzf3ygg7l6css4q53n1fr2ckimjj20f"},
 {"v":"0.1.3","e":"^1.75.0","h":"0j1mw7bkwr9m194l8sbkrgzpybncg73iqyns1j9nhfc4nxnz6qnr"},
@@ -3700,6 +3712,7 @@
 {"v":"0.1.0","e":"^1.75.0","h":"0f7vv16w3l9nfn82rn3aj23l20jn89d8q1a0yc00k6862ndnflf2"}
 ],
 "zovo.zovo-nix-flake-config-viewer":[
+{"v":"0.1.3","e":"^1.75.0","h":"0i4h01m6x398w3vrmyr4xd247bx0973snhnv642fv07gnligb7k1"},
 {"v":"0.1.2","e":"^1.75.0","h":"0v0nrxz3g4kx44qylz0h1dxql3mlhki549mydgmskqijcl61bjyf"},
 {"v":"0.1.1","e":"^1.75.0","h":"0l0j68yjc571sf5cza69q34m8q8z2a7b6gq6f8vhb4c23hvwilh9"},
 {"v":"0.1.0","e":"^1.75.0","h":"1v2c21shxhdm5s1qmlypxy8kzrl8ym7041hvj3sqmalggiqdf0ky"}

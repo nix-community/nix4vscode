@@ -129,6 +129,9 @@
 {"v":"0.2.0","e":"^1.55.0","h":"1j5k8q1gzkhp8bxj8rx8kx8xcphj97pjijv9lhisw48yrwbkjf98"},
 {"v":"0.1.0","e":"^1.55.0","h":"024c11r4155ffnb4m9fi7rwbdh2i7kar2x2kiz8h9vnqb0ldbq81"}
 ],
+"aryankapoor-keninjavelas.inframind":[
+{"v":"0.1.0","e":"^1.80.0","h":"0bg2p726jc2vfj2lwsmb38mmzy0gf3wng40jaybxnjm37xhw0drb"}
+],
 "autx.autx-ai-ollama-offline":[
 {"v":"1.0.1","e":"^1.96.0","h":"17gkbam4q4ga348chn9zcmmkh017hc32byvy21z2kzn8qncdq2yz"},
 {"v":"1.0.0","e":"^1.96.0","h":"1qskv1sp16n0722kgzx2q506f6dg2mz6az00zwgv5hq6dr00hxal"}
@@ -432,6 +435,10 @@
 {"v":"0.0.7","e":"^1.81.0","h":"0d2j8arpxc39j4gjlzjczgkcyvchlnxk9wbhpxryhzp37hh0487m"}
 ],
 "dripgrep.dripview":[
+{"v":"0.7.0","e":"^1.100.0","p":"darwin-arm64","h":"05qvm21z99ll040ksrjqlldwzp8xar5wafmvs5n9y928kkll8i9b"},
+{"v":"0.7.0","e":"^1.100.0","p":"darwin-x64","h":"049r9ca0088q7wpn862gdygkz91znajwrk4yyif5hbp14imfdxqs"},
+{"v":"0.7.0","e":"^1.100.0","p":"linux-arm64","h":"1gq43gh0wwjqha6gjjjy8i0z0y7s4f3m3np3avbw7ww8hr413mi6"},
+{"v":"0.7.0","e":"^1.100.0","p":"linux-x64","h":"11l77d22mvck9ckamglyrak3hk67h03576ywsa2c477rwayq42n7"},
 {"v":"0.6.1","e":"^1.100.0","p":"darwin-arm64","h":"1jadz73a78hwid8f52l3j3z8fmf6dm6scqxqd7zh4v6ll3bm0x2j"},
 {"v":"0.6.1","e":"^1.100.0","p":"darwin-x64","h":"1cpi0x1i00nzxh0f19r7w45i68msqn29blidivvw0na6p71yzrlq"},
 {"v":"0.6.1","e":"^1.100.0","p":"linux-arm64","h":"0zc6h2in2hnbd6lr7x10saabj9hhccqqm4mw88n66k3cm3gizjh4"},
@@ -843,6 +850,9 @@
 ],
 "lxstudioovx.conflictmate-lx":[
 {"v":"1.0.0","e":"^1.80.0","h":"0r6rchahnhr6hbx4dg02h31mcs8iszrrzydk307ayahnlqc4gxaa"}
+],
+"lyron.lyron-code":[
+{"v":"0.1.0","e":"^1.90.0","h":"084qjwsfabyw943hsq5nmfmnk4ydhzx45h8hiasx4cris9nfq59b"}
 ],
 "magertron.magertron-submit":[
 {"v":"0.1.0","e":"^1.85.0","h":"0cn2vs4j6svp669022is56fcqfkwjw50zy9mkx1ynp1jvswd7l02"}
@@ -1514,6 +1524,9 @@
 ],
 "rowewilsonfrederiskholme.telegram-instant-view-template":[
 {"v":"1.0.0","e":"^1.0.0","h":"12kz597nq4lif83l7rqg3nj55hz52zmd496yz4a0bqr71vk1w97g"}
+],
+"rubens-moreno.stlens":[
+{"v":"0.2.0","e":"^1.80.0","h":"1h04fhsvz4alwpxnaw0b9i8493hcl196g8af9yqw08ml7d91kra9"}
 ],
 "salesforce.mule-dx-agentforce-api-component":[
 {"v":"1.0.1","e":"^1.88.1","p":"darwin-arm64","h":"0nj63nl4cm8pbxwxsnwilk5rryb55biw8b2m2zpffm7zzj0fr3rd"},
@@ -2390,6 +2403,8 @@
 {"v":"0.1.0","e":"^1.75.0","h":"17r9wrypmfjj035s9pqc085vmdw3m23hqwqfmjr05vivfvcclhbv"}
 ],
 "zovo.zovo-docker-daemon-bake-auditor":[
+{"v":"0.1.5","e":"^1.75.0","h":"16hg18bn9ydspirfkkzjk592p5bfjmxrlrf17c3nbkab40lznwfg"},
+{"v":"0.1.4","e":"^1.75.0","h":"0cvyx42kd09rcdb11k26l47dzjjdiaqj5kb5a6c8y6d5zzy7zy7m"},
 {"v":"0.1.3","e":"^1.75.0","h":"09llqjniqk3pg3h19bzx4j5azyiv2nfg3aqq47q9aq2gimjg39vf"},
 {"v":"0.1.2","e":"^1.75.0","h":"03fvcb51kkvwpl9zbp1hlk67pkwfnzwj8fmc1kdpzqplagsc3399"},
 {"v":"0.1.1","e":"^1.75.0","h":"10pys3vywrcq1w4zmwjklh9626ys2609l9nxv1phz3nzf2ifml91"},
@@ -2415,6 +2430,10 @@
 ],
 "zovo.zovo-p10x-a06-tfstate-drift-viewer":[
 {"v":"0.1.0","e":"^1.75.0","h":"1498x9lyjzh21gxv18grwg9r7m8zn24h90is3vzaa6wqm326ljnn"}
+],
+"zovo.zovo-slsa-provenance-attestation-guard":[
+{"v":"0.1.1","e":"^1.75.0","h":"1wzchq1qkwydrp4ibii9pwr7mk8bg1fd675lcbpkrv0w4rcgpr7b"},
+{"v":"0.1.0","e":"^1.75.0","h":"17ak5cngr3pqs93kg2vc7i35kjwvi3yai4iaflb8q2xc0lay12rl"}
 ],
 "zovo.zovo-swift-mt-viewer":[
 {"v":"0.1.2","e":"^1.75.0","h":"11a8irzm2h501c29rmas8jqg8yiivf57fpr8xmfd8l92gxbmws8h"},

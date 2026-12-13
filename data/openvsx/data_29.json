@@ -10,6 +10,9 @@
 {"v":"1.2.1","e":"^1.74.0","p":"linux-arm64","h":"1dhfrs4q9a6jlads6rk8hiqfg99hf19k8q5ddz44h13n3wxw4b35"},
 {"v":"1.2.1","e":"^1.74.0","p":"linux-x64","h":"0zbsjxj185vgh1c370ldmwg8cn0fzrvjicms5w1l9mrdzk30m3gn"}
 ],
+"agent-context-memory.acm-memory-viewer":[
+{"v":"0.7.0","e":"^1.85.0","h":"18ba1l41hpi3qxfavqarg71724ymjxxrj3h98yi675bmpk55p4k3"}
+],
 "agenttheatre.agent-theatre-vscode":[
 {"v":"1.9.0","e":"^1.90.0","h":"17nw8676vh275j4andf582skvm13nlh302ccdx6v0na2cp8r940c"},
 {"v":"1.8.1","e":"^1.90.0","h":"0y63wlfb4aacrd507kxq14gbaqc2az2hgckbl4svni4pawl8c8y9"},
@@ -39,6 +42,11 @@
 {"v":"1.9.4","e":"^1.75.0","h":"03i9gqyzx48ch576xj3p5h65z0x0sbxngaa0mjfz40plq51zjb71"},
 {"v":"1.8.19","e":"^1.75.0","h":"1hx0dx42pm40q410w7ilimhc0090knrzn3yxard70yrw3qv2hdfx"},
 {"v":"1.8.18","e":"^1.75.0","h":"18c5284wprh1ndafa1yb8zdrim5vf0lishnpcr6j4yka5pikdrk8"}
+],
+"apolloron.vscode-poron":[
+{"v":"0.1.4","e":"^1.75.0","h":"1j66hp67qiybf5vbc139rplvqy9akf3hfa6cgsscxlsas8v1vbws"},
+{"v":"0.1.3","e":"^1.75.0","h":"1q3xwyjhl0x2y1fc2hvbn774hyd7wnn04lv3kv9cyiwqqwsh89in"},
+{"v":"0.1.2","e":"^1.75.0","h":"07lqyfkifkqnhccaxw8vm9b4jwblyb8px471qmsmaqizy6b1qkdg"}
 ],
 "archon.archon-mantle":[
 {"v":"0.1.2","e":"^1.85.0","h":"1bqqjvzb1bx8r8w0llc7k682xsxxcwzk6z867a32ga6sqcdgfya4"},
@@ -2701,6 +2709,7 @@
 {"v":"0.1.0","e":"^1.75.0","h":"0g6p6m6c2arbari08x3iqk276x5pzy8drlsbap5qkdmbsam07r4b"}
 ],
 "zovo.zovo-compile-commands-viewer":[
+{"v":"0.1.3","e":"^1.75.0","h":"0qam7w9hcy1bj0adhh4830nkshqks5ql5bpd1sa4a88c2zmx6cfx"},
 {"v":"0.1.2","e":"^1.75.0","h":"1z0asvbdibrirq73jijvn23bxkigk975kh31hbznb271figx94zq"},
 {"v":"0.1.1","e":"^1.75.0","h":"1s86ymmxpwhdr0idww7arb9537jpljibpbqyd06bjbwbxg56b9gw"},
 {"v":"0.1.0","e":"^1.75.0","h":"0yi191mgsmpgxnxnkrsnl4yick541jkml3y3faa4wcmpmsjlb46a"}
@@ -2727,6 +2736,7 @@
 {"v":"0.1.0","e":"^1.75.0","h":"0p0pwwhy5qlknr5178dsxf23r07a16kzqkf1jhx6i725k78zqfj6"}
 ],
 "zovo.zovo-otel-prometheus-config-viewer":[
+{"v":"0.1.3","e":"^1.75.0","h":"197szddcpf6bqxlwds485c266m8x9rv98myvwy7wb79wd27lql2z"},
 {"v":"0.1.2","e":"^1.75.0","h":"0dajn1gmfmf82y0x2hbw007k14fwflxlaj12mnhnnbz5pbsaqfxj"},
 {"v":"0.1.1","e":"^1.75.0","h":"01saxspmpqbcd6xivxb6d3rklvk3l4nr63bgyn3s1ly42i2998xz"},
 {"v":"0.1.0","e":"^1.75.0","h":"06fdqm8944jhnkvq1p9lbgrcvyy69rw5rw396jbjs0ljca6fi6y0"}
@@ -2737,6 +2747,7 @@
 {"v":"0.1.0","e":"^1.75.0","h":"0l5r9n72rsxrfzbmh9kr9abivqylfdd840xj7lvbrwikhzxhdzwa"}
 ],
 "zovo.zovo-pyc-bytecode-viewer":[
+{"v":"0.1.3","e":"^1.75.0","h":"0n2yqvqmr7avv4ymbd35d4slfjj2lkn4qjac8ji5aw9zli2vgqsv"},
 {"v":"0.1.2","e":"^1.75.0","h":"0k60j4ib9g7jppvq09ymfd9g0w645xfqb6khks9fb4m5d9vnfg8l"},
 {"v":"0.1.1","e":"^1.75.0","h":"0ikjdvcd6zfa4w4vc66dzy92cqgx49dyz74xqzbrziy30fazg9yz"},
 {"v":"0.1.0","e":"^1.75.0","h":"1q80dafcizcby2590bjcxgi7ancdiyigdzjmyr7vilms31ji0npg"}
