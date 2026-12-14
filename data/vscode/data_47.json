@@ -3374,6 +3374,7 @@
 {"v":"0.0.1","e":"^1.77.0","h":"00r1qlmsrgbyn3zkkr04ycwlclqzd3fq57f592c36ksmj13ishj4"}
 ],
 "groovysecurity.whiteout-ai-governance":[
+{"v":"1.33.0","e":"^1.93.0","h":"10q9gyi95byvj590v4d5hqa8zsqx4pydg3lmsjw8lqcrcblarqnh"},
 {"v":"1.32.0","e":"^1.93.0","h":"0hkq03y06bwfii3cn8a3p46kdqm6fl34skr2jnzsw7m2iaxybydc"},
 {"v":"1.31.0","e":"^1.93.0","h":"02rdsa2lr7r7nfwbfm1rfn4mw21pv3jcgnbgcgv2qapsm8pjy50z"},
 {"v":"1.30.0","e":"^1.93.0","h":"1d2sflyv7052h1vs0h6hk114q37mgfph087hckj03hzxlngzflpb"},
@@ -4667,6 +4668,10 @@
 {"v":"0.0.1","e":"^1.72.0","h":"0gv74w7fimwq2abz6g1qa6ryg1ijnp91hw87lsbvlvj7rz5xcxph"}
 ],
 "johnnymorganz.luau-lsp":[
+{"v":"1.71.0","e":"^1.82.0","p":"darwin-arm64","h":"14cgcx1j62y0cn2vpj4869i93lnxbrncxd5nvg5m0f24q1sq8nq3"},
+{"v":"1.71.0","e":"^1.82.0","p":"darwin-x64","h":"01gjg97br4cs0vxdh8xbwinnlwvkql7p5if3kl08gl7cxcm59ny1"},
+{"v":"1.71.0","e":"^1.82.0","p":"linux-arm64","h":"1b60269c27n8bc7wiicn6i0iafbkcvxzpi8xkn636qjczivj73n1"},
+{"v":"1.71.0","e":"^1.82.0","p":"linux-x64","h":"06mxw15947hvp7dxz247xikyl3r2rac1gv9z7ljj3j2k2w8yv7s5"},
 {"v":"1.70.1","e":"^1.82.0","p":"darwin-arm64","h":"0dq6ybpfc62ny049z1q8r9d2jhlz0hpnw3qwfxaf0wgv7k6yg46x"},
 {"v":"1.70.1","e":"^1.82.0","p":"darwin-x64","h":"06ja3cij4kdvqla6xxqj2mvz3s1x81il9bawqi575axzd0sdsjqm"},
 {"v":"1.70.1","e":"^1.82.0","p":"linux-arm64","h":"1l93wywdz1wqwh4vmgkyr7ay1pjz3647290vrv4gp4k6i2gfw2sr"},
@@ -5343,6 +5348,7 @@
 {"v":"0.0.1","e":"^1.31.0","h":"0vwb0mkbccc80fr8kllwr7821xlvi03713bnyys7v84vrf336pwk"}
 ],
 "kalman33cj.codejinn-ai":[
+{"v":"0.0.94","e":"^1.110.0","h":"012m0r4lj691b2grx0c83kmm3injxcc7dxvkx9l3n200mc648687"},
 {"v":"0.0.93","e":"^1.110.0","h":"1csm9gl3hmj4af1nxypkhqnk2d4mbxilvkjpkkcp7xq3ah5zn7fp"},
 {"v":"0.0.92","e":"^1.110.0","h":"0kq86s9ackb0hwy2756x8pnhk6npy8jajzrrzh159ccarsrbzh7i"},
 {"v":"0.0.91","e":"^1.110.0","h":"06avhlslfrrakw21gb1qs4pkqsxgcj7kbg24g2126z8x7imhyfdw"},
@@ -8095,6 +8101,7 @@
 {"v":"1.0.0","e":"^1.89.1","h":"0zn3qmj4zpf9h4wg8abnwcxy7gka02d4yihdhc6vzddcaq4jh8n4"}
 ],
 "pedro-bronsveld.anki-editor":[
+{"v":"1.0.11","e":"^1.74.0","h":"06a9q6f0w2ky5rcvmzy0l142g8n9ghr781gx32m3ay38skbfp0vv"},
 {"v":"1.0.10","e":"^1.74.0","h":"1n2bmm0djsw5msgmw5radxfciyyaqvs89kq8nv20nm78v2g66ggr"},
 {"v":"1.0.9","e":"^1.74.0","h":"0kcazc0qxz22b1wr89ijayrx7930g26z21098274b452s6wr97fp"},
 {"v":"1.0.8","e":"^1.74.0","h":"0amnzzlyqv9hpb5l5wz3p662pbx6gcwn4c97cif88z6fw3s1wv1m"},
@@ -9284,6 +9291,16 @@
 ],
 "shiva-dev.coder-timer":[
 {"v":"1.0.0","e":"^1.74.0","h":"09r9w64l47a84h22mgil1v6n9c7zmknphk1bh8d8zva8grxp89dj"}
+],
+"shivnarensrinivasan.vscode-ado-workbench":[
+{"v":"0.3.2","e":"^1.97.0","h":"05l38brdhh6kakriw8rmkpgiv1vmzgnxxwwybrjnnhz2cbszksna"},
+{"v":"0.3.1","e":"^1.97.0","h":"1ba9vzcf3l4rmax36441zy2rbxwk453s48602jq70bs2s2nhr576"},
+{"v":"0.3.0","e":"^1.97.0","h":"1d2x1daqyrb3rx7c1114wpvdmggwvdnd0dn0ik9zhkcbr78xz686"},
+{"v":"0.2.0","e":"^1.97.0","h":"0qjhzypqsrrm5vcb9dd8ip7kz245dnvy8vhbv2rbibmy9yxjyxx2"},
+{"v":"0.1.3","e":"^1.97.0","h":"1lcc1r8ay9ssjc3yl3yf62y9d2077jjxmmqdyayvik4z1lhzql1j"},
+{"v":"0.1.2","e":"^1.97.0","h":"00r9cq0z1s8j4wfjx505ggcx2haschxkq0vn722ikgfx3n8b9y24"},
+{"v":"0.1.1","e":"^1.97.0","h":"1qr7g9m1sdvg5spfhx2zwla0msxcf5l1x3llpwrsz7i832mg7ap6"},
+{"v":"0.1.0","e":"^1.97.0","h":"0ary0ic8qhgs1qfjlf7s2gcs7akgwp65i0iya30qsr8wh2glmx5n"}
 ],
 "shmuel-appleton.sql-developer-companion":[
 {"v":"1.1.2","e":"^1.85.0","h":"1n12h3c5b56lgwkiddj6chkxq4p5xfhw25rwnsxshhwi925wzfin"},
@@ -11249,6 +11266,9 @@
 {"v":"0.1.1","e":"^1.53.0","h":"0grkdng8qjh3pidd37dwhq9bq6spkg8vr2gvxd05di2kkmb7qgdi"},
 {"v":"0.1.0","e":"^1.53.0","h":"03mqbbjx2fcj2z4wc6pqm17287nkrgrm5819jak70cknxcb14zrn"}
 ],
+"wdx.vhdl-smart-diff":[
+{"v":"0.4.72","e":"^1.85.0","h":"0sbf0k13wvfc78dh8q74rhdabi3fvpw69byyz3sgj86w0wz46c8b"}
+],
 "weavehub.hacs-integration-preflight":[
 {"v":"0.2.0","e":"^1.85.0","h":"13pa8jbjvkd2md5q379jcc7s868qrrxaf8bxs4f6yibi07anq1mp"},
 {"v":"0.1.2","e":"^1.85.0","h":"0zrxbj06d1zl2c39qkvpl4vf3945z40hbp20mh7p0kzmnv4zk4kb"},
@@ -11961,6 +11981,7 @@
 {"v":"0.1.0","e":"^1.100.0","h":"0g1781pw9i0gzk1380b4d8a6ldfl41x2ywb7jx4z0wrnlbsgn0xg"}
 ],
 "zilvereyes.wow-addon-dev":[
+{"v":"0.6.0","e":"^1.127.0","h":"0anxbr27vvi5zyzaigfv1l7xvfyvcsigc9xv3sc1cfvs11wwk4qa"},
 {"v":"0.5.0","e":"^1.127.0","h":"1c1gi06bzd1s1x0mrd89jpbpdbrwq243hp69bjkqrhxf8r02ab38"},
 {"v":"0.4.0","e":"^1.127.0","h":"0ds95v2hx5jl7fc3l4fqsr66cw66in61a4l9hsa3dbiqcr24hq5j"},
 {"v":"0.3.1","e":"^1.127.0","h":"0pf1b5kj73m9zhqklvfwam4j62bald1zp1lds5ykxgnjz5qgd03x"},
