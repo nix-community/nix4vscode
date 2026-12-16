@@ -944,6 +944,7 @@
 {"v":"1.0.0","e":"^1.60.0","h":"12kjlvz74ir749501hi546q1bbb9lli1d62x81v1ivfz008zmd3w"}
 ],
 "an-dev.an-tfs-lens":[
+{"v":"1.2.1","e":"^1.75.0","h":"1jk7j3ddv08vngm8bby04yzgxjfz8jw08k5xg2fmgszih0cfd3mz"},
 {"v":"1.2.0","e":"^1.75.0","h":"18i1b1y005z953ks6dqzws13hrpxsvkc5hv5rxlsrfkqqcig4rax"},
 {"v":"1.1.0","e":"^1.75.0","h":"0i3nqxjxbbhpyzjq8z19i9gs9bvkk7hf84871l85f9m92zlfqfqy"},
 {"v":"1.0.1","e":"^1.75.0","h":"1r72gs75a9vf9rbncjnzwmqnpa707jdkqmgirfrsss66g0362j5k"},
@@ -5776,6 +5777,8 @@
 {"v":"0.20.0","e":"^1.105.0","h":"13fgl42rh7h0p9yd7i4zhqafmy5088acakwl60vvhmn8hzl9500b"}
 ],
 "miabi-io.miabi":[
+{"v":"0.1.5","e":"^1.90.0","h":"0bwfk3bp839m7wilrl9qg33d5mppmar880l87k3zm7ai397smiwc"},
+{"v":"0.1.4","e":"^1.90.0","h":"1dvking6gapj437x58y8avi88v3mrhrjlyza4ipnkrjzzh20jrs1"},
 {"v":"0.1.3","e":"^1.90.0","h":"0appxkl9pqvjzrhvzdbp5ci29manb37rypcrfknzbbyvjdi2j4nh"},
 {"v":"0.1.2","e":"^1.90.0","h":"0qy4cgh566146bwnigqh67rw4qf1wws37yfn90a62ybx1rfj24jm"},
 {"v":"0.1.1","e":"^1.90.0","h":"1gf67am7x4bcmk2c4gkh1qqziqsfyixgfrjj59y4rd4bmrbbg8fy"},
@@ -9769,6 +9772,10 @@
 {"v":"0.1.0","e":"^1.80.0","h":"0hwz7zshf2xv9hl348n7g9izr3jjl1ckzyj0095ivk5k9m2ckf22"}
 ],
 "nexosqlstudio.nexo-sql-studio":[
+{"v":"2.6.9","e":"^1.120.0","p":"darwin-arm64","h":"0rb0pb02p5kg5rbbfw44y57lfrz6abr22wsvh253w8qg6x694vdd"},
+{"v":"2.6.9","e":"^1.120.0","p":"darwin-x64","h":"0zwk0gxm8j16pv2l785ic78s0vr9pfh0jz432wlzavcs3m48i4f8"},
+{"v":"2.6.9","e":"^1.120.0","p":"linux-arm64","h":"053nqp68w8lap327m30wrjli7iadf40fyqc6xx877aia73m7k2v6"},
+{"v":"2.6.9","e":"^1.120.0","p":"linux-x64","h":"05avd86h5z857c32wccb2spwmbmr5fb4dd96j3idxldyzqi5bsrk"},
 {"v":"2.6.8","e":"^1.120.0","p":"darwin-arm64","h":"03yv0k9ag2xcng379rqysvx010j0ckjqcfjk5iphc3d1lcgi8vv5"},
 {"v":"2.6.8","e":"^1.120.0","p":"darwin-x64","h":"08yq8n1p682ixqqnjaprfz3n64grnq04pzsvb5a3bn9lfh8hhkin"},
 {"v":"2.6.8","e":"^1.120.0","p":"linux-arm64","h":"1zbcrhfhfba7h8rjyipj9a216l6mwx9hj6xynjvkqil2m7gcq83j"},
@@ -12127,6 +12134,7 @@
 {"v":"1.0.0","e":">=1.84.2","h":"01262k8jip6hzyksv0k8qwck9v8zq9mzf32igsqa17vv35b0qs2i"}
 ],
 "salesforce.salesforcedx-vscode-apex-debugger":[
+{"v":"68.21.7","e":"^1.129.0","h":"13mdapjqs345pmgsj0qvyrm36n96q8fnyl11dsizxavvvqjpbra3","r":true},
 {"v":"68.19.8","e":"^1.129.0","h":"00l5iq2klav473h8pp13300p2c5zrlypackqcf7sqgrjjlfcrzsm","r":true},
 {"v":"68.18.1","e":"^1.129.0","h":"13y0pwiqsnq2a79h0b8y5k974a74svqgl1fmf519xnl0jilwymv8"},
 {"v":"68.17.7","e":"^1.129.0","h":"1iha54pi13w7sfpdwb55inkif7787j85xs5z5pvdkvihgvlqxyzp","r":true},
@@ -12139,6 +12147,7 @@
 {"v":"68.11.7","e":"^1.129.0","h":"1wllnvk9ri0lm4gl63fnlv3ly1nx58jhrpl8rksvlkrkydnqv94n","r":true},
 {"v":"68.11.5","e":"^1.129.0","h":"1rzsjgbiih4vd06vw0a96mjq6g6p441kssbfhj0qbb7lcapnz08q","r":true},
 {"v":"68.10.0","e":"^1.129.0","h":"1sfbxmahm46ys9ymbdp9pc0zf4p94h3f6a8vmr4xjcm0j4h9nzxq"},
+{"v":"68.9.14","e":"^1.90.0","h":"0y4a9n9l5hd91v2l4gdx874pwgfys9i2q093azpj2fx56hh6kry9","r":true},
 {"v":"68.9.7","e":"^1.90.0","h":"0jq3388jqgi6i46al0pn0yj1sn603m1nz6d6psvnhi3s2yb408pq","r":true},
 {"v":"68.9.6","e":"^1.129.0","h":"1dzyzycvqpfs6224x5c5fs4dv3jn9814f72s0l9rxm3h2hcy5wf5","r":true},
 {"v":"68.8.0","e":"^1.129.0","h":"0nwpg0cjicz4klsdjzic0a51k2a904p9kmlrmhyhcibciaq611p7"},
@@ -13213,6 +13222,9 @@
 ],
 "techsyndicate.vscode-dms":[
 {"v":"0.9.0","e":"^1.51.0","h":"1g2q7rr13dxlwdmxfjj5g3flljjcalazi7crzkrchwdxxdnhf7fx"}
+],
+"techwrittech.dockernel-vscode":[
+{"v":"0.1.0","e":"^1.85.0","h":"0sz77bq602ppyyf3w9srpmhsjxl16p9ay30ljw2ng1yyshjffsdd"}
 ],
 "teerasej.nextflow-ionic-angular-pack":[
 {"v":"0.0.1","e":"^1.33.0","h":"1x17vzkb1dwk5zczcpm9rii7bbhv1s8v8fa0fn617ilarwz2bxfp"}

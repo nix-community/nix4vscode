@@ -761,6 +761,10 @@
 {"v":"0.0.1","e":"^1.48.0","h":"050ivx0r0gi7xrmzdxaa5vq6agf48xc0vip0fnqr2wzq1jjqx7a8"}
 ],
 "atlarix.atlarix":[
+{"v":"15.30.0","e":"^1.90.0","p":"darwin-arm64","h":"0zxk2dnzfxc9g1x68w8rmwim5ar1b9ig095nzjxpyhjzh9lxxiyb"},
+{"v":"15.30.0","e":"^1.90.0","p":"darwin-x64","h":"0pdpysvx5rp4qwm0b4w8mng9pwrzhch9p3ihgy9id4as5k9jha8m"},
+{"v":"15.30.0","e":"^1.90.0","p":"linux-arm64","h":"08aabgylyxd4cvqsddwcpbzav8xn7xz0ipdcqjgq2cp8ndd79lvq"},
+{"v":"15.30.0","e":"^1.90.0","p":"linux-x64","h":"0avxvkg315s221x29pskknwbhk5pi6qw6f5qh8jdligd231w8kan"},
 {"v":"15.29.4","e":"^1.90.0","p":"darwin-arm64","h":"1hh65254w2jr7rpg6fw3rkc2grr6bnxpcyl1aydjjgh1lhwjniq2"},
 {"v":"15.29.4","e":"^1.90.0","p":"darwin-x64","h":"0i546p6g6ijl5ay63grk1gck6skhggry8wgpifxvh81mk63f8s4a"},
 {"v":"15.29.4","e":"^1.90.0","p":"linux-arm64","h":"0130r993qhxabc1i78c1ilkjbx9mp5wq3xv0qfns25lhfkgwjpc4"},
@@ -6491,6 +6495,9 @@
 {"v":"0.1.7","e":"^1.126.0","p":"linux-x64","h":"168fig90nw43sp2jqa5rnlvmbn7nlhzj3jgw8288jh06fjnpbphi"},
 {"v":"0.0.1","e":"^1.100.0","h":"1yibgblaxgigg6x5ig6dwlzqgjhqhmcl4pfznd1ddvl52601ql51"}
 ],
+"kennethceyer.up-lang":[
+{"v":"0.2.0","e":"^1.80.0","h":"0ilq7mahiywsyfr06lk790y9pz54820fy3i7vsvjf7d0xdy795fp"}
+],
 "khanghua.sqltools-dynamodb-driver":[
 {"v":"0.2.0","e":"^1.63.0","h":"1q29d635bh734lrgiqfflmxzlm61rms9vgngy90xd93p1vyl4q18"},
 {"v":"0.1.10","e":"^1.63.0","h":"0qw5m75j7cfmmh9156x3jnldsbcirw1ihxsh0jmyxjgp4dsr2qzs","r":true},
@@ -6962,6 +6969,7 @@
 {"v":"0.0.1","e":"^1.102.0","h":"1xrcbr8kld0iqliap2h0qq3ps7magl9sk9vk73i16rgpqyk6minj"}
 ],
 "lukelowery.gridkit-studio":[
+{"v":"0.10.0","e":"^1.141.0","h":"1sim2ay7rlfk7dg2gvfzgvjsky9b7m8was4rl93l3q2c0x5l17ys"},
 {"v":"0.9.1","e":"^1.141.0","h":"0h1m6gdrmww8rlxykzwwdfcrsfnxd0m18c1nxnp5f8jqd5cbcbfk"},
 {"v":"0.9.0","e":"^1.141.0","h":"02b44vis4g3nfsh7lw6aclklpjwhb7axyis2j6va6s2qkxh5chin"},
 {"v":"0.8.0","e":"^1.141.0","h":"0fvra1yif5fajq0i4vq1s9hklkh513vrxpycq0l0wryp58c7z7rm"},
@@ -8118,6 +8126,9 @@
 {"v":"1.0.0","e":"^1.125.0","h":"1bh99krk5yfgqhdhjcnq0943pys3pr5lggdbphiwq60iic16qbic"}
 ],
 "np3.shiftover":[
+{"v":"0.7.0","e":"^1.90.0","h":"0nj8wrxkd7gyw326m2zsiqq4n6yfwnbvn6qv38m2y2j5p3p3h15h"},
+{"v":"0.6.1","e":"^1.90.0","h":"00xwbdmp89ai2xw7yvbl73a4bd3vjxyf704rdvjx5cib76576zs9"},
+{"v":"0.6.0","e":"^1.90.0","h":"1nl9wr771bs5yjjwlwqlgc00mxzl8w3k85b10snbic9pf8fmrfp9"},
 {"v":"0.5.2","e":"^1.90.0","h":"1ww1m237i2a1kpyykpdgsr32qvviqw8wq7v27hhspzizmygk3h3l"},
 {"v":"0.5.1","e":"^1.90.0","h":"1w396bn0iqznam7jk2f0jfvlwdxqg4z2nrs2y2sxnwsrjq6hz763"},
 {"v":"0.5.0","e":"^1.90.0","h":"0bv04k4kq06hxk4294b4x1rmfdfjagwaz3spla37lfhy0x84l82f"}
@@ -8683,6 +8694,7 @@
 {"v":"0.4.0","e":"^1.56.0","h":"0h6ajvzlgcfbdqgd372cyfzkcx7935dwqmi3i62wzixsbcdsh11k"}
 ],
 "playree.markdown-design-doc-viewer":[
+{"v":"1.6.3","e":"^1.100.0","h":"058nbcma7b2l38w4dgkyx23mqzaz1vbj7yc4wd4hgj4aaf4xxw9v"},
 {"v":"1.6.2","e":"^1.100.0","h":"1sap1iwrzg2g5mzr1c7djapkw1948kyg3jc4x7pnmfbiwfwr3c77"},
 {"v":"1.6.1","e":"^1.100.0","h":"1a6l06y2pqasdmlrrmk5zadvha9sb163h5mgns4hvhmi1ik0qqp3"},
 {"v":"1.6.0","e":"^1.100.0","h":"1p92kzg7hwp5hr4a9nina7sikj28ksirk5pm5xp2xbinjy2cjs6s"},
@@ -9078,6 +9090,7 @@
 {"v":"0.0.1","e":"^1.60.0","h":"1d61p7yffqqfirh5r2lfk3zdd6zzk0f8faz4yss68mhvsxbjy6ng"}
 ],
 "remcohaszing.schemastore":[
+{"v":"1.0.380","e":"^1.67.0","h":"0sskrjcilzqig89csq1b53cdszr407a7p6r3mrpv3s37422xq83n"},
 {"v":"1.0.379","e":"^1.67.0","h":"0if2cvwv216szi8dbxd67rc1gb8hx05prqqmk2mrcr86hxdih75l"},
 {"v":"1.0.378","e":"^1.67.0","h":"1rh1b110242875xgd2s7yaqgv6331dcid42ksshc3gfv5raj9pfq"},
 {"v":"1.0.377","e":"^1.67.0","h":"001lgfwkn3kyg9377fk7fm69ky3glbapjyrnd1sqdq0qc2gvs42h"},
@@ -12050,6 +12063,7 @@
 {"v":"0.0.1","e":"^1.67.0","h":"05psnb29xnr4wv7dgfzx95hkw39rs2ainj7vih0gxwp124755r81"}
 ],
 "zovo.skill-shelf":[
+{"v":"0.4.8","e":"^1.90.0","h":"1ahaacwdvmc6ryh395vjyzmpav1mp9vqhavwka0zvs3b7iv8wjbz"},
 {"v":"0.4.7","e":"^1.90.0","h":"0kjy9ybwkccr3kibfspwvk6pkwiq0329hlc7yzjwl3y3s5aha4zr"},
 {"v":"0.4.6","e":"^1.90.0","h":"1rb10ag2n9xvn3fw61zizx4db9kvvag8qw31j5dr0zj1lca1l8x0"},
 {"v":"0.4.5","e":"^1.90.0","h":"132ni3dkdj3hw20csk3xjckk3kzj0sanrcg9lidss00c3c7w471c"},
