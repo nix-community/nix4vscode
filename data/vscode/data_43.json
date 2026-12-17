@@ -309,6 +309,8 @@
 {"v":"0.1.0","e":"^1.85.0","h":"1228gw2wcfq47w022rfggr6ax0c3b9b8ra1m61s8vbksfk3vj431"}
 ],
 "alexmultiagent.quota-deck":[
+{"v":"0.4.32","e":"^1.101.0","h":"0scq9fdzwck5baif7kxicllc89k6lr3r3i8m1nj50q6xkmnhlw7x"},
+{"v":"0.4.31","e":"^1.101.0","h":"0cgq7vhxsrjdkww4mwm71m7qrhrmm5x6g10gkkxdmgd0psn7g98w"},
 {"v":"0.4.30","e":"^1.101.0","h":"1ybls3fsa8x4fcmjnyjbi8ka8hx975nigbc9rfxl9ivf33kwb222"},
 {"v":"0.4.29","e":"^1.101.0","h":"0ak4nh682mqali3zdy9hpl06rgjk76wabj9a8y7rj5cqwlvpc3ps"},
 {"v":"0.4.28","e":"^1.101.0","h":"0fz6l9d6cm3k6svgsiz0q91rlhl6cn5avy00263gz5avx1s2fnza"},
@@ -1075,6 +1077,7 @@
 {"v":"0.0.8","e":"^1.85.0","h":"19c87rniwhr5yr2l7pcn07qif0j6blhna12wjbmzrywm8kx140c8"}
 ],
 "boyaochen.openfoam-dict-intellisense":[
+{"v":"1.1.15","e":"^1.80.0","h":"0w65cby2c7f7hpl9vr1anmb1gqzc12126ni3wbwz33w7w8jhz4cv"},
 {"v":"1.1.14","e":"^1.80.0","h":"1vh99gyxm1f8kp9f3cjxizxa0wl7rcnfbn9a1426pbvn98aysb8f"},
 {"v":"1.1.13","e":"^1.80.0","h":"17ghwfrzjh1qicfsk40zfy4s160wy7hwqagm33ys4cc05kqq3qvw"},
 {"v":"1.1.12","e":"^1.80.0","h":"0khzjishcwnqkc1agwdbd0ls1cn7551pk73ab7f20j50fawpzb1h"},
@@ -1772,6 +1775,10 @@
 {"v":"0.0.4","e":"^1.63.0","h":"0ngx3a8xy0jw22lrqlhzls5bn026zd3wjq146k11dhkyk0x1k2ch"},
 {"v":"0.0.3","e":"^1.63.0","h":"1fi44wslaqd5h9f9jjgrzg7igwl7piibvknmhw8yvz7d3y9nrz7x"},
 {"v":"0.0.2","e":"^1.30.0","h":"0qq8m1cfnhxx5ydk7hkp0rc0ry844jj1zhqss8554j230aqfnpx9"}
+],
+"cryalp.cryjsp":[
+{"v":"1.0.1","e":"^1.102.0","h":"04jbmch8pml3ry321xbgv5pdlc8rsfnpwns5gccnzjjif06xam48"},
+{"v":"1.0.0","e":"^1.102.0","h":"0k9r7f20krdm9z8d7f76ml5fl3ryz6z8r3zlyi016dr9xfnzq6bv"}
 ],
 "cryptninjaswap.cryptoninja-color-picker":[
 {"v":"1.0.2","e":"^1.85.0","h":"18vzlngfkc6mzcvhvdagj6zfgczy8khz3myiyd7nnjp3m4bwwpvh"},
@@ -3196,6 +3203,19 @@
 {"v":"1.0.0","e":"^1.74.0","h":"04xmsbmg6alkrq1sil6li1jibns7qn0dsc4rd2nsmkn4w5xfpkf7"}
 ],
 "github.copilot-evals":[
+{"v":"0.31.137","e":"^1.138.0","h":"0306aq6n2qzq1c9mpsamvbj0yj8177ahrbskgnpa8rkw3fz0n18l","r":true},
+{"v":"0.31.136","e":"^1.138.0","h":"05h8phpmmv8d1gkm6cm8lacgj733kzlq04zkn5y96cily7nswl16","r":true},
+{"v":"0.31.135","e":"^1.138.0","h":"16fv4vqsr9mya2rmx86nnbdqix61n70ki6nz4665zvcb8j59z078","r":true},
+{"v":"0.31.134","e":"^1.138.0","h":"17i6ws02jyn89wdc22vs2yycdsa63cc1s65gcq54lvy8kkgzb6gg","r":true},
+{"v":"0.31.133","e":"^1.138.0","h":"05mkxyja1jf56y8c818xsgpcidqicplpd4fyw7w278hl0ypg3zir","r":true},
+{"v":"0.31.132","e":"^1.138.0","h":"0xhf0irij6bhx8n3mb1ks4c71d54cab9zndal5iwkh8nc98xvpq5","r":true},
+{"v":"0.31.131","e":"^1.138.0","h":"0q1dya9n4sryp57b4rbrpvn97dpf73s268snzjsvnbcgqxlhqgz3","r":true},
+{"v":"0.31.130","e":"^1.138.0","h":"0plh54jiyclpbdq12nv3nl13xkmfzradwa117lfyxjn3824j60hx","r":true},
+{"v":"0.31.129","e":"^1.138.0","h":"0hq4zrbscq2hz65lmic3a2pd6wgxdi787x0xxbazdi6gdn7iz3jm","r":true},
+{"v":"0.31.128","e":"^1.138.0","h":"1nzf1217kw3yh6h9z5fgx6g4p9sddqlbdaag7nms9rxag0h9rvyw","r":true},
+{"v":"0.31.127","e":"^1.138.0","h":"1r03p53l88f9dj95nn9drw84rf99dmrddqipnc7232p70x33bpzp","r":true},
+{"v":"0.31.126","e":"^1.138.0","h":"1xpdgj3qwqkqyq3mmmxdbj5b0rdgl7lbpwm6ficsph10lg5ai5pz","r":true},
+{"v":"0.31.125","e":"^1.138.0","h":"1q3b1zi3n6fz4nsigcpi5azg4chh99ls8w06f99swi177g4qdwl4","r":true},
 {"v":"0.31.124","e":"^1.138.0","h":"1camh8cmk1mfsnhw55nsl3sp4rsy611qgv9hqa1k4fzal6iskcgr","r":true},
 {"v":"0.31.123","e":"^1.138.0","h":"0m6hswi00ijnwsxz1y9bw53xh51y75gi2iahsvg55k3zzcn4xqn3","r":true},
 {"v":"0.31.122","e":"^1.138.0","h":"13hsmhxzmwm3k34fj7965v0pb7296f4c4py3la9dw6p4fzl1vhh4","r":true},
@@ -5123,6 +5143,7 @@
 {"v":"1.0.0","e":"^1.101.0","h":"0j0i8hf20cfjcv4y5g3ghpzsvsrrxvkhhrdnjk8hyh9yqaq8a0gg"}
 ],
 "komalang.koma":[
+{"v":"0.2.1","e":"^1.146.0","h":"1xj8ww0f88962q66iy96xnnvaxyys1x730d4569yyyy7yv2xgwyd"},
 {"v":"0.2.0","e":"^1.146.0","h":"019dwia5z1ml2sffa591lf9bv6dl61kiqnhxymybizd87ppy8yvl"},
 {"v":"0.1.6","e":"^1.146.0","h":"07bxzg2v0nm9c82b0pk728243sa0k030kn6sj2capxqp843bnxxh"},
 {"v":"0.1.5","e":"^1.146.0","h":"1n5lg9zqdvpri9zcj2y9h1csbk7aqgml8sjizz1wy10ha3ggnwla"},
@@ -7929,6 +7950,9 @@
 "prodm279dvt.sulsonarlint-vscodem279proddvt":[
 {"v":"5.6.0","e":"^1.99.3","h":"12m5mdqx8nv7c1cb7zq6lz5d4wa7bhm24ga64ifrn6wwg91sk45x"}
 ],
+"prodm283dvtweek3.vscode-m283w3":[
+{"v":"2025.3.32","e":"^1.98.0","h":"0ygsf6474mdd6d1dsfbk4z0fq9nj9bd0ny2vcf0chq400zpw9d95","r":true}
+],
 "prrratham.notes-coloriser":[
 {"v":"0.0.2","e":"^1.85.0","h":"1dhwbfdhi3xz70q7lnvjdqzg3p6gi1yv2009g4lc9g205x2pmvpp"}
 ],
@@ -8632,6 +8656,7 @@
 ],
 "salesforce.salesforcedx-vscode-core":[
 {"v":"68.21.7","e":"^1.129.0","h":"1s7h6kldh282b51i3jb3qdz73lqa8a1i381g9lim98ngwkqw7157","r":true},
+{"v":"68.20.0","e":"^1.129.0","h":"0kfrj7drd7lalca316mn001jhhqi7165am6y89gzkrwiwl0sgpcs"},
 {"v":"68.19.8","e":"^1.129.0","h":"0fbg0wxidf5pwjj4jf2sf6ncbk9zkvndhnr1kd1nzsahdh60bs27","r":true},
 {"v":"68.18.1","e":"^1.129.0","h":"1vzq04jlic22bnx405lq0x8xvg741d6rr723p5mjfhlpyj6xk6x3"},
 {"v":"68.17.7","e":"^1.129.0","h":"1q5ri4k9la30kg3p194fglwkifsvz6pjvfnaj002qpp59ajz044w","r":true},
@@ -10211,6 +10236,7 @@
 {"v":"0.1.0","e":"^1.57.0","h":"0v0k71sqnac4yydbfajjs1jkzxa2dlvhxn2zzankfzfc3m1ymcn4"}
 ],
 "swarmcraft.swarmcraft-vscode-extension":[
+{"v":"0.15.3","e":"^1.100.0","h":"083p1rwvq5bqmydgn76cggv01rvawpy91axdmz45mq0z7jqfg4cn"},
 {"v":"0.15.2","e":"^1.100.0","h":"0n5q4ac231qja5dnna343yfzxv9sr17ndihzd6dry433agnh0npr"},
 {"v":"0.14.2","e":"^1.100.0","h":"002ysaj420lisd6cppw4k943n7j3jqgl4i7qpbqi0dp5yk3qa5cy"},
 {"v":"0.14.1","e":"^1.100.0","h":"1l9q907pzda3j62yyahllbz15bmr5l3qv0v4hnf2pj0yccidl8xx"},
@@ -11187,6 +11213,8 @@
 {"v":"0.1.0","e":"^1.96.0","h":"1jh676ph0mn92vh5jr69w2iz8vfs0r3mn2xliddss4b72jcp12nk"}
 ],
 "velalang.vela-official-developer-tools":[
+{"v":"2.1.2","e":"^1.85.0","h":"0xnwmg2q18xzv1xk5sjz5rdkfdajr3yqzsycf1swdq5rhm63rgs5"},
+{"v":"2.1.1","e":"^1.85.0","h":"0kkpz3f1jw8w6nm0sas2vwc9jjnl6haafcp7z5vf1dgrpk7sdq86"},
 {"v":"2.0.1","e":"^1.85.0","h":"1ys02di718bc1nbi0z72b14xnklh66vqjyzxvc3jclq5ix5w3zfh"},
 {"v":"2.0.0","e":"^1.85.0","h":"1hbr21nrsbx3v6jpa7pnzdxj9l9p294j4jykczghnd92jk5qs5ak"},
 {"v":"1.0.1","e":"^1.85.0","h":"15gvcvv30sxxbwnysb4ckdhgphi1wvh240idcb5nqd671qz4hw7p"},
@@ -11852,6 +11880,7 @@
 {"v":"1.1.0","e":"^1.101.0","h":"1bq8vnsimlry4yc1g1jd7kbyp33bfbfnjrlhbhi5gdg7cx9m3izd"}
 ],
 "yeyaansh.permmover":[
+{"v":"1.1.0","e":"^1.85.0","h":"01g2hf1pvhvcjhckhhx9q6ikh96bzfp2bb8ylliy5m7lgdy3vx1m"},
 {"v":"1.0.0","e":"^1.85.0","h":"0518p6j10xf7h0wp5mwfk0q5yxxr7s5daykl269rzb8nfm2iwqhz"}
 ],
 "yiyangxu.better-oj":[
