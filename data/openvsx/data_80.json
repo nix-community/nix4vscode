@@ -268,6 +268,9 @@
 {"v":"0.1.2","e":"^1.85.0","h":"163hzf7pq1g676vc7r6scd6mynf926iz3wmvdqjxidpsf46kyybz"}
 ],
 "arm.cmsis-developer-assistant":[
+{"v":"2.10.0","e":"^1.109.0","p":"darwin-arm64","h":"149hn0fp9pi541wmzqfxl7srzwbi4x2g9p9r4igpj6c26hm2dwla"},
+{"v":"2.10.0","e":"^1.109.0","p":"linux-arm64","h":"08dj97zkmci7sbz1cjndvpdmvrq143sj7s7gnbxbsxyvdxwzh59d"},
+{"v":"2.10.0","e":"^1.109.0","p":"linux-x64","h":"1pil3warc567i9vs8w9p44clsx3lhg9bp52xrmbs53f4n9mv2ad6"},
 {"v":"2.8.0","e":"^1.109.0","p":"darwin-arm64","h":"1l266x7vxq6ni4kxjbhgi6c04229inm3bn9d465bacaqh5lgl8cf"},
 {"v":"2.8.0","e":"^1.109.0","p":"linux-arm64","h":"14sdgvw1xf09986n9hyiyb2y323l6n36y5fmsbnsayqcwnc4ycm0"},
 {"v":"2.8.0","e":"^1.109.0","p":"linux-x64","h":"0dq1fpgh3n8z9q32cvdavg5qka83pynkf6cqh3l16agxx1990znj"},
@@ -770,6 +773,7 @@
 {"v":"0.2.2","e":"^1.97.0","h":"1hlls0zgf2ka0sqw3nqzl79g5y8f7nfmzm07h4vrxz4ldxzzh6g9"}
 ],
 "gollmann.branch-list-gollmann":[
+{"v":"1.0.1","e":"^1.60.0","h":"1bfaglbcil4vjc32rg7d5r507bwqrjlw8a446n0has6231ncnp93"},
 {"v":"1.0.0","e":"^1.60.0","h":"1h6p1v6nj3rbdl13ah7xz3bqdxpcfjjywvwqnli77y5dmwcjxpsz"},
 {"v":"0.0.14","e":"^1.60.0","h":"1qr6pwv7n6c9p45hlh3898nqcawvn6dy0n3av866zqwcnk67x5g9"},
 {"v":"0.0.13","e":"^1.60.0","h":"0qgk6cj2v4sb5nqmqpnddif2xmy5000fv1qmwq39knawh2q5hj5a"},
@@ -1229,6 +1233,14 @@
 {"v":"0.3.0","e":"^1.15.0","h":"1160p5c7bhhvqbxjv6gddydrxdf6cvzd78iiv1lwqjsfl54xkpfx"}
 ],
 "mathieugun.cursor-team-plugins":[
+{"v":"1.1.0","e":"^1.85.0","h":"1mwrczjm5ryjmwnwgszvv8jkh4jfbp111l8fdgy4jz8lrknj7n1p"},
+{"v":"1.0.20","e":"^1.85.0","h":"1kjpkxmcp55ni4y1lx8a9d0kpidy9rgld2rcmb7am6yvxn86hq94"},
+{"v":"1.0.19","e":"^1.85.0","h":"0vkz9idqm3am0r5ff7hfzyx8hmh5ijq7n797ajn7dbfw8d6iliz3"},
+{"v":"1.0.18","e":"^1.85.0","h":"1nv3440sfd8y73p6qarq0mlsr41jjjllbizyqqxv9b76wc1lkplp"},
+{"v":"1.0.16","e":"^1.85.0","h":"1b5n48ggwsxkjf8g3qxcj5psysf0f1gvpjb725dzym495nz6090j"},
+{"v":"1.0.15","e":"^1.85.0","h":"13pfnr1n4v623gyiy273hy2jbk646nyr3vlsi6xqsflplxg9hn9q"},
+{"v":"1.0.14","e":"^1.85.0","h":"16h30dzg5pjqxcqy7jvhm9qdcjvjmj4dvghmds77ndwrhdi9qrlv"},
+{"v":"1.0.13","e":"^1.85.0","h":"1363kw3fadk4ziwhjq95m15dbpq2nbbc10w3hgz272wfyism5y6a"},
 {"v":"1.0.12","e":"^1.85.0","h":"1860is11ijlx3whnwj8zb4n528s63cvyv75gbvqpb08b1rpzpv95"},
 {"v":"1.0.10","e":"^1.85.0","h":"1457v7rnfd9vqzwklmk4m555jpqxmfwlxi890nx30h8yv4f1nvb5"},
 {"v":"1.0.6","e":"^1.85.0","h":"1pf3qhnivwinl9jndwrykbj0mnwb7lql8wcykajkmcfd7mamx62n"},
@@ -1670,6 +1682,8 @@
 {"v":"0.6.1","e":"^1.74.0","h":"0nw2sh0w53fmiksnnisg9yfw4ma1fjhy7p470b04g58r09cn5d03"}
 ],
 "puzaricloud.sftp-upload-on-save":[
+{"v":"1.1.1","e":"^1.90.0","h":"1wlfy843l2xi0q2f92y3c8xz57p3dniy6b9l1h6hkl9f4iyz8z6j"},
+{"v":"1.1.0","e":"^1.90.0","h":"08cib8wzldblwmnbppsn7qbz6y61vgfnv0y1xvx38zli3j2dqfg7"},
 {"v":"1.0.1","e":"^1.90.0","h":"1xrc4lk504gdxv8n0nk7pzmlz25lb58vhwfhl1sl1zwblla5p5a5"},
 {"v":"1.0.0","e":"^1.90.0","h":"01b5bbx27iq8ra2hs0ccs41h5ifv298hlqy67yhd2ffqsr4z4aid"}
 ],
@@ -1878,6 +1892,8 @@
 {"v":"0.1.0","e":"^1.74.0","h":"1y9d68kp55ahgm7w33zacs1080cbasknp033cizy7kwchxypxvmw"}
 ],
 "streetsidesoftware.code-spell-checker-norwegian-bokmal":[
+{"v":"1.0.4","e":"^1.125.0","h":"1rhc1qqg2fvv2bk2jk322h52kf0f0azj477zhz9p96p5krrsbch1"},
+{"v":"1.0.3","e":"^1.125.0","h":"17ib0wcbmmzxmsw3hikginzs5a2p0pn96y6mv4psm7fw8wa96spq"},
 {"v":"1.0.2","e":"^1.125.0","h":"0miw6yf0azf586q4b2133bw3msvj170qasdhm04rhs462hilaydc"},
 {"v":"1.0.1","e":"^1.125.0","h":"1zkpf1krqarkhhgq972la215s8xjwrq2j4m7s0s421pgcw5zri2r"},
 {"v":"1.0.0","e":"^1.125.0","h":"06dvidh8by46fs2ijfav5xsvx1ld4gpcbrg4bm1n48vcsk942xp9"},

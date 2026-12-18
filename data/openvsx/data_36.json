@@ -1341,6 +1341,7 @@
 {"v":"1.0.3","e":"^1.75.0","h":"09i7kpxs5gs9ysilkf5gkzcvh5mapzh03rk9ks50mgqi50yvgvg7"}
 ],
 "nicolasmota.langfuse-traces":[
+{"v":"0.5.2","e":"^1.96.2","h":"153lw21v4i05bgla70w21f017lk3fswp032nakhl6jfvk6m7xqas"},
 {"v":"0.5.1","e":"^1.96.2","h":"02z682ird6wxgrzb9hacjh99vb4akhk3a3dpb2lpjgi6sm5rkhwq"},
 {"v":"0.5.0","e":"^1.96.2","h":"0p92zr2fkhm36spi8hl9pq6wmg8fpkbpcmg3jgjzi0b5dpsg1w0i"},
 {"v":"0.4.0","e":"^1.96.2","h":"1aqyfh3yr7n20dwp5bcjh7nhdivnpqql7z6yk2xd7hmw50zl6zvm"},
@@ -1513,6 +1514,9 @@
 {"v":"1.0.1","e":"^1.74.0","h":"160qpccq7gmqpmf1b0cpyfq28r7iphnv6cvfbhqz27nasizrisfq"},
 {"v":"1.0.0","e":"^1.74.0","h":"1gqin9xskd736hin00lskd7m2800h8g9za3fw7qssq9z1rixdfxd"}
 ],
+"phantriviethoang.carbon-canary":[
+{"v":"1.2.9","e":"^1.105.0","h":"1zblyx1ry41zpimhs7zn92x44f3lyry64li0bq1rszr9w8vl2hy2"}
+],
 "polyhurt.ascii-art-previewer":[
 {"v":"0.1.0","e":"^1.66.0","h":"00f91sr2090kblrd289jlzqrqhvxmd1lpdc47z00wr6q0pm2h614"},
 {"v":"0.0.1","e":"^1.66.0","h":"0cbmqgnisgdwdz0vp1j8qizk9p3l1ixwcbnrgma918xylli7wkmf"}
@@ -1545,6 +1549,12 @@
 {"v":"0.0.1","e":"^1.82.0","h":"1vgin75v1nj5amhaj0a2azh5bz734xdas372y9nvz8m485798wvz"}
 ],
 "r-spring.wyarden-monitor-3d":[
+{"v":"1.2.1","e":"^1.88.0","h":"12kqaq7b0y90syf83rc8g4iagl4kaz18m3h2rlh1x17gz7m5sc5s"},
+{"v":"1.2.0","e":"^1.88.0","h":"1av2mh1ncw0xv1lqw4q38g7c6wl0pcx476d6a6kifzvmhmhph44f"},
+{"v":"1.1.5","e":"^1.88.0","h":"1467bdvz8y3vg28xbqan47wispj64bzh0a23f6m6pw0zi3mf5axq"},
+{"v":"1.1.3","e":"^1.88.0","h":"0qgfz25iqpnh717jrms93qdzv2903nva9783gm1w9h0zsff5376m"},
+{"v":"1.1.2","e":"^1.88.0","h":"1d0zan12mwgn71ffl72xzi18gmqapgfn4ldk7h4qmrxjsparwxx7"},
+{"v":"1.1.1","e":"^1.88.0","h":"1p44hx5hvs1lafi26sdbiaz4v871n7m0gz92yfwrnlmia1wx2fh9"},
 {"v":"1.1.0","e":"^1.88.0","h":"16lnam1yv7rx578y4s23891bp58asyfl7qs87dx5gqsrp8cglq3d"},
 {"v":"1.0.0","e":"^1.88.0","h":"1sa7q0imw9qmm0vyjmq3pb1d5v6bv6ni528f6zdh5ykbpfxg1ygb"},
 {"v":"0.6.10","e":"^1.88.0","h":"09mvzgv9rzkrfb4ynv4dvpjr4ppnzx38396hdp4pb1vf86xv2la1"},
@@ -1641,6 +1651,17 @@
 {"v":"1.0.1","e":"^1.90.0","h":"0z4q3xdzazk517146rwx49c36g2pbcgb5qsabj786v84mfbriir6"}
 ],
 "salesforce.salesforcedx-vscode":[
+{"v":"68.21.7","e":"^1.129.0","h":"0k5950wxq7nhqawrxmqmfl460b0c797p4fpn7cimivf155y20577","r":true},
+{"v":"68.20.0","e":"^1.129.0","h":"1lw1nm0k2i7cbvy2nv9bk7jyg5fx0kvqgq11xxgrn2q4ki8kyq9w"},
+{"v":"68.19.8","e":"^1.129.0","h":"1x32f42dbsrn64bd3qhlvsjjvr2gvy5s1yhkn8hkckwnx7jk5ydy","r":true},
+{"v":"68.18.1","e":"^1.129.0","h":"15vlv6flvfizrsxca1ynapscp3pcnb5f749kgpgjcwncm1xam1a5"},
+{"v":"68.17.7","e":"^1.129.0","h":"1kd41i750c59c5fvcnr42q2r6xay5dzknwsnbjjd2s49jrfkra94","r":true},
+{"v":"68.16.0","e":"^1.129.0","h":"0qd3jcpjrv325qx4glg05vab0s1q8zmbwp1nmlvw8a5mm8caic5w"},
+{"v":"68.15.7","e":"^1.129.0","h":"0nmvxcsrzhfpdgar2qaqva8cxjj3xsgidblkkak4pjnd9fw5dsfb","r":true},
+{"v":"68.14.1","e":"^1.129.0","h":"0hmj08m5l920xyvprhdp5k4qdramk0vlnn78ym85zvi537c65dab"},
+{"v":"68.13.8","e":"^1.129.0","h":"0110dczhda4awjkvlamj60dmj7j63ywh5w2r87v7i4yn1mvznyi6","r":true},
+{"v":"68.13.7","e":"^1.129.0","h":"17gf346sazkhhlaibk8l03ksdpi6vfspkmcr4n614k8y1w31061v","r":true},
+{"v":"68.12.0","e":"^1.129.0","h":"1x2lll8bv4yymdr88mc09h2dscjh3g6l6i5llmm1jj2jakq5pss1"},
 {"v":"68.11.7","e":"^1.129.0","h":"0la7ygdsh5vb7yg0kqyl7igsqpz9wiqnfr84gqfcwpkvkm3wqdj5","r":true},
 {"v":"68.10.0","e":"^1.129.0","h":"1f1rm2200il8g5sr1gcmldyc2c2iz3np6z53rp8iq0jb6sa4h203"},
 {"v":"68.9.6","e":"^1.129.0","h":"1g4n8xpiskvj5jcvqr81z6hwmxqwpqd69dqdnliqyxlsif43gs9f","r":true},
@@ -1928,6 +1949,12 @@
 {"v":"0.0.1","e":"^1.80.0","h":"1k0gfnnl33l7qgi5i4czzvrxa09ws5i889jl1bsmxb0yzn2xqf8d"}
 ],
 "tempr.tempr-chat":[
+{"v":"1.1.34","e":"^1.104.0","h":"1nvj67lz48krggddbix59p321jn36ylksv4wfv41w4y50zz90x2v"},
+{"v":"1.1.33","e":"^1.104.0","h":"019giz4722jw03aacsr0hh9ir6s5gvmwfd1dcn0ivi565pfdbb5j"},
+{"v":"1.1.32","e":"^1.104.0","h":"1zis2jkdz0rnn51354gr5k945q9f1i070miikqlv23ds00vq86m8"},
+{"v":"1.1.31","e":"^1.104.0","h":"1h02718apwl9qrqg6ljpnjkdw60jl8cxh58bvna1nqygi7phj0dw"},
+{"v":"1.1.30","e":"^1.104.0","h":"042grr2kh9dvcg7slsazmmhfnfdp3ikkrrg6ksdgrwkj119krqhw"},
+{"v":"1.1.29","e":"^1.104.0","h":"0kw3k0dc4l8gs3pjq1fimy45y43pvnnhlxlj8rh54485ik70yr8l"},
 {"v":"1.1.28","e":"^1.104.0","h":"0qawzv5d90mx9zycpwq77mzj38isggkz2gqgrgwqgh6rlgcmjgpm"},
 {"v":"1.1.27","e":"^1.104.0","h":"0ym1nihsfavlc81rzpy5yd4c9pqypbf1dw22pygg4p2qgpayxwf1"},
 {"v":"1.1.26","e":"^1.104.0","h":"1mymx35s4y5phndifb4j6rgwgpr6vr7rc9xzpsryicmdni52j504"},
@@ -1983,6 +2010,7 @@
 {"v":"0.0.417","e":"^1.93.0","h":"1iqk7pwvynigf8mi5v3w3plvdqv9fjna9296mvwf0aas2iyxfmpz"}
 ],
 "texra-ai.texra":[
+{"v":"1.1.4","e":"^1.125.0","h":"0kvb9bj7i0ph90rb4n5i9bagxs1amg6hc2kq5d4x74k7p289k2hq","r":true},
 {"v":"0.40.10","e":"^1.125.0","h":"0qm90bgk0nzb24azrp56y8r2jy5vnac3pysk3k12359qwm0p5wbs"},
 {"v":"0.40.9","e":"^1.125.0","h":"0i7vva4nbs3rmzmkmgmcm7arx3m27s8vd2cwarkzg51z3fcxrgbv"},
 {"v":"0.40.8","e":"^1.125.0","h":"1jq4x72q690z85jhg3vmqmq7xbc9rs7s13gdqm3krhjxcri2nicr"},
@@ -2945,6 +2973,7 @@
 {"v":"1.5.4","e":"^1.32.0","h":"1g3bcz22qsdx6iqi96r8a305narpyp6dn2hhadaf8iais73wf17r"}
 ],
 "zecro.http-desk":[
+{"v":"0.1.4","e":"^1.85.0","h":"0jqsb99mk56zxb5lq62y4f306spkdg8jsiyc971vqkycvb0irxx5"},
 {"v":"0.1.2","e":"^1.85.0","h":"1f41wah49i36hjhsd57c436fv6kzfrxmq310kady2fp4w5xar95v"}
 ],
 "zovo.zovo-1kw7-sdf-delay-inspector":[
@@ -3007,6 +3036,7 @@
 {"v":"0.1.0","e":"^1.75.0","h":"0cm3mnlrx8cqb371q1w790gcc4qh7zs3fi4l6mxij6iawhd8r3k2"}
 ],
 "zovo.zovo-srec-s19-viewer":[
+{"v":"0.1.3","e":"^1.75.0","h":"15vdgqsq99qy5jm8nczzjfr50i6l9pir31s39x47x30fd69vm9ws"},
 {"v":"0.1.2","e":"^1.75.0","h":"1fk3ysdgxw1v2vzddgxhgdyrnhh5rdyn16pw6v3qhs2hyk4y5lp5"},
 {"v":"0.1.1","e":"^1.75.0","h":"0s7hbfyqh528cql5z8l5lcfpy0s6k8a698mahx8dgl170fymmz7z"},
 {"v":"0.1.0","e":"^1.75.0","h":"1826n77qcy74rrk741zbb7m0b5scp6davkiqzhw92vbnf6a6z2l6"}
