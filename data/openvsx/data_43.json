@@ -446,6 +446,7 @@
 {"v":"0.0.2","e":"^1.82.0","h":"0jhbvzmclbnhybdy3i9amrc37bmlq0yxgii8nd0vx1jnjgyh3q3h"}
 ],
 "ericsson.specpressext":[
+{"v":"0.9.0","e":"^1.130.0","h":"1yr158kjdddcm8f750f8nq6j1ln3bwbhvgbl8h0x3hr16ask5wv4"},
 {"v":"0.8.1","e":"^1.80.0","h":"1arnzdzhh3wqnij78ra1i4qbhsi8195x5cq0v1v06riq9gc6ahnb"},
 {"v":"0.8.0","e":"^1.80.0","h":"1p728w1k92sn33clavahx1n4n9g9mw942ka8xq8rdr81ligz8kzv"},
 {"v":"0.7.13","e":"^1.80.0","h":"0vlypf18q3ppci12hpnrjnzbab1sjf7mc39hid3w71w7phihd7hj"},
@@ -1089,6 +1090,10 @@
 {"v":"1.1.0","e":"^1.95.0","h":"0q3jlbk2483rq1zjmds8iqk74ld10zpdiniays1ywvkdqvsaxb9y"},
 {"v":"1.0.2","e":"^1.95.0","h":"1s9423hzmgga0s95360sdk6i2lc1chk857zhymn19h4qb5zci9nl"}
 ],
+"lobo1111.canopy-ext":[
+{"v":"0.4.0","e":"^1.85.0","h":"1s3dfh9ypg1d77cy88zzhg7f60hkm4rz947p19dja92wg6l3qab0"},
+{"v":"0.3.0","e":"^1.85.0","h":"0zqdn3gkx6w92ksdm1l401a7hsxv2lrhm7wljzlpcz023rf4243b"}
+],
 "lpdfio.lpdf":[
 {"v":"0.40.0","e":"^1.95.0","h":"0pvs2bjai2w8rsgfjvfldfhrf93nrc5zx8jrsjsr4n0x9saxj5j7"},
 {"v":"0.39.1","e":"^1.95.0","h":"1psngf1y1klv68fvqq1zw6pswapnbadwxlfbwya5ajrqis70vg0d"},
@@ -1123,6 +1128,9 @@
 ],
 "marcuspmd.protect-my-env":[
 {"v":"0.1.4","e":"^1.75.0","h":"0bss7icjbdnkx9rww94kxin0hq2k1midb376j61s96kwmds4p5cz"}
+],
+"marketbrief247-pixel.llm-model-watch":[
+{"v":"0.1.0","e":"^1.90.0","h":"0gcf0myqyammvy2r2wjdzjyakcd40slkr3qg9fsc1kd1nbqnl5bi"}
 ],
 "marlon407.code-groovy":[
 {"v":"0.4.0","e":"^1.74.0","h":"1kyzn5cbs8zpbsg8dfja5ljx6hqj5rilddkada2w2bcz09m4brqx"},
@@ -1311,6 +1319,8 @@
 {"v":"0.5.9","e":"^1.85.0","h":"0s0drmkbj30wkf75jqc12m0cmp2nk4sfrf8pq55fizml0012ijig"}
 ],
 "pesuto.graphtale":[
+{"v":"0.4.1","e":"^1.125.0","h":"0bd7i5zv7d6az4j1d4vz0a0hqch1d7bh75xfp5krk51qjpx72nqr"},
+{"v":"0.4.0","e":"^1.125.0","h":"00llq1jn6y80a88ba79swdqxzsvzycba2wl7fig8azwv8lhhhmz9"},
 {"v":"0.3.2","e":"^1.125.0","h":"0mrpfsficcwjkvrnwqc5lpakilkp07g8cl5fhcysc1j5m8wccd58"},
 {"v":"0.3.1","e":"^1.125.0","h":"1wfg5ysgagryhsc7s32wya1d0v19k0bh7077kq5dgx0i0hms8bbc"},
 {"v":"0.3.0","e":"^1.125.0","h":"1s4cwn67mi26d1afy07n2bpzhdmdy0h35zpmqvpmn77r013wgs82"},
@@ -2094,6 +2104,14 @@
 "vscode-branch-timer.branch-timer":[
 {"v":"0.1.8","e":"^1.75.0","h":"17af78wskyv1vprwp4sgh1cpgrkwv6mip0i0hw0mvx1s7qm6z5an"}
 ],
+"vscodefx.vscode-fx":[
+{"v":"1.10.3","e":"^1.80.0","h":"1iv16h27y6y4pg74yac4racb1y5svlrf39k7dwvdak5vzc4zci9f"},
+{"v":"1.10.2","e":"^1.80.0","h":"13q6hg5b7pa4gw0x2834jn6f5qwr97yjbwbfl9iif0mk7l8l8hfy"},
+{"v":"1.10.1","e":"^1.80.0","h":"166yrxzcb0ilncak0197gf6hm192rh4dirvya8rm4w67dhyyhm59"},
+{"v":"1.10.0","e":"^1.80.0","h":"1zmwfq624rlzj28b3p89i1mim8b02vs3h50qimr9ph1knh6nwm6b"},
+{"v":"1.9.0","e":"^1.80.0","h":"078f42jqsbyfx385jifqcpgadgl0z4f1nncmmc8mpi4ybx8ddh1i"},
+{"v":"1.8.0","e":"^1.80.0","h":"09qh2hb8nx5kxnqwa78qrxrljcl3ck8y3wladyl78c71x4pp3igh"}
+],
 "wangdanuo.codenames":[
 {"v":"0.1.1","e":"^1.75.0","h":"0isc13l4dai8rdihwzs463nal4f1sbg986wbl58k5s2dpwazk55x"},
 {"v":"0.1.0","e":"^1.75.0","h":"1mndh5sp01j1j5amrk5d7r36sxzb6qbdm8g0apvb6hlxi16rhijq"},
@@ -2111,6 +2129,8 @@
 {"v":"1.3.0","e":"^1.99.0","h":"06kkfwav4aj27f115hpin5fd131phxrig676k1lqd3vjd5zm5k2p"}
 ],
 "wiredag.wiredag-vscode":[
+{"v":"0.2.8","e":"^1.101.0","h":"1x9inbcycimyf4j59wyvbczlhp7kpmjmvawp4lfbqqa8n721p8q9"},
+{"v":"0.2.7","e":"^1.101.0","h":"0irnfw69c1fdyhwmcr46367i1903zp0484mc30sc56l1p0qcacn7"},
 {"v":"0.2.6","e":"^1.101.0","h":"19pxj8aznjsm92zpbg0a013fnssk3lrsik97hbpcwy1nbj0if3h0"},
 {"v":"0.2.5","e":"^1.101.0","h":"1dk6648kahn0m5jd4382n3khyf3kiz4hr9cfvck3k4zfnzb395cf"},
 {"v":"0.2.4","e":"^1.101.0","h":"1hcymsarcq7r139zda4a9npr29lj6w4d4p4vhqbs9gqhkw7anjqs"},
@@ -2157,6 +2177,11 @@
 {"v":"1.1.1","e":"^1.101.0","h":"0si0kr2mqa4qrzvfl0qhd3m2a2jg1lbkqdb0442pq6chmqb712s7"},
 {"v":"1.1.0","e":"^1.101.0","h":"1bq8vnsimlry4yc1g1jd7kbyp33bfbfnjrlhbhi5gdg7cx9m3izd"}
 ],
+"yeyaansh.permmover":[
+{"v":"1.1.1","e":"^1.85.0","h":"0z614xv4aqxbkdqxh426jqlndj6yqi9dj7jgzla3cghgf7qz5qqz"},
+{"v":"1.1.0","e":"^1.85.0","h":"01g2hf1pvhvcjhckhhx9q6ikh96bzfp2bb8ylliy5m7lgdy3vx1m"},
+{"v":"1.0.0","e":"^1.85.0","h":"17bqdvwb5sk27xp1sbfzh97rd7a0lgpgb3qh8r1ncnd4ba9lq9xc"}
+],
 "yogeshwaran.markdown-hybrid-editor":[
 {"v":"0.1.0","e":"^1.90.0","h":"01d31wsad9r4pf8xl1q4jispg2jd87l72d42zdczc4rq1dnbjiwl"}
 ],
@@ -2177,6 +2202,7 @@
 {"v":"1.0.0","e":"^1.74.0","h":"1i8cxbpfcbn7fgd79xnqvfi1k7g4iyirpwxchfglldygbakpswjn"}
 ],
 "yutabee.unmute-video":[
+{"v":"0.3.5","e":"^1.90.0","h":"06jnmax573flpkaagv8vzh3n0w0lafmsx4sxgd0i99v5xnqrqli4"},
 {"v":"0.3.4","e":"^1.90.0","h":"1w09481m2ryhhhxd2h73hsnm6889pywdpy9ljg2mq29rghrxycmk"},
 {"v":"0.3.3","e":"^1.90.0","h":"0fwq24436v2092g5m44ah9gfvv45ffi4ylr1gnlraaw0g9d7f2fp"},
 {"v":"0.3.2","e":"^1.90.0","h":"02iw0njwvxdz81ir02ybp31admgln539avk5n1fhfk44hhb2v967"},
