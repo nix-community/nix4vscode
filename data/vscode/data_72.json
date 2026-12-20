@@ -819,6 +819,9 @@
 {"v":"1.0.0","e":"^1.74.0","h":"0k4vc07rq27z8xiwdwa8rq0m1zaggfxvyhkd5d3pymbrvbjp84vq"}
 ],
 "axyome-ai.axyome-ai-xm":[
+{"v":"1.2.22","e":"^1.123.0","p":"darwin-arm64","h":"0ssirba9mwc1vmvfwwpfv2sg3rr131s1yfrnnsx97nrdiv9sjqw3"},
+{"v":"1.2.22","e":"^1.123.0","p":"darwin-x64","h":"120jk191k8n8ys22rmqgqfc9jci7d4fcmj4ngsmw027saqidajp3"},
+{"v":"1.2.22","e":"^1.123.0","p":"linux-x64","h":"1867qsvzmpnlav4jxv685b44w0alrabgrkls03a9zxbwjgq6igz4"},
 {"v":"1.2.21","e":"^1.123.0","p":"darwin-arm64","h":"0p9hg7fygx334r3d6lip47dbn9gqyh8f4vmyibkykw7gx8zpl1a7"},
 {"v":"1.2.21","e":"^1.123.0","p":"darwin-x64","h":"021dcbgkhd58m67clr3dgdfa6s4700hlragis82vcb2v8170l0n2"},
 {"v":"1.2.21","e":"^1.123.0","p":"linux-x64","h":"0sfx4bid7k4k5zw3pcg6hj83ndr2k1zyhag1biim0w0kmqhp4h8w"},
@@ -4647,6 +4650,9 @@
 {"v":"2.10.0","e":"^1.70.0","h":"05biirxc6qq4dzzx6qjxhiyf8p22bbv60zizg9mr502ivq2i6wxx"}
 ],
 "goya.csharp-type-search":[
+{"v":"1.3.0","e":"^1.100.0","h":"07ks39c48y3xni7nrv60fh2scc30sph3a813kqskmbyydqiya00k"},
+{"v":"1.2.1","e":"^1.100.0","h":"0r2a4dk54c8q490pnn9jpbxc6yp19hhfvklbffiq6ygd1a348dvb"},
+{"v":"1.2.0","e":"^1.100.0","h":"0yh1p8r3li403vxcwvbv11jc9wvnkkd954qkdjk7r4915qp4brfp"},
 {"v":"1.1.0","e":"^1.100.0","h":"1n7pwfvaqpvs9h62pxcvlckfwg6pdyzlcg500rqbyadwk7ccm423"}
 ],
 "gregoire.dance-helix":[
@@ -5319,6 +5325,7 @@
 {"v":"0.0.1","e":"^1.92.0","h":"0ivy1272frv062lj6gww27dc3a50y0720hcc7bvv70289znaalpc"}
 ],
 "inkmap.inkmap-vscode":[
+{"v":"0.3.51","e":"^1.90.0","h":"183cvr3s3pm39b63ll7ivilqd44w147h8rr4lbgywc2g3nzjgkj6"},
 {"v":"0.3.50","e":"^1.90.0","h":"0k7mjqhmf0sv7gndkfl7425g0cmwpm8580vkb9i5hnk0sp2sp86q"},
 {"v":"0.3.49","e":"^1.90.0","h":"1r4yc4sm8d57kk50wpwm6mgrr8wk7zr778wa4psssfrwds7z9jzq"},
 {"v":"0.3.47","e":"^1.90.0","h":"0qa4v3f73wygnxm1qy65jd17ivmi623pjcva7r5y8hvpkvsn8dkc"},
@@ -8765,6 +8772,7 @@
 {"v":"1.0.0","e":"^1.85.0","h":"11j5kpmpj26dkdjpasp3i8gwssj9gl6cgz2ridp18q9cbh52l7dr"}
 ],
 "maestrofusion360.cadcam-vscode":[
+{"v":"0.4.2","e":"^1.101.0","h":"0hjlflj8lb82ag65map794x80rfddwg589kkqzlgg9s0gcl5ha1i"},
 {"v":"0.4.0","e":"^1.101.0","h":"0wy6cahksm05660qc1igg2yagpvjg13m7s6q189yzifzzxpjci2d"},
 {"v":"0.3.9","e":"^1.101.0","h":"0jyfjl13p25g9gmww0qw8bq7idyw668hzzrm49l9cb0rmk103cfa"},
 {"v":"0.3.8","e":"^1.101.0","h":"12hvxlyq0mpl81qpkn99c5dd9gjgq98hyxxkvnp52nk2drdrggrx"},
@@ -8953,6 +8961,9 @@
 ],
 "maxhutchins.wilsontheballpack":[
 {"v":"0.0.1","e":"^1.98.0","h":"0yzakhkf9ssqr2kdpjd4zgwbj7j40sw0595485gkxk3hd37ysslb"}
+],
+"maximsurtaev.symbol-wand":[
+{"v":"0.1.1","e":"^1.74.0","h":"03kxb0xwi13i44341brzy03nf706ygy2zfh3jq650kbywc2z6602"}
 ],
 "maxrall.nexrall-code-for-vscode":[
 {"v":"2.0.3","e":"^1.90.0","h":"0rr9bmrywrpfh7i3amms2sbxzrhpsyb7hh4rqjsgwr08j5mj6vyl"},
@@ -10361,6 +10372,15 @@
 {"v":"1.0.0","e":"^1.108.1","h":"17pfcfi9l9bqrda7slz83cc7yls6is85clgkk8z37as3ipbkpjpr"}
 ],
 "nimblesite.too-many-cooks":[
+{"v":"0.19.4","e":"^1.85.0","p":"darwin-arm64","h":"126j80nn08mg3y62i1ig145ny9i5ihhz0py07n92ad5iiifsxli0"},
+{"v":"0.19.4","e":"^1.85.0","p":"darwin-x64","h":"152xq826bm52r0cami9wknzz1hj230lj9z7n2f172y6y1bvns5qi"},
+{"v":"0.19.4","e":"^1.85.0","p":"linux-x64","h":"199qmxgz8didv6qjia7gqcp5sxi67pm6xzj2r1455hw68i73ssdb"},
+{"v":"0.19.3","e":"^1.85.0","p":"darwin-arm64","h":"0k9s4rndh44x4axrr6lhhyb6k811zvnwpq7gkxw2ffd8pg8dj6x2"},
+{"v":"0.19.3","e":"^1.85.0","p":"darwin-x64","h":"09f0jkr20by87wn71sz5151fl6qslm2z83y62dy39ki0b1jvjyrl"},
+{"v":"0.19.3","e":"^1.85.0","p":"linux-x64","h":"01ji9khihp1p9zyz3ih7ma6k5jcl1vjqxb5waz6f6zgxmk1r1k62"},
+{"v":"0.19.2","e":"^1.85.0","p":"darwin-arm64","h":"0sfyk9grlp0kk2h5vikyfkdrnbkd91jj8ym3dm79b687kx78l6hc"},
+{"v":"0.19.2","e":"^1.85.0","p":"darwin-x64","h":"0z9138f3a9f7zkvgbpdvp1k3vqh40zi5fwmbc5dzxni5br1rj240"},
+{"v":"0.19.2","e":"^1.85.0","p":"linux-x64","h":"1pnd7r6if26hjgas5d4dvn3dvwa46p8w2g51mp2zck1dz4w3zh9y"},
 {"v":"0.19.1","e":"^1.85.0","p":"darwin-arm64","h":"1s9y5nh34cxi2vhx1az3rsfjgzjq43kwqljnkd80l9g7dkqhdd6a"},
 {"v":"0.19.1","e":"^1.85.0","p":"darwin-x64","h":"1k06v5wyn6mqw69m5igvlhffpikyqdrxmp10f6ln6ainnjcm1mvj"},
 {"v":"0.19.1","e":"^1.85.0","p":"linux-x64","h":"1ch6nb9xrwczx5kqik87fl40a4rc9c1n7z909g8wlx4bl3dbj8xi"},

@@ -1108,6 +1108,8 @@
 {"v":"3.25.23","e":"^1.84.0","h":"115jjfnlh9rdpzij11ng0g0lns5y4swqjac0flwid1yqabzgsag4"}
 ],
 "bakesheep.emberprobe":[
+{"v":"0.9.6","e":"^1.85.0","p":"darwin-arm64","h":"1h8sfn7yx3c0lzq45czw6d56c1a01w1342a4lzay9nd40j42qaad"},
+{"v":"0.9.6","e":"^1.85.0","p":"linux-x64","h":"0wq3mgmb8bmx12qakrj0110z0c25csgmcwivjjyzkmgqid3k595i"},
 {"v":"0.9.5","e":"^1.85.0","h":"11h1dyir3nlfmvkw48vd54f2glhpwaig7a77wlimnsvqrv45xz25"},
 {"v":"0.9.4","e":"^1.85.0","h":"0291wfbd2b51pn6w51lglrla1fs5wmhhxcbdgssd53zmrj1g6zp0"},
 {"v":"0.9.3","e":"^1.85.0","h":"0g8gv3jh7m9nr3kmmw2xyy2x7gp497frv3hzy0nwmm75nsd5hdm0"},
@@ -2052,6 +2054,7 @@
 {"v":"1.0.0","e":"^1.19.0","h":"04ba3x3l6m9r211cknjmpifmfcsah0l2k6cy6v0kf5544053ixv6"}
 ],
 "culpritsql.culprit-sql":[
+{"v":"0.6.34","e":"^1.90.0","h":"1q8x927c0739j54fcbcb7rgcyikrs7dswk4xmxcsha1cl8546nq4"},
 {"v":"0.6.33","e":"^1.90.0","h":"17260kdp8gg92nyqx42s5pxp5anvfihr3fvpaf5agb2pj6rzmfmm"},
 {"v":"0.6.32","e":"^1.90.0","h":"02zhwws093rkvrz3bd8zd0s23crcnq162fdc38sxqjag1g6di2f9"},
 {"v":"0.6.31","e":"^1.90.0","h":"009pyzil6qdk918rh0dmgr92967jjdlynmlq28r0nnk6vhdf3fbf"},
@@ -4259,6 +4262,14 @@
 {"v":"0.0.1","e":"^1.63.0","h":"0vrlvd7vknk73plbjf97v9avcwsfs1mk29mmwy3gxrq26gv4x896"}
 ],
 "izzyjs.vscode-edge-volar":[
+{"v":"0.4.0","e":"^1.85.0","h":"1p1lp5qxawc4ip47aj432y9xz0d3k5mjhiaccs85gqh93kzppra2"},
+{"v":"0.3.0","e":"^1.85.0","h":"166glzzpcddr0j408yf4fh2fljcik7amkmzb74l3sr62yzq2xp8p"},
+{"v":"0.2.1","e":"^1.85.0","h":"1hv2h0qxy0szzlvwa1srd4cd715z3fhasjizhbv8ll2l209zsm45"},
+{"v":"0.2.0","e":"^1.85.0","h":"0vgg2x3pqqdjpag6h5wfd76dxf6vam16f650fw7v66basaviss2k"},
+{"v":"0.1.5","e":"^1.85.0","h":"1f3fxa480425l7d2jaz8ip95jnb7liqd98p2kmf41rmb7x24g8aj"},
+{"v":"0.1.4","e":"^1.85.0","h":"1jz38iwxv932idp1rwxm342949f3zwppdjkym4z4ymjnx9hxzhb7"},
+{"v":"0.1.3","e":"^1.85.0","h":"010ikfx79r46acgqssf758r47b4jiwbyila0md1226s14qna3ps6"},
+{"v":"0.1.2","e":"^1.85.0","h":"0yw2krnzb4i1m9hhqyl10il830vn7cr9ncfyjn2494yff51h4swa"},
 {"v":"0.1.1","e":"^1.85.0","h":"011yh4bsrximkwk1ijjibgwznsjydyd135qpkl01m3k0gnl1ns8y"},
 {"v":"0.1.0","e":"^1.85.0","h":"1yi8a8l6j5w6l8skis4gbpmfskqkx6xq8pgxc0qcz2n6z5pp0azq"}
 ],
@@ -5632,6 +5643,7 @@
 {"v":"0.0.2","e":"^1.45.0","h":"1mbcclxrda26jkgig8rn52yqr68jdvk8m8v0y30vxmg2zz16wyqn"}
 ],
 "ms-ceintl.vscode-language-pack-zh-hant":[
+{"v":"1.148.2026121910","e":"^1.148.0","h":"1qzj9pylyvd2l6wnaqrzw145k0pxjmk7fvs0w2pqlj4jy41172kc"},
 {"v":"1.148.2026121217","e":"^1.148.0","h":"0bhzskgryfw02kj333cf1ngd6imvhkzjqw5axhzwrzq5rafh1zyy"},
 {"v":"1.148.2026121023","e":"^1.148.0","h":"18v12zjwfpx67np04r44k3ri9d012w6hgvpz9d21awmw9blk53cs"},
 {"v":"1.148.2026120321","e":"^1.148.0","h":"08d1r2im2x263cid0z7arqp26071bxnj96yzgf1s26pwxn4rbafk"},
@@ -6409,6 +6421,13 @@
 {"v":"1.0.1","e":"^1.82.0","h":"1zvw8wqxics7sbz3cqnalamqs0s0qcw2dvpa9vc8fj12xlyh27ys"},
 {"v":"1.0.0","e":"^1.82.0","h":"1gawif727sv1rdrpvv4kgi43287ih64plyjmzi1gy9wf763qld98"}
 ],
+"nekamita.fpi":[
+{"v":"0.2.2","e":"^1.80.0","h":"0cpx4mkwggrr19w97f8pccj3a8b7alq9qn2rpvj1nxjbrl55f3i0"},
+{"v":"0.2.1","e":"^1.80.0","h":"0dbhk10n85dpfp7h57xxslxiigsbh9fac8alb8ynqfk6gwsg5ma7"},
+{"v":"0.2.0","e":"^1.80.0","h":"06k36gzxz8lz5zr062b59gjsk4jz18dl4y4gcpjnx93zgrw98ip0"},
+{"v":"0.1.3","e":"^1.80.0","h":"148hf84avs0in8i0g85g60zbji01m6z05d3kz0h2y5xv4y45wr04"},
+{"v":"0.1.2","e":"^1.80.0","h":"03lq7a865d2yl6i6rz7xkgf5shjgz6lc4ans71n9lindg9pxrvpy"}
+],
 "nemet360.easytopaste":[
 {"v":"0.1.2","e":"^1.85.0","h":"150znh5i743cl4wbb88cc4dznnczh07w3qi0yfdfbmq28msbqaiw"}
 ],
@@ -6417,6 +6436,7 @@
 {"v":"8.0.1","e":"^1.27.0","h":"1645ymifjj4gajpjzhah0fd700yhzq313jpwjyiflxj4li9121q5"}
 ],
 "neomarkdownreader.neo-markdown-reader":[
+{"v":"0.3.0","e":"^1.90.0","h":"1w1ibddni1c3n8a69sb9i9vna1ggxw6vk8xsm07zmpgjmx1zjzrh"},
 {"v":"0.2.2","e":"^1.90.0","h":"083rjrg1crnsblgcphvq75nf54c6pcdlc972s12a9n7km8mnp7ij"}
 ],
 "neometric.acp-hub-for-copilot":[
@@ -10750,6 +10770,7 @@
 {"v":"0.0.1","e":"^1.52.0","h":"1np1ay4mswakq0wprkkm2nnx3raygx2f95avcqg0fppd157hkd2j"}
 ],
 "wanow.antigravity-cockpit-multi-account":[
+{"v":"6.2.1","e":"^1.80.0","h":"09ar7j3na364xgymrq384vrj6samdx5qza7dh45nfx0890d52i7v"},
 {"v":"6.1.9","e":"^1.80.0","h":"002xnjdzkdlkgylggk068aq9ji2zim7ay14gd11xzvyd0477a0ak"},
 {"v":"6.1.8","e":"^1.80.0","h":"0d0xy5gjidwawjncidmd0id4glfgkyv53k1gfpmcdxniqn6zwj53"},
 {"v":"6.1.6","e":"^1.80.0","h":"1bgqkcb66q9h8d8a1lcadrgcm556z5dpvk9zmhim9f3684nr4m58"},
@@ -11363,6 +11384,13 @@
 {"v":"0.0.1","e":"^1.79.0","h":"082pk1yn0s4rahbp3kcdmfpmsv2c243xwja78ysi0n05xr3grnvm"}
 ],
 "yottamod.yottamod":[
+{"v":"0.6.20","e":"^1.95.0","h":"1xwiw2q7hbqa9nk5g88wrlc08mggp7c2krvbb3jl6csvciq2l9ji"},
+{"v":"0.6.19","e":"^1.95.0","h":"1png1v9h4x8n3b9z5limivlk2xsvkh9cpmrq4n913539djy90f8a"},
+{"v":"0.6.18","e":"^1.95.0","h":"00af1gy1xj39077da25vqfrfjzgw08h2s675ryl5r1h44msc23zi"},
+{"v":"0.6.17","e":"^1.95.0","h":"1dq35255a6wmdvdrqjba7w4sv1s8hl9w7c7v2shzl05cii5ycd9d"},
+{"v":"0.6.16","e":"^1.95.0","h":"157z1xqygziinx1a2b161y8qaa4xkaq0ldqkmk3b7l5m52rnn22i"},
+{"v":"0.6.14","e":"^1.95.0","h":"01cznmlcm09rwipbxgdrrg56m3a5n0kq9nzq6hv0pjaspxzqfhxl"},
+{"v":"0.6.13","e":"^1.95.0","h":"1qfk3wwlr0bnxlzg9sg3qv09484sp5p04h848am4irz5iji329a1"},
 {"v":"0.6.9","e":"^1.95.0","h":"1w50lwryzrwd1x9g158gfbkryy0aab32f5v8h6nvzwbk9wah8hmy"},
 {"v":"0.6.8","e":"^1.95.0","h":"0m552s9abaj9j0sqhdwn8ja9hhg4j2n1hl0x3rpni3xjccddcq8f"},
 {"v":"0.6.5","e":"^1.95.0","h":"1gbs3zdpragrzvqnljslksv1q5xg6arw2iyrqib60vd1rr0aczcw"},
@@ -11518,6 +11546,11 @@
 {"v":"0.0.3","e":"^1.107.1","h":"0dw0prjxsin3nn39r5izp6ahf41z50xnn7yl63lmwlijy21ag04z"},
 {"v":"0.0.2","e":"^1.107.1","h":"1i3l9ffhqymqacclhqg15qd2law81qwg1dhjcin24b3jrqyyayij"},
 {"v":"0.0.1","e":"^1.107.1","h":"0gbi8qdznliaiw3lbczwhxj122cph9dbpcza6jw9anrqf1y6ciz2"}
+],
+"zlzxxy.codex-split-chat":[
+{"v":"0.3.8","e":"^1.106.0","h":"0q09i2cx3y0vd9mwxviicybvxnrbwj8cm1wg838iry1qma505py6"},
+{"v":"0.3.7","e":"^1.106.0","h":"1xhw1x962c1w4wc0rn1x6wsnvk0zl4h8lfcf0aq8j1x84r6ljy58"},
+{"v":"0.3.6","e":"^1.106.0","h":"0chf6ajjzdn5fmg94ik401l2vvpn0bsyapf2z7apxngyq6hff63a"}
 ],
 "zorranegra.jsdecompiler":[
 {"v":"0.0.1","e":"^1.106.1","h":"04q7vc1kx5xlcw07zl4c3bn613i4saplxv0p3d82rib5k2wlcfkf"}
