@@ -348,6 +348,7 @@
 {"v":"0.1.1","e":"^1.104.0","h":"1kbkl57q9xbvi1vdq89lkbsk5k2q1svgmry1hxkr0lpbrab14sgp"}
 ],
 "alisexchange.alis-build":[
+{"v":"2.10.7","e":"^1.98.0","h":"1d5za5lvrq1pww04dmzvrx6axbg415jp7wj3gsvrp18sab43dnp9"},
 {"v":"2.9.13","e":"^1.98.0","h":"1ivlsi1fjdi8pb47jk3dm3v8rnm377krcranma3x1fs5bfzygzl0"},
 {"v":"2.9.11","e":"^1.98.0","h":"0i8jahi3yz1yr3kir4kmf00pxn51lmfkc310dkbgd9xslsbj8177"},
 {"v":"2.9.10","e":"^1.98.0","h":"1692w8k81l86rkcrbdd70i2llin9pqg9b5qjw2x20w6in3gzmm71"},
@@ -1770,6 +1771,7 @@
 {"v":"0.1.1","e":"^1.140.0","h":"00ps94n7ar6mywjq4v3lnvs7zz3p8w49zfqmr180s6zky5w6gdxm"}
 ],
 "cellaxon.haven-vscode":[
+{"v":"0.2.4","e":"^1.106.0","h":"0r87k2nm97laslz48dspira9hn1s9v1k52sk2c05f108plkggnqs"},
 {"v":"0.2.3","e":"^1.106.0","h":"1hnciw29drnky17h6bc0sdlapbicx7fnwcpmi67hgly5i8mbrhch"},
 {"v":"0.2.2","e":"^1.106.0","h":"1q8c6wfz561k4lgml0ph0bqvqxlsyf37983i40hnikrz6xz6qv24"},
 {"v":"0.2.1","e":"^1.106.0","h":"1x2ak472qida9ymbbspc46c1ybljxgbr81abp3n1czqbvwy13kfs"},
@@ -4077,6 +4079,9 @@
 {"v":"1.0.0","e":"^1.75.0","h":"0vq7ip8gdjcgisfiw6l71laacd279mxdbshhq1r4v21fpdf4n28b"},
 {"v":"0.1.0","e":"^1.75.0","h":"0v6d9r1nq0i245l8bv9nqjd6mfy89ajrjc8cgkfyzyw1msns2yz5"}
 ],
+"gvastethecreator.env-roll-call":[
+{"v":"0.1.3","e":"^1.90.0","h":"05gja9j51f133wr03w8xbsb4ssswil5ga28p9d0zw5x8lmpvkn9b"}
+],
 "h1romas4.mmlx-lsp":[
 {"v":"1.2.0","e":"^1.100.0","h":"049lq5bsi2wjcqsgpg2qcmw88rhhxb7v6y5cji8l17s1g00xpvzv"},
 {"v":"1.1.0","e":"^1.100.0","h":"1kkx256vdji5n91fxxcrz3qxd29nl8455mrz53lmvgmwfqhsnwbh"},
@@ -5154,6 +5159,7 @@
 {"v":"0.0.1","e":"^1.60.0","h":"1dvy0pv1y8i2sci77p7vv2i40nwnwy8b8ghvmvrcnlrrcdy5hj56"}
 ],
 "jiwoomap.treering":[
+{"v":"0.5.0","e":"^1.85.0","h":"03pkv2930r2hj2pc3d8j5mhi89cq3pbf12kw6r8bn9jnz45jdni2"},
 {"v":"0.4.0","e":"^1.85.0","h":"1g3mdw3lxwi5zff9fxpyjgq6hr4hjvnp326nww6ra9k0r3ar1635"},
 {"v":"0.3.1","e":"^1.85.0","h":"1ighkxk89wbmq0a10pmk60y6n13c9krfl95cqhrnr8bqvxb78bmr"},
 {"v":"0.3.0","e":"^1.85.0","h":"17934wxn5ycrxy3zqrrdxn3kwvxj4882k53bw7qb8nr3pb4ab7n3"},
@@ -5900,6 +5906,8 @@
 {"v":"0.1.0","e":"^1.22.0","h":"06h3waf17dg0693zdrcfp1b7i4jnc4lp1a0r9swjhvny64xqf864"}
 ],
 "lucacicii.agent-resume-panel-v2":[
+{"v":"2.52.0","e":"^1.92.0","h":"08zijxv54gkjm0fx753jv7kydnmslm64a9ihsrlq5wqmd1bijzsj"},
+{"v":"2.51.0","e":"^1.92.0","h":"12zcks93h0xiky9nx1pjk6nj92n9ap9jcdg5i6b40z41ayajprjv"},
 {"v":"2.50.0","e":"^1.92.0","h":"1wx64ragf465n1bzbixnwl8kplahahbn8m59pg9jbhd4yxfakcld"},
 {"v":"2.49.0","e":"^1.92.0","h":"0i40y81gdcpwlz1xprscggxd85h3b8psv8gyviqxm6kwrr4sxd9x"},
 {"v":"2.48.0","e":"^1.92.0","h":"0ajlcqfpf4vsikc84djaav8wxvcf2g03yf9lqcy7fsykry87r5pv"},
@@ -6333,6 +6341,10 @@
 {"v":"0.0.1","e":"^1.65.0","h":"15fcd294hwpyfh6n591z6769zkb4sgxp087x1agb13smfyq9b609"}
 ],
 "masterco.master-css-vscode":[
+{"v":"2.3.1","e":"^1.123.0","p":"darwin-arm64","h":"0c0ym2dvz50gdbw5p4g802zbi3f10c9c94g9b7banc4n091pwhv5"},
+{"v":"2.3.1","e":"^1.123.0","p":"darwin-x64","h":"1w420v5jrbnq26ksbp8y2n4dfkzb27g4g5728pl39qhpdb7c6wqs"},
+{"v":"2.3.1","e":"^1.123.0","p":"linux-arm64","h":"0326sw8clc5x2ijwf5ql4m05wm397waj6yai8jbs3g184q6bgi8w"},
+{"v":"2.3.1","e":"^1.123.0","p":"linux-x64","h":"0xw6vgq2cvb5ham05l069l4rvn5s5mny96s3axz8g133n8nrk0xm"},
 {"v":"2.3.0","e":"^1.123.0","p":"darwin-arm64","h":"1hgmjbhzbrlv2q7811k86dq6qpnq3i28r81mydz1by4l5g5rylzd"},
 {"v":"2.3.0","e":"^1.123.0","p":"darwin-x64","h":"069a5s4j8jy01fyf9j74nbmfm85wcb12i1s945rb8n00d5jfm7i3"},
 {"v":"2.3.0","e":"^1.123.0","p":"linux-arm64","h":"1i9fw5r3i189m8nasra8vzg8bv72658zdm8f6qz0ddwc6g7if9id"},
@@ -7706,6 +7718,7 @@
 {"v":"1.0.0","e":"^1.61.0","h":"0ir2mmm7hniph80s09r5cm8bnqcfvi7329jgxwpbarvxvqaq73rd"}
 ],
 "onlineeric.speedy-git-ext":[
+{"v":"5.27.1","e":"^1.85.0","h":"1ckgg91bz6160skz7nhlw8kvcn1ra4bgdpkqry42chj1m002r4h4"},
 {"v":"5.27.0","e":"^1.85.0","h":"19j0hh0hf6k1g93f5nsajgy321k7k2qqva0rkl5jn95snxmg5msj"},
 {"v":"5.26.1","e":"^1.85.0","h":"1zska9g4qzki3mnz7fq5a93yhla14h12f8d4hfwdvy8xjrv72k6b"},
 {"v":"5.26.0","e":"^1.85.0","h":"0l4fj8c3w4m9zlf11105lkp9i9ng3scs66pzxf4lc8l7kv2aqgxm"},
@@ -9047,6 +9060,9 @@
 {"v":"1.0.2","e":"^1.108.1","h":"1v0bcvd7gadp3cy2lsmhnz5hw5awd3giyq2hghw96xisjlz024bi"},
 {"v":"1.0.1","e":"^1.108.1","h":"0l22dy6mqqvrpsxi92zxvl6219v9qd2rddxwkwdg2hl7g9gy7c7s"},
 {"v":"1.0.0","e":"^1.108.1","h":"0nsbrlid2q082zbhw5hmryh7p1cx2h07yg4b2jpg19sw3al2mn1j"}
+],
+"salavatr.visual-editor-for-defold":[
+{"v":"0.30.0","e":"^1.90.0","h":"07alxrpgr6wrkpv3x6j75z1b59f96rf5w1jhrhsbaqvxm9annhrl"}
 ],
 "saltires.teams-snippets":[
 {"v":"0.0.2","e":"^1.76.0","h":"13msrs8lnblvwxnbgw91q70smcradgh9jj0va27clfjm293i28hl"},
