@@ -1458,6 +1458,7 @@
 {"v":"0.0.1","e":"^1.47.0","h":"1b1qalzlq9f88w5lc4nnj634l63k3b7sl1pr9j54kr2v4nhn8x8y"}
 ],
 "bithynia.zircon-analyzer":[
+{"v":"0.7.0","e":"^1.103.0","h":"10zd5gcxg0rmdsk3m4svff0yklmdcmwvhy8kpm6f45b36d63pqmw"},
 {"v":"0.6.0","e":"^1.103.0","h":"1i1iz6n6m6lr0prdnx4fjgi8bqkslww6xbxf8gqf963cn3q4akq1"},
 {"v":"0.5.5","e":"^1.103.0","h":"1ij10ryv09vqsi364yhci7vxmb581jmlpfy0qgp8i5hlrk61pysy"},
 {"v":"0.5.4","e":"^1.103.0","h":"0mqijyff3x8vlkgrs14836awwd5wzgjcjv348kjph611vkl9k8im"},
@@ -5659,6 +5660,9 @@
 {"v":"1.0.2","e":"^1.80.0","h":"0xnry22w5kp9hcm9icikf62khsmps42ayjh4v7kh03s019yj16j4"},
 {"v":"1.0.0","e":"^1.80.0","h":"1dmb6nfxpwrfi9ijlj95g2k94wifimkqxa55g9f56bxdiw1dqn4w"}
 ],
+"matkang.llm-token-guard":[
+{"v":"1.0.0","e":"^1.85.0","h":"12ffzawkjbrrfdslnvcgvmlbky2f3jd92l1chynkavv8qxn6zhhg"}
+],
 "mattconde.insert-relative-path":[
 {"v":"0.1.0","e":"^1.28.0","h":"1ay0lasx92almbgjia1lm3j5g2yk4rdz1c2awyhpfx0kqnkccmr1"},
 {"v":"0.0.1","e":"^1.28.0","h":"009kqsrhqy3as45bsk01ffmwbxvdwykb8w0sx4pv9nmsfn56rmcm"}
@@ -6096,6 +6100,7 @@
 {"v":"0.1.0","e":"^1.23.0","h":"1c2k91vnffnm1hng74dsmj6da4izr603rdn95dz9f9wgiwfdwzny"}
 ],
 "ms-ceintl.vscode-language-pack-fr":[
+{"v":"1.148.2026122615","e":"^1.148.0","h":"0i9c4x18qxr4z2az806gl1fwsnx451hj2kfslq3f2v67zqw2lkzl"},
 {"v":"1.148.2026121910","e":"^1.148.0","h":"17jbi5fb3nf7b39zj3v62hy1xzpjcsndk88w3bh0ibfc5qf2qnlh"},
 {"v":"1.148.2026121217","e":"^1.148.0","h":"0kz3dyrx6i0ii1zgm8whw42kiylj15mq1ryj763705n2sbf9psq4"},
 {"v":"1.148.2026121023","e":"^1.148.0","h":"15819g7mikf6272gzm5dbz63gy7w7jv01ha2dbhf0brvwrqr2bcf"},
@@ -9834,6 +9839,10 @@
 {"v":"0.1.0","e":"^1.80.0","h":"0hwz7zshf2xv9hl348n7g9izr3jjl1ckzyj0095ivk5k9m2ckf22"}
 ],
 "nexosqlstudio.nexo-sql-studio":[
+{"v":"3.0.2","e":"^1.120.0","p":"darwin-arm64","h":"0f239azlrqwj5vy8jncnx77mdwf1f30d89h93hysyprzcq4l2knx","r":true},
+{"v":"3.0.2","e":"^1.120.0","p":"darwin-x64","h":"1ckjil9f2cw0ks7xaycbhq3mvc7zlxnmzxmzaj3vdfnrk1bwf4gv","r":true},
+{"v":"3.0.2","e":"^1.120.0","p":"linux-arm64","h":"1pk8ckv6ak7b1a7c922lg0h3msj8c5w8lvirzg7jspjwwppbv8ky","r":true},
+{"v":"3.0.2","e":"^1.120.0","p":"linux-x64","h":"1q2wmnmjdxfwnb5fj44yp300g1231bf5v9zp95cc9nsivkb68fv2","r":true},
 {"v":"3.0.1","e":"^1.120.0","p":"darwin-arm64","h":"00sryppa9gld52ss9nhp30fzm2j29jbjfdrxcnvskn9cq84j0f07","r":true},
 {"v":"3.0.1","e":"^1.120.0","p":"darwin-x64","h":"050h1qbi8l2qafw38hx8jly8ycjmxlsnlbsaas1ijvcqiw01m29l","r":true},
 {"v":"3.0.1","e":"^1.120.0","p":"linux-arm64","h":"0jvqcd1r213z403jvcs35c5q10rhnzdnm8s8r09bswjrlkgzkl5q","r":true},
@@ -13878,6 +13887,7 @@
 {"v":"0.0.1","e":"^1.125.0","h":"17yir8gbjzjqa8lh6ja2iapmg1ia6slirz35azgn1drm1x57sr0f"}
 ],
 "ventisei.opencode-usage":[
+{"v":"2.2.2","e":"^1.96.0","h":"0alanzk8mx6z7p8xi6hzm9y0mxp18wllmi66nbxbrfp3knv2fq6q"},
 {"v":"2.2.1","e":"^1.96.0","h":"1zsa0xjnp84gvbqv7k4jflmg47hzf92q8slah45l8cwcgh1ccwgj"},
 {"v":"2.2.0","e":"^1.96.0","h":"14gg81s42fvycnnwxcmlb99lcpaw73vydv188xn31ihcaj937v1z"},
 {"v":"2.1.8","e":"^1.96.0","h":"04dqr714v6rw2gx6s7gp91w0dcjhw6wmaj8myasjyx0ms4zrqazk"},
