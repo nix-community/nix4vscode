@@ -154,6 +154,8 @@
 {"v":"0.1.3","e":"^1.85.0","h":"1vv7yi33r1wxjpz2vi66z0aqna38389px6631kmszmqh9jchhhj4"}
 ],
 "ashbird.ashbird-code":[
+{"v":"0.1.63","e":"^1.95.0","h":"0sz6pxdml6psxjgw7if138ygwjwxycm947x9j9h065xv9p1ms6pk"},
+{"v":"0.1.62","e":"^1.95.0","h":"0mcvfb13rj9yk6ihcnw5l0kjlhl4cz4kq9ng53ngb691vn9mb7sm"},
 {"v":"0.1.61","e":"^1.95.0","h":"1qcym815bklvrzjyb5gashlz3gy2hlkv2pnari1fjanb5cbcm2xk"},
 {"v":"0.1.60","e":"^1.95.0","h":"17jwwcc78wrz506885sgj589g9mvi6qq55kj291ia91naj197q93"},
 {"v":"0.1.59","e":"^1.95.0","h":"05vj9lmrxdxy2vwqprj7r788hqf4j1gxgzi7i92z31wjk3xzwidw"},
@@ -169,6 +171,9 @@
 {"v":"0.1.49","e":"^1.95.0","h":"0c0cpbw00fd2k535v0zbx5dw7qwq7msfjwn6zlgqkipvvxhisahf"},
 {"v":"0.1.47","e":"^1.95.0","h":"18aa3i2ibm365gf016jadcwzf1zx2x2nfv673pfc83jn7f0naxkp"},
 {"v":"0.1.46","e":"^1.95.0","h":"1n6rm2nxs13jqmp7m9jmdyjqzlfryhr052scgynvln7q5x6m6ikq"}
+],
+"autx.autx-tutorial-mechanical-engineering":[
+{"v":"1.0.0","e":"^1.96.0","h":"0p7mnc2k56h9b73pp34gl9jjwr5db5jmsk0y935ja9glf348wqvw"}
 ],
 "avast-threatlabs-yara.vscode-yls":[
 {"v":"1.4.4","e":"^1.68.0","h":"0jl8v8khx1gcj42l50z7am0p4d678jwiysxl5hl6xz2mfygxn3b8"},
@@ -573,6 +578,9 @@
 ],
 "firstbabyreborn-ai.k8s-manifest-ingress-tls":[
 {"v":"1.0.0","e":"^1.75.0","h":"0qksn8xdjmbfvkydw410225ki5lfx03f7ljsv2xl8v924fjg606l"}
+],
+"firstbabyreborn-ai.k8s-manifest-pvc-storage":[
+{"v":"1.0.0","e":"^1.75.0","h":"08xsh8f08jw4my8rk6qp2fd23dv9x4412fra1xr6cjv2x451g19f"}
 ],
 "firstbabyreborn-ai.mysql-opt-alter-table-online":[
 {"v":"1.0.0","e":"^1.75.0","h":"1k03snr24p7l1arr300sfh0rf8pda2sxhkp7qhf1c3j9l311gi0z"}
@@ -1006,6 +1014,9 @@
 {"v":"1.6.0","e":"^1.96.0","h":"0kgbhq3llar2nh4k3sy4b4067an98lllii54zd3kjib20zrdx4ii"},
 {"v":"1.5.2","e":"^1.96.0","h":"1sjp43fvbypwmbn6g048w7lj52swbz3smpb6d7b29y3kddwfy3z7"},
 {"v":"1.5.1","e":"^1.96.0","h":"0067q624a8fhhwib0cn2qjb60gq70l8gjc5vs0w5p2j55vfxqd2b"}
+],
+"meta-plugin-i18n.meta-plugin-i18n":[
+{"v":"1.2.0","e":"^1.99.0","h":"0i3rjrdjv6pxxxlxiyz4bi4s3wl56yprzwf8v47bxi3j7v7750zc"}
 ],
 "michaellalavedramunayco.portman":[
 {"v":"1.1.5","e":"^1.107.0","h":"01vigvwdsz1d7kl92kh0psafxk8hppkk1sg1rjb76gvc3zlcmdcs"},
@@ -1964,6 +1975,13 @@
 {"v":"0.2.0","e":"^1.96.0","h":"0r730fhpvd04zwq9fw3kidfdx5qz8f4aa9shr55bhdqa62zd8a9l"},
 {"v":"0.1.0","e":"^1.96.0","h":"1g8h2r2px5zrdd3p2bc0n88dcn96pdnrcbchl24mysnxd792lqi6"}
 ],
+"tylertolbert.sovereign-mcp-auditor":[
+{"v":"0.4.1","e":"^1.85.0","h":"1k8ld08ivqv8izm9f2xh0wjhj5lh6wqv2m7xndzhyagq9sq51g1i"},
+{"v":"0.3.1","e":"^1.85.0","h":"0sxibkj0fxh0smwmqzs81b2v760kxpqyv8zhq515d5rfhn9nkzqp"},
+{"v":"0.3.0","e":"^1.85.0","h":"00ikyn44viny9m242bpmph88ajgazcm1ah1hq3ss8iklh4bmyigj"},
+{"v":"0.1.8","e":"^1.85.0","h":"1905h3hzjppvrhniada9961gy86m965x6qakdp2p3kcw8dn7jfw2"},
+{"v":"0.1.7","e":"^1.85.0","h":"1s6m7a00fmn5011alyvmfp8mvxn5agam9wpbr0pf2s8rnxzak9ks"}
+],
 "velda-io.velda":[
 {"v":"0.0.10","e":"^1.98.0","p":"darwin-arm64","h":"02gl6n8w9wvhx4qjz5mic4ckk3pfp3y0gb188g46h2cgl6x2xmc9"},
 {"v":"0.0.10","e":"^1.98.0","p":"darwin-x64","h":"10nvb5b76v6g00nfr6a941aby2w0ibzqqkrdmrfiaik989cyszw1"},
@@ -2013,6 +2031,11 @@
 {"v":"0.14.6","e":"^1.100.0","h":"1p9xilyssh0fzgpi18kvrssb0kjdk27hspnzn436w7mxnjfgl6gy"},
 {"v":"0.14.5","e":"^1.100.0","h":"0mpp0f0lkzpg1vbjp87xblch92ng7ai8nn3800frhnx2kklmrp8n"},
 {"v":"0.14.4","e":"^1.100.0","h":"0sgjdn3zgly7pkapzklq9jb139x1vqxh5407y5vfqv7lixfz69zd"}
+],
+"wingfold.wingfold-vscode":[
+{"v":"0.2.0","e":"^1.90.0","h":"1ayzmwqn3vcpq29gh2rfyq9a5mfnjm7s6qznlsjlx3p0iwgklab0"},
+{"v":"0.1.2","e":"^1.90.0","h":"1c31kf3iw2bic50k2pmdp9c86jsvp09ak59fmnri7fj9qvqzhavp"},
+{"v":"0.1.0","e":"^1.90.0","h":"1d1dm0bv219nw4iai5m4y6vdzawqnrz3vib4dzcn52q3gxkr4j8a"}
 ],
 "wmanth.jar-viewer":[
 {"v":"1.1.0","e":"^1.56.0","h":"0w9hq9vmzkqb2sxfmxrf7gby1x0n6rm0878iksj8wv9ifxizj77q"}
@@ -2248,6 +2271,9 @@
 {"v":"1.2.2","e":"^1.90.0","h":"16cdghgib3qpsl1jpc7n17hi8jhy3ky3hink6kzzpc9qs5j77whm"},
 {"v":"1.2.1","e":"^1.90.0","h":"0n5hy74aqva71772gsc0a1qrsd9dkn76yzl21c73zjclj2xk8n8m"},
 {"v":"1.2.0","e":"^1.90.0","h":"07sbw86ljjl7h8n0dd74a2nyyyd2hmd5q0ymn6w00i8qhhlsgpfq"}
+],
+"zion-tech.zion-mail-viewer":[
+{"v":"1.0.1","e":"^1.90.0","h":"0f1nzbqpxz2a2ynpiks0s7xkmqzh276nb9p9avl5vy4nf0vbp7fi"}
 ],
 "zovo.zovo-5kw9-triton-model-repo-guard":[
 {"v":"0.1.1","e":"^1.75.0","h":"0dpd95d5jhm6f156grvc9mm1xl72v03xlkm48w2rgq5rp4qbw5pb"},

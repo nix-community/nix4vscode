@@ -98,6 +98,7 @@
 {"v":"0.7.0","e":"^1.90.0","h":"0n4fmgr4ili1k0mpxyiq22awynv41kzqn6291whk2zhvbmc8qdsx"}
 ],
 "autx.autx-2d-cad-drafting":[
+{"v":"1.1.4","e":"^1.96.0","h":"0iad4nv65wvpsjf7mvi7aax1nrnhy8kl82mx2cszcw1aiamw2gcw"},
 {"v":"1.1.3","e":"^1.96.0","h":"13xi6jv30shszxaqlx59vnpd4myirvmjj926izm01nkv21cz0zdh"},
 {"v":"1.1.1","e":"^1.96.0","h":"1xw4j5r3zyhb8l85sc7y656jv75msqgiwz7yf3yma2n3mr0gmclh"},
 {"v":"1.0.0","e":"^1.96.0","h":"0wigjjxy1lqm4b0y7ywnsyag1xlkndby9sn7kclnfdj960ag2gmm"}
@@ -546,6 +547,12 @@
 {"v":"0.11.1","e":"^1.85.0","h":"0f5d4qyyfmw7jf7mrpspv8737bn6wb0xfpadismls28gp3kmms26"}
 ],
 "dbconvert.dbconvert-parquet-viewer":[
+{"v":"1.6.1","e":"^1.95.0","h":"1jr00rc95ic3n458l4lhjaknn44p7pl8im4zblqwirn77qdpxww2"},
+{"v":"1.6.0","e":"^1.95.0","h":"1zahx36z743fxchsl01rqxqh02v5s714qfi4zsxzm1cyqzfc2lzr"},
+{"v":"1.5.0","e":"^1.85.0","h":"1gsghjw4fwgm6pqnnaflxsg45png5bm7hq1z378lmd47h6hnd36a"},
+{"v":"1.4.2","e":"^1.85.0","h":"1hpf22mm6nhhiz4vd4kr3g8fa1w87vbj1pv4adwc3f15r4zwv1vr"},
+{"v":"1.4.1","e":"^1.85.0","h":"0cxjmwwsbfzlhb02mqplbc8mvl9kvyl5vvbr19j4kmpymqhj8y38"},
+{"v":"1.4.0","e":"^1.85.0","h":"0fhv5gwgvmd5ixlilc3gxcskll03rywwa88g3a94qw651chq6ydl"},
 {"v":"1.3.0","e":"^1.85.0","h":"1119akj9b3px9r5cmsw1af2zvmhf12vhsbkpq7147mcrjyyahxn1"},
 {"v":"1.2.1","e":"^1.85.0","h":"17yd3mg74wgx0mivzjpq7bzgnxzmbm2nqn3barcwjnc1hgy57m04"},
 {"v":"1.2.0","e":"^1.85.0","h":"0gfs9wm5lgp45n11vy7fb38rn0cmvxxygyagp3zc4lfvi7v68bjd"},
@@ -668,6 +675,12 @@
 "firstbabyreborn-ai.ssh-config-host-alias-manager":[
 {"v":"1.0.0","e":"^1.75.0","h":"1w0cm6w5azc1q76wkqkmrizf8ivgxsg6b1mmzmj8x54n419gzhah"}
 ],
+"flyinghippo.ccpa-admt-ai-privacy-manifest-auditor":[
+{"v":"1.0.3","e":"^1.85.0","h":"062gwcyrxf4r0v5yl2f7x1zjsrb98vpbl1sd0rd7l5q7987fyfm7"},
+{"v":"1.0.2","e":"^1.85.0","h":"0fq5srqyb1r6zakk7f7bzgw1dy7ybfb6c0hh2ihp1ff17zyckmmp"},
+{"v":"1.0.1","e":"^1.85.0","h":"0swd0jbm9n8rnkij3k9vlhf2ii9g6rnxy8av9j97q29v0azinrba"},
+{"v":"1.0.0","e":"^1.85.0","h":"1wcg4lizg5qf3lh7wdgmkyjm4p6v3kzjfa3vafdzbv3mhqdcy0s5"}
+],
 "forst.forst":[
 {"v":"0.6.0","e":"^1.74.0","h":"1ciag04gchc5zdcqq5mdwb6vzhvhrhr73fk4p3lmdc04z2hmh57g"},
 {"v":"0.4.0","e":"^1.74.0","h":"04j5hv9s5bcplc6811y6n73vcmifla613m9kp43p4dj1b42hp3qx"},
@@ -714,6 +727,8 @@
 {"v":"0.3.7","e":"^1.85.0","h":"0x7h6z6pxfnz4f33y1pcpa5x748d19f29qwi9jdx1l1ng8bhgr3j"}
 ],
 "git-branch-studio.git-branch-studio":[
+{"v":"0.5.1","e":"^1.85.0","h":"0p0c490gijg2cj59pw8mgf920jvc7jlzjyx5scniwlzicn21a9x7"},
+{"v":"0.4.2","e":"^1.85.0","h":"0p8s5jzzyw6a59i6vjwl9h9l7nf343y864r6gwv1zp7q1rrxzdib"},
 {"v":"0.4.1","e":"^1.85.0","h":"1sjnvsl1nbyxy0fjv75yzvk80v3pa25cbbjzlp46ffzk5rfci7vf"},
 {"v":"0.4.0","e":"^1.85.0","h":"0mhpyf42ghk5gkjr86yasaah2kqc07573vyz3635dwxb8dgggzgq"},
 {"v":"0.3.10","e":"^1.85.0","h":"1swp349n4bdfj4k6mcnw975vw9f9v21zk82amq0rk142px75bals"},
@@ -1987,6 +2002,10 @@
 ],
 "zovo.zovo-canopen-eds-pdo-mapping-guard":[
 {"v":"0.1.0","e":"^1.75.0","h":"04h0iil09bwnlcm21grpag10nqx9nalbjx33mppfwqn5pw5lfc15"}
+],
+"zovo.zovo-embedded-hardware-pack":[
+{"v":"0.2.0","e":"^1.75.0","h":"0bsg4a63izvlvdvi4f02mr68jdm4d0gpn00cw2bb6ydi22f7pjva"},
+{"v":"0.1.0","e":"^1.75.0","h":"0sa6ccxxklh1k9mrw9cx2pn4gqbydq9d5filpjdz2lriny751kgf"}
 ],
 "zovo.zovo-excel-csv-diff-auditor":[
 {"v":"0.1.3","e":"^1.75.0","h":"1dbk614y9d5wsz79048ws2b4850kv89ddxb24xs6jh6rv46m83iy"},

@@ -377,6 +377,9 @@
 "firstbabyreborn-ai.jwt-verify-refresh-token-loop":[
 {"v":"1.0.0","e":"^1.75.0","h":"0lpvkfydhjlgnp3wm1j80rk1jppgmw5jm04n9qzp4zv49mkwi0rf"}
 ],
+"firstbabyreborn-ai.mongo-pipeline-sort-skip-paginate":[
+{"v":"1.0.0","e":"^1.75.0","h":"12q91g9mlh3n5k357zpxrgm9q615r8as42g42kb107vmvagpmvcj"}
+],
 "fogio.coverlens":[
 {"v":"1.2.0","e":"^1.96.0","h":"0pp954vy7g6rr474s8dzng05g2rdim8dpbky0r70m2r2lwfdzcxb"},
 {"v":"1.1.0","e":"^1.96.0","h":"0bhzxkn0lz7c2r5ci2xcpl21ykz56ywzf56rybn5wxkjx7qqss20"},
@@ -783,6 +786,9 @@
 {"v":"0.1.4","e":"^1.85.0","h":"069w346d4n2plshwnx7bv9z44vn2qr85bl87mxkiqs8cx4bz504m"},
 {"v":"0.1.3","e":"^1.85.0","h":"14v42rx3x2klixa6qsazqakg3cqv5a3fpfj5dqhizrna5zx8l0l1"}
 ],
+"matkang.llm-token-guard":[
+{"v":"1.0.0","e":"^1.85.0","h":"12ffzawkjbrrfdslnvcgvmlbky2f3jd92l1chynkavv8qxn6zhhg"}
+],
 "mauricioszabo.clover":[
 {"v":"0.3.0","e":"^1.50.0","h":"1cmgzhp06xk15jwsqr54i4jdb3r2fycvr6b14241czf9m8s17264"},
 {"v":"0.2.8","e":"^1.50.0","h":"1dm1w4d2idj7pbcazwz3ia6v20s409hh6ykqv7w6nha8jn6wjk59"},
@@ -803,6 +809,7 @@
 {"v":"0.1.3","e":"^1.85.0","h":"1ia8xfh46cwp8lfrb3bvapkln2m8qp0hz8k0cb4pqwqzsfm5ipq6"}
 ],
 "mhd.portaterm":[
+{"v":"0.54.0","e":"^1.105.0","h":"03wgx7j4wjnbanpzwhgn1ac9ghc100fr6lmxbsqpsr5524ysgwrr"},
 {"v":"0.53.0","e":"^1.105.0","h":"0agwdlcvmp3rxq7ppmmvbazs51w6r1s2ngxbjqrvrwlxbxbmwdhw"},
 {"v":"0.52.0","e":"^1.105.0","h":"18p32cf8pyb70ijmc9b4bap5q0qqb5dandmjv2kz3vnv653x5rd4"},
 {"v":"0.51.0","e":"^1.105.0","h":"02qxhsp4v5dhkia9izmvjdmnwlmnjvp1ij3n4nc87wmdvc9gp3cs"},
@@ -882,6 +889,9 @@
 {"v":"0.2.2","e":"^1.99.0","h":"10fm3i4mbm1pw1mx7y12kvvbnha9z7j7ap7r1m3za9klpyk2mpcg"},
 {"v":"0.1.5","e":"^1.99.0","h":"10n44d67jjh01hxr5lvq10lcphha26an8aykg6x7lq25qqrxf9cd"},
 {"v":"0.1.3","e":"^1.99.0","h":"1cdsd7wrpbng52vw5qdvqjlh7amqd1wb1p7lfjs1ll0q1hjz6wnh"}
+],
+"modiprabal.quick-image-cropper":[
+{"v":"0.1.1","e":"^1.80.0","h":"19qwz9vpkc54ivbqmwl4csym5cvbbfspr29cjq2khg1shwzqcad4"}
 ],
 "mohanthonangi.promptcraft-ai":[
 {"v":"0.0.9","e":"^1.95.0","h":"07ajbnfb9zyqm5sd8vaxafgh5jjj0jkyra9fa2hi1n2dgjabnzry"},
@@ -1146,6 +1156,7 @@
 {"v":"1.0.0","e":"^1.75.0","h":"0w87yl7kackh5ssmzkidjgsvqni1mcskx7x10r16kcs2mf1j006h"}
 ],
 "netascode.nac":[
+{"v":"0.3.0","e":"^1.95.0","h":"0pmvnspl68a9dd1hqwi3brvk48wfd149fny0750kgh6jdhvyfk3v"},
 {"v":"0.2.1","e":"^1.95.0","h":"1vb11n5yvlr1yp8qxczqmvc3gj6ijv4df3vzmncfv4a417rc959g"},
 {"v":"0.2.0","e":"^1.95.0","h":"1g1m6xws35hlif4rfy557065bax57fkd323bnwchdcyxyxr931mk"},
 {"v":"0.1.1","e":"^1.95.0","h":"0qnr1n17k0wbs1bdi6a0mxrkdzplkx9hcxjj5glfjgjnlwi9ic3p"},
@@ -2384,6 +2395,7 @@
 {"v":"0.5.9","e":"^0.10.1","h":"028iqah9fgnnvfrvzxdincrm59rh7hzhgf65zm3l24kvjl1gf6zn"}
 ],
 "ventisei.opencode-usage":[
+{"v":"2.2.2","e":"^1.96.0","h":"0alanzk8mx6z7p8xi6hzm9y0mxp18wllmi66nbxbrfp3knv2fq6q"},
 {"v":"2.2.1","e":"^1.96.0","h":"1zsa0xjnp84gvbqv7k4jflmg47hzf92q8slah45l8cwcgh1ccwgj"},
 {"v":"2.2.0","e":"^1.96.0","h":"14gg81s42fvycnnwxcmlb99lcpaw73vydv188xn31ihcaj937v1z"},
 {"v":"2.1.8","e":"^1.96.0","h":"04dqr714v6rw2gx6s7gp91w0dcjhw6wmaj8myasjyx0ms4zrqazk"},

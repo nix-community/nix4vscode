@@ -115,6 +115,7 @@
 {"v":"0.1.4","e":"^1.85.0","h":"0zcfhw0x5msr363s9s917mqfv8ci9zn575y23ql3piqwq8jpf3nx"}
 ],
 "autx.autx-3d-babylon-physics":[
+{"v":"1.1.4","e":"^1.96.0","h":"1bbfw9mga4hniv7k2c8qm4amiyr7a4l593n51r8mjwn2x7l3pgxy"},
 {"v":"1.1.3","e":"^1.96.0","h":"0kp7n2510xyx1s1ixlp5033wgy5skbk2a8n7ny36rai7lar16him"},
 {"v":"1.1.1","e":"^1.96.0","h":"1skqgpfgmvh5lczyr7rkc3xnyh0q7cs97fcvz59csqsimx51vsqq"},
 {"v":"1.0.0","e":"^1.96.0","h":"0843hjz9frwlkarvd5dqfmah41fbprryax36p1kvylmw8fbw3kzf"}
@@ -555,6 +556,9 @@
 ],
 "firstbabyreborn-ai.json-to-ts-optional-nullable-ts":[
 {"v":"1.0.0","e":"^1.75.0","h":"1x8accv5y2d3pqf19vn54hwqrwrr8mdqixxlvlqx5bzv49l5i9q5"}
+],
+"firstbabyreborn-ai.mongo-pipeline-project-computed":[
+{"v":"1.0.0","e":"^1.75.0","h":"11q1nz1dam99anx3v8bq0j3x34i1cv85n9smk749nk23sg9s1mf6"}
 ],
 "firstbabyreborn-ai.token-counter-bpe":[
 {"v":"1.0.0","e":"^1.75.0","h":"11cdlgw2fs0wvmjv9a0161r5skicmwc3wd77dhmf1siwiip9iqfm"}
@@ -1082,6 +1086,10 @@
 {"v":"2.1.0","e":"^1.74.0","h":"09p5idnlxkv7aj4kqs319zs559167yvyy60fl42hrmbnr36yrz7x"},
 {"v":"2.0.0","e":"^1.74.0","h":"1ciyz3sbby3ybnlp67aqxp84pfzyfn5nz4a3kg7ym9fa4df8cyak"}
 ],
+"haoc.chunzen":[
+{"v":"0.2.0","e":"^1.85.0","h":"01z9csmpv328dgd0wkgllbb92xd475ifzfyiccrsfbl1i46j8288"},
+{"v":"0.1.9","e":"^1.85.0","h":"11q3ymmsl6ddjx3vq15jwm96dxww8kgdv87wg8yx9rwhnrzs894c"}
+],
 "harshdazz.routelens-api-client":[
 {"v":"0.1.1","e":"^1.95.0","h":"0g14gz1zj3fydhppbd6k39qs1pgd9bl5ar6d43cnbmyxn828bdxv"}
 ],
@@ -1221,7 +1229,16 @@
 {"v":"0.1.8","e":"^1.73.0","h":"1b3q4z7jfk46frn5f2d7xxxbmzvdgzf3mczvc4qir05m92i37556"},
 {"v":"0.1.5","e":"^1.73.0","h":"021f1b008ni238axb9d9csxcv6xlvadmil3inbvqw7g7cps9vaij"}
 ],
+"jopfree.grok-usage-hub":[
+{"v":"0.1.104","e":"^1.85.0","h":"16xkp09yrrjl41h2dm0y0mxdkwvdl7w35yzw31gbff8bznml4mh7"}
+],
 "jumpohashimoto.kakizaki-agent-controller":[
+{"v":"0.10.4","e":"^1.100.0","h":"1g4liwqypk71j4dab6ffbjcn4hald0yma9g5zfvxyy7a38brz61r"},
+{"v":"0.10.3","e":"^1.100.0","h":"09msxm8jmxyww7wbjgchl2q3m7h208hnjlk1m5jc4npbnnxi174h"},
+{"v":"0.10.2","e":"^1.100.0","h":"19cxx44b0zra93crwlkcl6iakjcnsc5wdykdah1ffn7ki21kl6a4"},
+{"v":"0.10.1","e":"^1.100.0","h":"1bz8sms3iar7r7v5kljbg1vqi9kcf5jk7666wfmzm9q91m15iwdc"},
+{"v":"0.10.0","e":"^1.100.0","h":"06pszgd91ik6bq967v8vfjhf0pvfz41grsn8gad5wdk6mnsvn0sq"},
+{"v":"0.9.0","e":"^1.100.0","h":"0nc82ih19lim3gz0vzwnw9h97m6bzrn23f8vcfkax5myzijf52kp"},
 {"v":"0.8.2","e":"^1.100.0","h":"1k03hc46gih5ra8vw5w6yyfficwvnz3hymb8la7cxpjxqdapzdjn"},
 {"v":"0.8.1","e":"^1.100.0","h":"0m0jcr75vkvxkv95xyl6wanni13xg2cyczyv97hz03kyq7ifw9ms"},
 {"v":"0.8.0","e":"^1.100.0","h":"1m058i3587a7ragykfx7i60r6xw6b7m7rvaj9c4scsnymv6m6qsr"},
@@ -2024,6 +2041,10 @@
 {"v":"0.3.0","e":"^1.90.0","h":"1bp1s65fjxkj59msi108cjh84a03ff2z7lydnc46n1m292d9xz88"},
 {"v":"0.2.1","e":"^1.90.0","h":"1f6ybm6yv2dpr1brfnw8gp080p5aphicvxvd082w96481vhzw7xf"},
 {"v":"0.2.0","e":"^1.90.0","h":"1vnbpq34yy35i8imnc8sw1nj8jbz43nnkyc3y7mmkrh7idgrl524"}
+],
+"raidr.raidr-ide":[
+{"v":"1.0.1","e":"^1.85.0","h":"1pxrxrldzrrqn0avhnrjx19fkkrgrkdzqvffscikjf1hrvdchz2i"},
+{"v":"1.0.0","e":"^1.85.0","h":"0j6cndf10bpfsznp0sans4mv0snb85bkayl2qip0mhapns004jlv"}
 ],
 "ranger-4297.yagpdb-cc-updated":[
 {"v":"1.13.0","e":"^1.53.0","h":"1w328q1yyhqc4cwlmfgdbf3978mas9wc0yjxq3nm3gs26c6ldw38"},
