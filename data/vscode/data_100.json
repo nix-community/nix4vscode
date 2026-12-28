@@ -815,6 +815,9 @@
 {"v":"2610.18.1","e":"^1.90.0","h":"0q1lwq7b7nhdy2bsyk8k8jh5y73xr2c3xr75bwda77mjlgm09lxw"},
 {"v":"2608.20.17","e":"^1.90.0","h":"1jpmhrdhv7mxl3hm05l1xhj14jla9bl8wxikqcs5s50cmw33zkaz"}
 ],
+"benchdog.benchdog-shell":[
+{"v":"26.4.6","e":"^1.95.0","p":"linux-x64","h":"04isgbwzi3pbvf3cpz5g5hc8w2gqk73gg0zdik4mq8kiqqwsdjdb"}
+],
 "benhouston3d.hdrify-vscode-extension":[
 {"v":"2.2.0","e":"^1.85.0","h":"06csfdf5029fnpgg3wdnqln8kbwza1fyq86mkl88gx7brdkw5x58"},
 {"v":"2.1.0","e":"^1.85.0","h":"1blpj219anhn44nm7rzmz7zq1ij60dsas2bwi6m4wdx176zh4cp8"},
@@ -1119,6 +1122,7 @@
 {"v":"1.0.0","e":"^1.90.0","h":"1j52dhj37azhg01hfk9fhh1xcnzkyq70gxm235fmmk4lyf78ib8k"}
 ],
 "cachly-dev.cachly-brain":[
+{"v":"0.14.8","e":"^1.85.0","h":"1w1sxn6kgycns5ncdp8b08vh4h8d81q47h6ppzvngkv51csn1f4v"},
 {"v":"0.14.7","e":"^1.85.0","h":"0v90vka20v0880ydxi5wih1w91v477hz1yvikvm4sr8jknyh0yfa"},
 {"v":"0.14.6","e":"^1.85.0","h":"0pr63lyd49z9vy0s1clvcnscxbzb2kg69zj26gmcy0dqfzmr0vn7"},
 {"v":"0.14.5","e":"^1.85.0","h":"02c5hv2mfffh23drhf96y0dggjnnakqiwaxw3v0j6aw2bkjlznyq"},
@@ -2484,6 +2488,8 @@
 {"v":"1.0.0","e":"^1.86.0","h":"1cf103y9r161yw5qzskzicm0by3nklqy64hz4x6qvymwwpgv4nfc"}
 ],
 "estevamsouza.alloy-language":[
+{"v":"1.9.0","e":"^1.75.0","h":"1mgjln1887ai7qrdkn8dw73rmqxci64xx1b0iw10h0xahh3lbswk"},
+{"v":"1.8.0","e":"^1.75.0","h":"1rszjr72kpgd2j0p7x2blndmyixb739qmj6gzdgzkkmhzlbnbxr6"},
 {"v":"1.3.0","e":"^1.75.0","h":"0dl9nnacxlp6dq2jxs2zcjf4rkm63fa3srpppkaqhqn41gs6h9hw"},
 {"v":"1.2.2","e":"^1.75.0","h":"1mhlxmy7qcqhbglxcvp39l8wd2h70xy0zqjm1nnb5njvizpf7r9b"},
 {"v":"1.2.1","e":"^1.75.0","h":"0vk7gvdnimmjhq9p7pgf8b3c2fr7cyqy388wbyv4872085hr3zas"}
@@ -4487,6 +4493,7 @@
 {"v":"0.0.1","e":"^1.86.0","h":"0nyrg5pnh334ljp41js9ajavm9x79fy2kpr0vzxsm1xdk4vvfj88"}
 ],
 "griffinjohnson.slug-devkit":[
+{"v":"2.0.12","e":"^1.85.0","h":"075claqvi0sakyvfg15m4hxi3rws7h7ffzm2skplgc7qgwwgfqlj"},
 {"v":"1.0.3","e":"^1.85.0","h":"1aya7g91p8ql953m5d8i8y3dbn8nzr2qykxpcmrrjm3bmw8xbg8b"},
 {"v":"1.0.1","e":"^1.85.0","h":"0szynw8hm03i8cwdzipw70p8y20l49ki0h6yagn60ra5i5sy9k1g"},
 {"v":"1.0.0","e":"^1.85.0","h":"0hpsnaz86f2q98l95ba42hzj6aklwckhwkxws0bwg3xgpjf1l00q"}
@@ -5178,6 +5185,7 @@
 {"v":"0.0.1","e":"^1.81.0","h":"15q423in498gi57h3g8626790qpfnbfmypbpzz5k18a0hkcp6ixy"}
 ],
 "jj-graph-studio.jj-graph-studio":[
+{"v":"1.3.0","e":"^1.90.0","h":"0bdpksangwzgfrw8vj9g8g4x206m97p8k14dhsp5d56dch4zzkfd"},
 {"v":"1.2.3","e":"^1.90.0","h":"028dfh2xqb1zfb4120pknil72g5hq5svvl853xm87akmg6sxid20"},
 {"v":"1.2.2","e":"^1.90.0","h":"0rvgnh8myrinf0znvmv4kvxgg8dzmdjacrx74bxhk7qgx2i678d8"},
 {"v":"1.2.1","e":"^1.90.0","h":"1klqzs30bw95mlvhv63ba9h78ijdwz6d1wmqrmw4ylsgymkcy2nk"},
@@ -6778,6 +6786,10 @@
 {"v":"0.0.2","e":"^1.46.0","h":"1ash088qc8h3rj0iwh858rdz9liiq21cmxd16f88blgc88yfm887"},
 {"v":"0.0.1","e":"^1.46.0","h":"0y6fmzjxh9yaf6hc4casai1yd4n7adbf2x92sc4cv05h5sc5g3b9"}
 ],
+"leanidx.leanidx":[
+{"v":"0.4.12","e":"^1.90.0","p":"darwin-arm64","h":"1fkn9fsbpp04px2k003rgs8mgsxyr6sijg2jz9azcmmcbkm8z4i2","r":true},
+{"v":"0.4.12","e":"^1.90.0","p":"linux-x64","h":"10yq233bbs9an4cj8c7w0h6304nay22mq6bmmq7v6n7c8b219y16","r":true}
+],
 "leehaoze.webdav-sync":[
 {"v":"1.0.7","e":"^1.71.0","h":"0ilam4mxjqcv8rz30px2mla896qmh2y251hd69jgjwgmsd16bizv"},
 {"v":"1.0.6","e":"^1.71.0","h":"0s9v15kqwj4xgvnpgfxjaq7c6mh0abp99ypb7kd9a1nlwhwqr23z"},
@@ -7589,6 +7601,7 @@
 {"v":"1.12.0","e":"^1.63.0","h":"1j4z30yj8bvic70n1yscr3xjj5bcgwkvhphigbjdwdi13anbcprm"}
 ],
 "maxstudio.stat-peek":[
+{"v":"0.9.1","e":"^1.90.0","h":"1dqv55lqfs0n239xln5asna7bx2zk5hl34bahv7bsdnfva7sqj8b"},
 {"v":"0.9.0","e":"^1.90.0","h":"1nyy37y31zmzd7cij408r7c79a1436aip62bn0yyfnxv1ms3ag9n"}
 ],
 "mayurgavhane.cogni-chat-app":[
@@ -7988,6 +8001,7 @@
 {"v":"0.0.1","e":"^1.85.0","h":"0klicfkqsnic5f69ahqsbbq478xb1ws0068ph2q2x8mbprih6bcp"}
 ],
 "mustafahi.class-attribute-collapser":[
+{"v":"1.0.4","e":"^1.74.0","h":"1slai7qis9mpk490sa2pb6rx9ipjaz9xxlpn311im5i3zg9yk4gj"},
 {"v":"1.0.3","e":"^1.74.0","h":"138niqpwq7nf2ahl4k73w8slrxnfk9k91vjhq9p2f29k9rw03g60"},
 {"v":"1.0.2","e":"^1.74.0","h":"0pn7zgdrb8sicx2z5275x85y5x44b8lbky0arfj1zhdr5hbgms48"},
 {"v":"1.0.1","e":"^1.74.0","h":"1iq5sf1wk87461ldd28hsv4myvkpcqmjxdh07gmnlqlvlb59nxsj"},
@@ -12781,6 +12795,7 @@
 {"v":"0.1.0","e":"^1.75.0","h":"1crzg7vq1sfxnyb7lvn2dka5phpy22bjx4jk3a63mpr6i9jchqzm"}
 ],
 "zovo.zovo-run-cpp":[
+{"v":"0.2.41","e":"^1.90.0","h":"191ybjl4c592h8pffpix2gsc4xq3k2brf2cspci526y88l9ipj72"},
 {"v":"0.2.40","e":"^1.90.0","h":"01g33l7hx34lnhxhs0m0q1p1mzmj94fzlmzbdq7hfs8db1wzzlcm"},
 {"v":"0.2.39","e":"^1.90.0","h":"1qbqx93c6f196yvr3p896y72ngk9pjrlns6z9dhacivsrwzzm9i6"},
 {"v":"0.2.18","e":"^1.90.0","h":"0832hml9wl0jlrmq9x8fhb01b9kq4khxn41m5rh0g9hsk3ijqwq5"},
