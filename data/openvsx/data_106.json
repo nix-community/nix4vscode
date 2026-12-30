@@ -105,6 +105,7 @@
 {"v":"2.2.1","e":"^1.96.0","h":"0ccn4y5pgi7kgy8ks2ygchksx0lqhsykz5vakr2jiz7xv242a84r"}
 ],
 "autx.autx-tutorial-series":[
+{"v":"2.1.5","e":"^1.96.0","h":"0wgsxnxq7wzv6djhlxs4yvf4rixz7gz1jqd1d1x6vwa4fza6ymcf"},
 {"v":"2.1.4","e":"^1.96.0","h":"0jb8vj91c3hsg659crf58rp2xg089p2z1vpirpkqlzdna73rybl7"},
 {"v":"2.1.2","e":"^1.96.0","h":"0bav6is7gcalb94s0vxb50gz7gdqw5psakcr6q8h2r4pi18v5hb2"},
 {"v":"2.1.1","e":"^1.96.0","h":"0s9wxv1hmb8r9wmlaw1w4bpz9529cbxqxnn29w09wy5r2r9q044z"},
@@ -475,6 +476,7 @@
 {"v":"0.1.1","e":"^1.140.0","h":"0sgivwr287b6lrx0mrrw9ah9k0zzbvl1xgb3swswjwgrd9286vcn"}
 ],
 "etuki.etuki-finops":[
+{"v":"2026.1220.1","e":"^1.85.0","h":"0lg4a9j6vd95996i2wfv6n7bark18873n6xg738iz83bhp6ppfwp"},
 {"v":"1.5.0","e":"^1.85.0","h":"0lraj3vkmv3054vd5yxjbg4qb4mnwahx6zdqqdb2q3rl21bi4kzq"},
 {"v":"1.3.0","e":"^1.85.0","h":"01x9x4yghncsny2wn5k9brwssxp5725b3iixbm58zxd3lav0fq4d"},
 {"v":"1.2.1","e":"^1.85.0","h":"1cl7qs050y7dbhiwgfzsbjnw340qvcf1k8xwhwpxki802dbgbq4k"},
@@ -490,8 +492,14 @@
 "firstbabyreborn-ai.json-to-typescript-pydantic-zod":[
 {"v":"1.0.0","e":"^1.75.0","h":"1dcc0ah6mbpkl794qdv1xxig42fv9kspy3pl8n7ldnhzczcwpgdp"}
 ],
+"firstbabyreborn-ai.json-to-zod-zod-infer-type":[
+{"v":"1.0.0","e":"^1.75.0","h":"1jxjws443q2jqx3zi446qnyi5jzwx4gc98araz48hw4s0br3azkb"}
+],
 "firstbabyreborn-ai.pytest-fixtures-mock-patch-object":[
 {"v":"1.0.0","e":"^1.75.0","h":"08i659b0xv3rd4qxwsfcnbq9bbm5r5vr94c1pmcybn1dl95ybfq5"}
+],
+"firstbabyreborn-ai.pytest-fixtures-tmp-path-file-fixture":[
+{"v":"1.0.0","e":"^1.75.0","h":"1dplwzmqzmgvx1hix6kk97pgvafdd71z13vrx63d4gfjlq9qsgls"}
 ],
 "flightcoders.veyra-mcp-studio":[
 {"v":"1.0.0","e":"^1.85.0","h":"02dz9wrxjcjqiys3wcr6ybx27a2gc4ik2n6ajamppncg3b02pb1s"}
@@ -2142,6 +2150,10 @@
 {"v":"1.1.2","e":"^1.88.0","h":"0wizzr78a72vb2b8d53m8qy6knpkc8w0y6l6nm1bkhbf5vjg4kl8"}
 ],
 "surfer-project.surfer":[
+{"v":"0.7.1001504","e":"^1.85.0","h":"01rp5v8d64cgm0lvbdvrch8jvnk4fmqbwrv325w8c614zl98cz2n"},
+{"v":"0.7.1001500","e":"^1.85.0","h":"1gd280klhxwn02rc2848d48wjha6mb24zgc74vnxgrrj7jw4z05c"},
+{"v":"0.7.1001499","e":"^1.85.0","h":"0vbj72bd3ykpccqz04wfs1ads8mmfgw2yhnpr16gvgi4355dvc3a"},
+{"v":"0.7.1001496","e":"^1.85.0","h":"117x4lp9y6sk39vrdb26p02r3487qr5q1pbk0qi1bn8cr9k5scj6"},
 {"v":"0.7.1001495","e":"^1.85.0","h":"1j6fdi60j5q3lq1wfpn3lxlw1b9sipcrmm0f0kh9pa4cd5gjy358"},
 {"v":"0.7.1001494","e":"^1.85.0","h":"1f5a1p7z0lfzdf9khkd1yjl7sspgs4fs3jw6qa24m7zr7zdg31dz"},
 {"v":"0.7.1001492","e":"^1.85.0","h":"03xh22k3c26kx8dkfdjpajb6300w8l3g12m8ifny1nh43mvf0c04"},
@@ -2297,6 +2309,7 @@
 {"v":"0.1.2","e":"^1.85.0","h":"1vrz548axgm7dpl0ykzz66y95cn2q6dck5h3rsafycvm7vf6amkx"}
 ],
 "syrens.prismcop":[
+{"v":"0.3.8","e":"^1.90.0","h":"0pgnfnjl51872k9dybxkv2wlgycwkxmv9q17sivrc3a0mn1svrzg"},
 {"v":"0.3.7","e":"^1.90.0","h":"14g53qk2zhjj9q6m6zqpf6rpa57vfzwnvzr2nsadmh8j2hny398d"},
 {"v":"0.3.6","e":"^1.90.0","h":"0xj4xivcvfznlrrxaxxjms593lkr4rk47w7qrssz8ndbvf4mh5f2"},
 {"v":"0.3.5","e":"^1.90.0","h":"128phz94an5yyrma50pb1y4gga4dc6x7pla658vwkadbng6mi4r0"},
