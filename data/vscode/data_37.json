@@ -83,6 +83,7 @@
 {"v":"1.0.0","e":"^1.85.0","h":"05p8hl6b6xjpm242f1amvspkcigqgj54wnbj2g1navjgq5h70j79"}
 ],
 "acedatacloud.mcp-suno":[
+{"v":"2027.101.0","e":"^1.101.0","h":"1s8wac000yj6h9iimm1q65hlanflnc1mr3dgf3qr12zq9rwhmvj0"},
 {"v":"2026.1222.0","e":"^1.101.0","h":"07djxr9dqzqxx290b5gcxrnvigqj4ai69lqdxv6ffpcy6b0prw6x"},
 {"v":"2026.1215.2","e":"^1.101.0","h":"06kj1lzn3s8lxyizz8s70ykcyy3qsigiyrycsbgknxk9rrrim1p3"},
 {"v":"2026.1215.1","e":"^1.101.0","h":"0vm5zckp9ybppy8lgkn1i8zr6cyisg3mzj1607bl23p2h195r541"},
@@ -246,6 +247,9 @@
 ],
 "acsleep.sleep-skills":[
 {"v":"1.0.0","e":"^1.80.0","h":"0fzl5jg3glqvxmiaxdn467zgf7kksfifrfrgri3ydr2fr4sfqnpf"}
+],
+"adamnoir.mircalla-theme":[
+{"v":"0.0.1","e":"^1.85.0","h":"1hrp61pwgxpq50ic14ln68in36q85i4hc13kkbv1wz5ly94sg7w0"}
 ],
 "admesh.gonk":[
 {"v":"0.2.0","e":"^1.96.0","h":"1d9l9vq10j5rmqmz457bhriz4rzackvmi6n9ybajfj3fv5jm3m3h"},
@@ -4300,6 +4304,11 @@
 {"v":"0.0.2","e":"^1.58.0","h":"11c6x9p1z0zsmqsaa20gw91sdlsli7wzrphbc3xryyz41mp8k14h"},
 {"v":"0.0.1","e":"^1.58.0","h":"1aq9s3nslvva1rspl94xb4r5gacmygp32iqh0q3pyghkaqk3wvrb"}
 ],
+"integrations-at.class-teacher":[
+{"v":"0.5.1","e":"^1.100.0","h":"1wiskbab1gwv41vj7p3i0vx72bii4a25q8gp6alri0vgmpp5m5c7"},
+{"v":"0.5.0","e":"^1.100.0","h":"1mr67ssqyvwk8axf8jkkmp078nlk0xj8dnq8phwpl5wkph0n93qk"},
+{"v":"0.4.0","e":"^1.100.0","h":"0hdlxy8map75lmv24xq91lp7gvhd8dghs0fprvm56q0bwqilagf6"}
+],
 "intellio-ai.jira-quill":[
 {"v":"0.3.0","e":"^1.90.0","h":"1ifyby5d40wsf22lbglc5nh7m7dxs4ykhc8i0nagxvgkmc9w1zrh"},
 {"v":"0.2.9","e":"^1.90.0","h":"0hg575y0c4h6l4n11dj52hzz55mijcniw2d0fp784kpqfrn1va47"},
@@ -5886,6 +5895,7 @@
 {"v":"1.0.1","e":"^1.61.0","h":"0lyc8k8mvhxb4sq41h00nak70a5gq08hv9inamihl5bc3llmxj3n"}
 ],
 "metaplatform.mp-editor":[
+{"v":"1.6.0","e":"^1.65.0","h":"0vwldb6vsfk3ajc1v3k6kd2pn5mn89j86mrlz590a2cpyqqw1c7w"},
 {"v":"1.4.6","e":"^1.65.0","h":"13js1bixi7fiazfgdhvzn8lnv8j9ymgvbash1pi0wfr3wjf97j70"},
 {"v":"1.4.5","e":"^1.65.0","h":"0kbr274yqlira0imwfib9fadnkxmakvyikqn9jirh3f0y53d4kla"},
 {"v":"1.4.4","e":"^1.65.0","h":"16j4l6zd7rr3x9ks9m0jhr8f4jzhcj4a49sca9vrp83ny9ddsv4c"},
@@ -7812,6 +7822,8 @@
 {"v":"0.0.1","e":"^1.105.0","h":"1c4skmdav4hg0r50k59f4z72pb8ch4785gfg9jjj0ndmz07y657n"}
 ],
 "saettaai.saetta-ai-code":[
+{"v":"0.1.6","e":"^1.90.0","h":"0x1rsgskdnkc894y1glpqlg9rx4am2xskbijy62l2s8cfdmfi2l2"},
+{"v":"0.1.5","e":"^1.90.0","h":"1sj1n2anzd6amhjq9m03vz55gw9av7za4ls6dsh4if0l7hpwmljs"},
 {"v":"0.1.4","e":"^1.90.0","h":"0zqf79vdz6zl5fgmbl4ynrbph804kv1q20dz16shcpxxakr25cn2"},
 {"v":"0.1.3","e":"^1.90.0","h":"0sfz1a3lw74pkjd46n7agd7l3jcf17j57dk25gi8gaisxw226f8k"},
 {"v":"0.1.2","e":"^1.90.0","h":"120l1khrab6gv5846v3i02yw3b8j1ap3zyjw744n97l6agb5s0bs"},
@@ -11197,6 +11209,10 @@
 "zhiyingzhou.daily-income-tracker":[
 {"v":"1.0.1","e":"^1.74.0","h":"121x8ib4bf3k3mw74afvrgg6djg19d8qcyqv2dfq5dfxwf9ii0pb"},
 {"v":"1.0.0","e":"^1.74.0","h":"1fkjd86q0bhcppdsjz2p62bx7zb8l6vp21gwnibmw4c5dn958b90"}
+],
+"ziyuanchong.vscode-3d-model-viewer":[
+{"v":"0.1.1","e":"^1.86.0","h":"1a20giwh9zjh92pg42a17yws3yj41ycr6drikf5rs2y39n0zinqs"},
+{"v":"0.1.0","e":"^1.86.0","h":"00frcjqpna42hsp3d5wsh7c060sk7jmmycsypjj07nz2vrvp30cx"}
 ],
 "zkip.typed-css-modules-plugin":[
 {"v":"0.4.0","e":">=1.55.0","h":"0xd08nsf4ppl0d7zhkid7n8ndanv8gjziw5lrq98xji27sgcnd2s"},
