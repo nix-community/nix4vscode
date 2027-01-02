@@ -58,9 +58,12 @@
 {"v":"0.0.28","e":"^1.85.0","h":"0anav5jrqf66ahikqq3d6z3hizwpl81nlwbmjymhbbkcihdfiv6v"}
 ],
 "adityawirawan002.clickhouse-olap-mergetree-devkit":[
+{"v":"1.0.2","e":"^1.85.0","h":"0kylnspn9gnb11y0smx0vbljfphhvbc4rapcmlba8hr2lkj4bka0"},
+{"v":"1.0.1","e":"^1.85.0","h":"1rvak8zj7msgwdvn1zg007b58s2dxqkpflc072idi2nrhai66352"},
 {"v":"1.0.0","e":"^1.85.0","h":"1x3ryw6br6wal0libdsg4069sxg7kknr4iq78nkrv6km4x1i1rdq"}
 ],
 "adocweave.adocweave":[
+{"v":"0.56.0","e":"^1.138.0","h":"13mq316r2jpx5y3bhlc8py7b4i5lf8q26ay32fcx22r1gqcxmvka"},
 {"v":"0.55.1","e":"^1.107.0","h":"1yalah3bidpa4x12mccxr9q8dhshjpra1c9768mc0anv3b84jif9"},
 {"v":"0.55.0","e":"^1.107.0","h":"0w54mha50adpjx0hb5d7jjllcd0gnflc5im23xsa04pvcnas96kc"}
 ],
@@ -618,6 +621,9 @@
 {"v":"0.1.2","e":"^1.96.0","h":"13m3jlnzp70n2ijdhn1zmws0cp3m3wv66byr0ix2m07v6fgqidx1"},
 {"v":"0.1.1","e":"^1.96.0","h":"0zdyfmchh8w8nc1x8l0gcz3w6ah1zbdgkjd53qwi1f6ypa60ibbp"}
 ],
+"dooridoori-studio.dooridoori-mcp-security-auditor":[
+{"v":"1.0.0","e":"^1.85.0","h":"0fh0d071bxw36q0hnr294z5hjibggncp73qsy7dnywriqmyi3zib"}
+],
 "dorobotai.catbase-language":[
 {"v":"0.0.6","e":"^1.61.0","h":"1dglb0x606x69z5c8fyl7kx3y2db7y37lqg45kms0hzw8si30ngn"}
 ],
@@ -921,6 +927,10 @@
 {"v":"1.0.2","e":"^1.74.0","h":"1855j9513kpzb707lq86n57g8mkx9spn96ac6dnffsqrdmjpbk19"}
 ],
 "inkmap.schemadock-vscode":[
+{"v":"0.1.25","e":"^1.93.0","h":"0sb2d6q1vdnz24pw2bl7farg701625gincmfpkd08c9nvgmf9lq3"},
+{"v":"0.1.24","e":"^1.93.0","h":"05jmplyy519mm9yla6abhxlmh642cwk4bdy49xbwpacl4va9qvj1"},
+{"v":"0.1.23","e":"^1.93.0","h":"0f3is3g9w47yfn2zc9zr553mndapkf6qm62rlmbgd7gcczrv7x2m"},
+{"v":"0.1.22","e":"^1.93.0","h":"0jir9n0hb1sv3qrabv29wij20d2lfqlk2lcxhb34c50avp8266sp"},
 {"v":"0.1.21","e":"^1.93.0","h":"0156dad5dbi0a1d8rs8q638gs7gcb4jh8m51ccz0xgy3pmj3502d"},
 {"v":"0.1.20","e":"^1.93.0","h":"0f9ngcgnyq55kfp52yf2kr69kbf2mkg46mq9fv1xsvkisck93612"},
 {"v":"0.1.18","e":"^1.93.0","h":"0zmqm3h5j54wvbr3vvdsw8wylkclkqh93vmgzsm70kzlz5jq3l7d"},
@@ -1926,6 +1936,9 @@
 {"v":"0.5.5","e":"^1.95.0","h":"0scc4f2cap3668cw171faql641zx1vx01fsnp2v694r2djiqs4r9"},
 {"v":"0.5.4","e":"^1.95.0","h":"0zmgpyvbv3sfr49l2jjvv3vz4bfg7ijx98xd0rl9ajnlycyj8wmc"},
 {"v":"0.5.2","e":"^1.95.0","h":"0h1ldj8wfcyywzx0nrzrvnzjkvf5z129baa2jly7j4n0jclwhyip"}
+],
+"minimindslab.minimindslab-slugify-selection-solo-offline":[
+{"v":"0.1.0","e":"^1.95.0","h":"0lmrv1dy35cqcxhwdgkk0j85chw4sj2l2v6b395nhfqj014d0622"}
 ],
 "minimindslab.minimindslab-sort-lines-offline":[
 {"v":"0.1.0","e":"^1.95.0","h":"161jk5bcrz4l9gvk778lrg9i199mybjgiza62j2hhdsf27iw7wm5"}
@@ -3347,6 +3360,10 @@
 "zovo.zovo-aws-cloudformation-drift-guard":[
 {"v":"0.1.1","e":"^1.75.0","h":"0wragc0mv5n0m1jk9hgr7rcjcmyxsszlh336w42qjqvxbzx13cga"},
 {"v":"0.1.0","e":"^1.75.0","h":"1y4f4jmdc93isnil0wkx579shigbbhg2h3d1n9z2rqm26prbz8c7"}
+],
+"zovo.zovo-cloud-db-proxy-pack":[
+{"v":"0.2.0","e":"^1.85.0","h":"0lzxa1czb55fai95sw8rya252mvh6390jlz61zx05wc2f8f2xdlf"},
+{"v":"0.1.0","e":"^1.85.0","h":"04sxnvn2rfkz94xk9q3sq49pb6j693i09fn4jy12qhdr7y9rdq30"}
 ],
 "zovo.zovo-cloudformation-viewer":[
 {"v":"0.1.4","e":"^1.75.0","h":"1d9hxgcm5v3ha573hpi53wg2dkjngpd75v0v389qv7s18mmjxzzg"},
